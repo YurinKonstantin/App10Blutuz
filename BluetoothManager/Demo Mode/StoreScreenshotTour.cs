@@ -16,7 +16,8 @@ namespace BluetoothManager.Demo_Mode
 
         public static readonly string[] AllPackageLanguages =
         {
-            "en-US", "ru-RU", "de-DE", "es-ES", "fr-FR", "ja-JP", "pt-BR", "zh-CN"
+            "en-US", "ru-RU", "de-DE", "es-ES", "fr-FR", "ja-JP", "pt-BR", "zh-CN",
+            "zh-TW", "it-IT", "ko-KR", "tr-TR", "pl-PL", "nl-NL", "id-ID", "vi-VN", "uk-UA", "hi-IN"
         };
 
         public static bool IsRunning { get; private set; }

@@ -1,0 +1,38 @@
+{
+"d": [
+"BlueIDE adalah perangkat Bluetooth yang cepat dan modern untuk Windows 10 dan 11. Gunakan sebagai terminal serial Bluetooth Classic (RFCOMM/SPP) atau beralih ke mode BLE untuk menjelajahi layanan dan karakteristik GATT.",
+"",
+"Dibuat dengan WinUI 3 dan Fluent Design untuk maker, pengembang embedded dan IoT, insinyur QA perangkat keras, serta siapa pun yang ingin melihat apa yang sebenarnya dilakukan perangkat Bluetooth. Bekerja dengan modul serial seperti HC-05, HC-06, dan HM-10, papan ESP32 dan Arduino, serta sensor dan beacon BLE komersial.",
+"",
+"GRATIS",
+"• Pemindai real-time untuk perangkat Bluetooth Classic dan Low Energy dengan radar kekuatan sinyal (RSSI) dan petunjuk kedekatan",
+"• Filter berdasarkan nama atau alamat MAC, sembunyikan perangkat tanpa nama, urutkan menurut RSSI, nama, atau terakhir terlihat, tandai favorit",
+"• Pasangkan, lepas pasangan, dan sambungkan ulang otomatis saat koneksi terputus",
+"• Terminal serial melalui RFCOMM/SPP: kirim dan terima teks UTF-8 atau HEX, akhir baris yang dapat diatur, log TX/RX berkode warna, riwayat perintah",
+"• Preset perintah: simpan, gunakan kembali, impor, dan ekspor sebagai berkas",
+"• Tema terang, gelap, dan sistem, daftar perangkat ringkas",
+"",
+"PRO (uji coba gratis 14 hari)",
+"• Penganalisis BLE GATT: jelajahi layanan, karakteristik, dan deskriptor; baca, tulis, dan berlangganan notifikasi; UUID standar ditampilkan dengan bahasa yang jelas",
+"• Server gema Bluetooth bawaan: simulasikan papan Bluetooth di PC Anda untuk pengujian loopback tanpa perangkat keras tambahan",
+"• Makro dan skrip perintah untuk alur kerja berulang",
+"• Ekspor log lalu lintas ke TXT atau CSV",
+"",
+"CARA KERJA PRO",
+"BlueIDE gratis untuk dipasang dan digunakan sebagai terminal Bluetooth. Uji coba PRO dimulai saat Anda pertama kali membuka alat PRO dan berlangsung 14 hari. Setelah itu, satu kali pembelian dalam aplikasi membuka PRO secara permanen, tanpa langganan. Preset dan makro Anda selalu tersimpan.",
+"",
+"PRIVASI",
+"Tidak perlu akun. Data Bluetooth tetap berada di perangkat Anda kecuali Anda sendiri mengekspor log."
+],
+"f": [
+"Pemindai real-time perangkat Bluetooth Classic dan Low Energy (BLE) dengan radar RSSI",
+"Terminal serial melalui RFCOMM/SPP dengan mode teks dan HEX",
+"Preset perintah, riwayat, impor, dan ekspor",
+"Pasangkan, sambung ulang otomatis, filter nama atau MAC, favorit",
+"[PRO] Penganalisis BLE GATT: baca, tulis, dan berlangganan karakteristik",
+"[PRO] Server gema bawaan untuk pengujian loopback tanpa perangkat keras",
+"[PRO] Makro perintah dan ekspor lalu lintas ke TXT / CSV"
+],
+"s": "Terminal Bluetooth (RFCOMM/SPP), pemindai BLE, dan penganalisis GATT untuk Windows. Terminal gratis, alat PRO dengan uji coba 14 hari.",
+"k": ["terminal bluetooth", "pemindai ble", "penganalisis gatt", "rfcomm spp", "terminal serial", "debug bluetooth", "terminal hex"]
+}

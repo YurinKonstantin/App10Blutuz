@@ -1,0 +1,850 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ScanButton.Content" xml:space="preserve">
+    <value>Tara</value>
+  </data>
+  <data name="StatusTextBlock.Text" xml:space="preserve">
+    <value>Durum: Bağlı değil</value>
+  </data>
+  <data name="InputTextBox.PlaceholderText" xml:space="preserve">
+    <value>Göndermek için metin girin...</value>
+  </data>
+  <data name="TerminalLogTextBox.PlaceholderText" xml:space="preserve">
+    <value>Veri alışverişi günlüğü burada görünecek...</value>
+  </data>
+  <data name="SendButton.Content" xml:space="preserve">
+    <value>Gönder</value>
+  </data>
+  <data name="NavDevices.Content" xml:space="preserve">
+    <value>Cihazlar</value>
+  </data>
+  <data name="NavAnalyzer.Content" xml:space="preserve">
+    <value>LE Analizör</value>
+  </data>
+  <data name="MsgBtErrorTitle" xml:space="preserve">
+    <value>Bluetooth Hatası</value>
+  </data>
+  <data name="MsgBtErrorContent" xml:space="preserve">
+    <value>Bu cihazda Bluetooth bağdaştırıcısı bulunamadı.</value>
+  </data>
+  <data name="StatusPaired" xml:space="preserve">
+    <value>Eşleşti</value>
+  </data>
+  <data name="StatusAvailable" xml:space="preserve">
+    <value>Kullanılabilir</value>
+  </data>
+  <data name="ScanErrorTitle" xml:space="preserve">
+    <value>Tarama Hatası</value>
+  </data>
+  <data name="MsgCompatErrorTitle" xml:space="preserve">
+    <value>Uyumluluk Hatası</value>
+  </data>
+  <data name="MsgCompatErrorContent" xml:space="preserve">
+    <value>Bluetooth bağdaştırıcınız gerekli işlem standartlarını desteklemiyor.</value>
+  </data>
+  <data name="MsgBtOffTitle" xml:space="preserve">
+    <value>Bluetooth Kapalı</value>
+  </data>
+  <data name="MsgBtOffContent" xml:space="preserve">
+    <value>Lütfen Windows sistem ayarlarından Bluetooth'u açın.</value>
+  </data>
+  <data name="MsgInitErrorTitle" xml:space="preserve">
+    <value>Başlatma Hatası</value>
+  </data>
+  <data name="MsgInitErrorContent" xml:space="preserve">
+    <value>Bluetooth durumu denetlenemedi:</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>Durum: Bağlanıyor...</value>
+  </data>
+  <data name="StatusConnectedTo" xml:space="preserve">
+    <value>Durum: Bağlandı:</value>
+  </data>
+  <data name="StatusConnError" xml:space="preserve">
+    <value>Durum: Bağlantı hatası</value>
+  </data>
+  <data name="StatusDisconnected" xml:space="preserve">
+    <value>Durum: Bağlı değil</value>
+  </data>
+  <data name="MsgConnErrorTitle" xml:space="preserve">
+    <value>Bağlantı Hatası</value>
+  </data>
+  <data name="LogOutput" xml:space="preserve">
+    <value>[ÇIKIŞ]</value>
+  </data>
+  <data name="LogInput" xml:space="preserve">
+    <value>[GİRİŞ]</value>
+  </data>
+  <data name="LogSendError" xml:space="preserve">
+    <value>[GÖNDERME HATASI]</value>
+  </data>
+  <data name="LogConnLost" xml:space="preserve">
+    <value>[BAĞLANTI KESİLDİ]</value>
+  </data>
+  <data name="ErrorNoSppProfile" xml:space="preserve">
+    <value>Cihaz standart seri port profilini (RFCOMM/SPP) desteklemiyor.</value>
+  </data>
+  <data name="ErrorDeviceAccess" xml:space="preserve">
+    <value>Cihaza erişilemedi.</value>
+  </data>
+  <data name="ScanButtonStop" xml:space="preserve">
+    <value>Durdur</value>
+  </data>
+  <data name="StartServerButton.Content" xml:space="preserve">
+    <value>Sunucuyu Başlat</value>
+  </data>
+  <data name="StopServerButton.Content" xml:space="preserve">
+    <value>Sunucuyu Durdur</value>
+  </data>
+  <data name="StatusServerListening" xml:space="preserve">
+    <value>Sunucu: Bağlantılar dinleniyor...</value>
+  </data>
+  <data name="StatusServerConnected" xml:space="preserve">
+    <value>Sunucu: İstemci bağlandı!</value>
+  </data>
+  <data name="StatusServerStopped" xml:space="preserve">
+    <value>Sunucu: Durduruldu</value>
+  </data>
+  <data name="ScanButtonStart" xml:space="preserve">
+    <value>Tara</value>
+  </data>
+  <data name="ShowUnknownSwitch.Header" xml:space="preserve">
+    <value>Bilinmeyen cihazları göster</value>
+  </data>
+  <data name="UnknownDeviceLabel" xml:space="preserve">
+    <value>[Bilinmeyen Cihaz]</value>
+  </data>
+  <data name="BtnConnect" xml:space="preserve">
+    <value>Bağlan</value>
+  </data>
+  <data name="DisconnectButton.Content" xml:space="preserve">
+    <value>Bağlantıyı kes</value>
+  </data>
+  <data name="RadarVeryClose" xml:space="preserve">
+    <value>Çok Yakın</value>
+  </data>
+  <data name="RadarInRadius" xml:space="preserve">
+    <value>Menzil İçinde</value>
+  </data>
+  <data name="RadarFarAway" xml:space="preserve">
+    <value>Uzak (Zayıf Sinyal)</value>
+  </data>
+  <data name="AnalyzerTitle.Text" xml:space="preserve">
+    <value>Bluetooth LE Analizör (PRO)</value>
+  </data>
+  <data name="AnalyzerSubtitle.Text" xml:space="preserve">
+    <value>Cihazın GATT özelliklerinin ve tanımlayıcılarının incelenmesi</value>
+  </data>
+  <data name="UnlockProButton.Content" xml:space="preserve">
+    <value>PRO Sürümün Kilidini Aç</value>
+  </data>
+  <data name="ProPurchaseSuccessTitle" xml:space="preserve">
+    <value>Başarılı!</value>
+  </data>
+  <data name="ProPurchaseSuccessContent" xml:space="preserve">
+    <value>PRO sürüm etkinleştirildi. Tüm özelliklerin kilidi açıldı!</value>
+  </data>
+  <data name="ProPurchaseFailTitle" xml:space="preserve">
+    <value>Satın Alma Hatası</value>
+  </data>
+  <data name="ProPurchaseFailContent" xml:space="preserve">
+    <value>Satın alma tamamlanamadı. Lütfen tekrar deneyin.</value>
+  </data>
+  <data name="AnalyzerPromoText.Text" xml:space="preserve">
+    <value>Bu modül, Bluetooth Low Energy (BLE) cihazlarının gelişmiş tanılaması için tasarlanmıştır. Ücretsiz PRO deneme süresinden sonra Analizör'e tam erişimi korumak için PRO'nun kilidini açın.</value>
+  </data>
+  <data name="AnalyzerFeature1.Text" xml:space="preserve">
+    <value>• Gizli GATT hizmetlerini ve özelliklerini keşfedin ve okuyun</value>
+  </data>
+  <data name="AnalyzerFeature2.Text" xml:space="preserve">
+    <value>• BLE paket tanımlayıcılarını değiştirin ve gönderin</value>
+  </data>
+  <data name="AnalyzerFeature3.Text" xml:space="preserve">
+    <value>• Düşük seviyeli trafiği günlüğe kaydedin ve sürekli yakalayın</value>
+  </data>
+  <data name="BtnScanBle.Content" xml:space="preserve">
+    <value>BLE Cihazlarını Bul</value>
+  </data>
+  <data name="ValueLabel.Text" xml:space="preserve">
+    <value>Değer:</value>
+  </data>
+  <data name="BleComboPlaceholder" xml:space="preserve">
+    <value>BLE Cihazı seçin...</value>
+  </data>
+  <data name="BleDevicesHeader" xml:space="preserve">
+    <value>BLE Cihazları</value>
+  </data>
+  <data name="ErrorBleScanTitle" xml:space="preserve">
+    <value>Tarama Hatası</value>
+  </data>
+  <data name="ErrorGattTitle" xml:space="preserve">
+    <value>GATT Hatası</value>
+  </data>
+  <data name="ErrorConnBleTitle" xml:space="preserve">
+    <value>BLE Bağlantı Hatası</value>
+  </data>
+  <data name="ErrorNoBleDevice" xml:space="preserve">
+    <value>BLE cihazıyla bağlantı kurulamadı.</value>
+  </data>
+  <data name="CharClickToRead" xml:space="preserve">
+    <value>Okumak için tıklayın</value>
+  </data>
+  <data name="CharWriteOnlyError" xml:space="preserve">
+    <value>Hata: Yalnızca Yazma / Bildirim</value>
+  </data>
+  <data name="CharEmptyBuffer" xml:space="preserve">
+    <value>Boş veri arabelleği</value>
+  </data>
+  <data name="CharReadError" xml:space="preserve">
+    <value>Okuma hatası. Durum:</value>
+  </data>
+  <data name="AppTitle" xml:space="preserve">
+    <value>BlueIDE: Bluetooth Terminal ve BLE Tarayıcı</value>
+  </data>
+  <data name="ServerLockTitle" xml:space="preserve">
+    <value>BlueIDE PRO'da kullanılabilir</value>
+  </data>
+  <data name="ServerLockContent" xml:space="preserve">
+    <value>Yerleşik Bluetooth yankı sunucusu, geri döngü testleri için kablosuz kartları doğrudan bilgisayarınızın içinde simüle etmenizi sağlar. PRO sürümün ve tüm gelişmiş araçların kilidini açmak ister misiniz?</value>
+  </data>
+  <data name="BtnBuyPro" xml:space="preserve">
+    <value>PRO Satın Al</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>İptal</value>
+  </data>
+  <data name="AnalyzerHeader" xml:space="preserve">
+    <value>Kullanılabilir GATT Hizmetleri</value>
+  </data>
+  <data name="CharacteristicsHeader" xml:space="preserve">
+    <value>Özellikler ve Veriler</value>
+  </data>
+  <data name="DialogOk" xml:space="preserve">
+    <value>Tamam</value>
+  </data>
+  <data name="ServerErrorTitle" xml:space="preserve">
+    <value>Sunucu Hatası</value>
+  </data>
+  <data name="BtnPair" xml:space="preserve">
+    <value>Eşleştir</value>
+  </data>
+  <data name="BtnUnpair" xml:space="preserve">
+    <value>Eşleşmeyi kaldır</value>
+  </data>
+  <data name="PairErrorTitle" xml:space="preserve">
+    <value>Eşleştirme Hatası</value>
+  </data>
+  <data name="PairErrorContent" xml:space="preserve">
+    <value>Eşleştirme başarısız:</value>
+  </data>
+  <data name="SearchBox.PlaceholderText" xml:space="preserve">
+    <value>Ada veya MAC'e göre filtrele...</value>
+  </data>
+  <data name="EmptyDevicesTitle.Text" xml:space="preserve">
+    <value>Henüz cihaz yok</value>
+  </data>
+  <data name="EmptyDevicesSubtitle.Text" xml:space="preserve">
+    <value>Yakındaki Classic ve BLE cihazlarını bulmak için Tara'ya dokunun.</value>
+  </data>
+  <data name="BtnClearLog.Content" xml:space="preserve">
+    <value>Temizle</value>
+  </data>
+  <data name="BtnCopyLog.Content" xml:space="preserve">
+    <value>Kopyala</value>
+  </data>
+  <data name="BtnAddPreset.Content" xml:space="preserve">
+    <value>+ Ön ayar</value>
+  </data>
+  <data name="BtnRunMacro.Content" xml:space="preserve">
+    <value>Makroyu çalıştır</value>
+  </data>
+  <data name="HistoryCombo.PlaceholderText" xml:space="preserve">
+    <value>Komut geçmişi</value>
+  </data>
+  <data name="SettingsSendAsHex.Header" xml:space="preserve">
+    <value>Hex olarak gönder</value>
+  </data>
+  <data name="SettingsTitle.Text" xml:space="preserve">
+    <value>Ayarlar</value>
+  </data>
+  <data name="SettingsAppearanceHeader.Text" xml:space="preserve">
+    <value>Görünüm</value>
+  </data>
+  <data name="SettingsTheme.Header" xml:space="preserve">
+    <value>Tema</value>
+  </data>
+  <data name="ThemeSystem.Content" xml:space="preserve">
+    <value>Sistem</value>
+  </data>
+  <data name="ThemeLight.Content" xml:space="preserve">
+    <value>Açık</value>
+  </data>
+  <data name="ThemeDark.Content" xml:space="preserve">
+    <value>Koyu</value>
+  </data>
+  <data name="SettingsCompact.Header" xml:space="preserve">
+    <value>Kompakt cihaz listesi</value>
+  </data>
+  <data name="SettingsScannerHeader.Text" xml:space="preserve">
+    <value>Tarayıcı</value>
+  </data>
+  <data name="SettingsSort.Header" xml:space="preserve">
+    <value>Varsayılan sıralama</value>
+  </data>
+  <data name="SortRssi.Content" xml:space="preserve">
+    <value>RSSI'ye göre</value>
+  </data>
+  <data name="SortName.Content" xml:space="preserve">
+    <value>Ada göre</value>
+  </data>
+  <data name="SortRecent.Content" xml:space="preserve">
+    <value>Son görülen</value>
+  </data>
+  <data name="SettingsTerminalHeader.Text" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="SettingsLineEnding.Header" xml:space="preserve">
+    <value>Satır sonu</value>
+  </data>
+  <data name="SettingsAutoReconnect.Header" xml:space="preserve">
+    <value>Bağlantı koptuğunda otomatik yeniden bağlan</value>
+  </data>
+  <data name="SettingsPresetsHeader.Text" xml:space="preserve">
+    <value>Komut ön ayarları</value>
+  </data>
+  <data name="BtnExportPresets.Content" xml:space="preserve">
+    <value>Ön ayarları dışa aktar</value>
+  </data>
+  <data name="BtnImportPresets.Content" xml:space="preserve">
+    <value>Ön ayarları içe aktar</value>
+  </data>
+  <data name="SettingsAboutHeader.Text" xml:space="preserve">
+    <value>Hakkında</value>
+  </data>
+  <data name="SettingsLicenseHeader.Text" xml:space="preserve">
+    <value>Lisans</value>
+  </data>
+  <data name="SettingsLicenseTitle.Text" xml:space="preserve">
+    <value>BlueIDE PRO</value>
+  </data>
+  <data name="TrialBannerTitle" xml:space="preserve">
+    <value>PRO deneme etkin</value>
+  </data>
+  <data name="TrialBannerMessage" xml:space="preserve">
+    <value>{0} gün kaldı. Denemeden sonra Analizör'ü, yankı sunucusunu ve makroları korumak için PRO satın alın.</value>
+  </data>
+  <data name="TrialEndedTitle" xml:space="preserve">
+    <value>PRO deneme sona erdi</value>
+  </data>
+  <data name="TrialEndedContent" xml:space="preserve">
+    <value>14 günlük PRO denemeniz sona erdi. BLE Analizör'ü, yankı sunucusunu ve makroları kullanmaya devam etmek için PRO'nun kilidini açın.</value>
+  </data>
+  <data name="LicenseStatusTrial" xml:space="preserve">
+    <value>Lisans: PRO deneme ({0} gün kaldı)</value>
+  </data>
+  <data name="LicenseStatusPro" xml:space="preserve">
+    <value>Lisans: BlueIDE PRO</value>
+  </data>
+  <data name="LicenseStatusFree" xml:space="preserve">
+    <value>Lisans: Ücretsiz (deneme bitti)</value>
+  </data>
+  <data name="BtnRefreshLicense" xml:space="preserve">
+    <value>Satın alımları geri yükle</value>
+  </data>
+  <data name="LicenseRestoreTitle" xml:space="preserve">
+    <value>Satın alımları geri yükle</value>
+  </data>
+  <data name="LicenseRestoreFound" xml:space="preserve">
+    <value>BlueIDE PRO satın alımınız bu cihazda etkin.</value>
+  </data>
+  <data name="LicenseRestoreNotFound" xml:space="preserve">
+    <value>Bu cihazda bu Microsoft hesabı için etkin bir BlueIDE PRO satın alımı bulunamadı.</value>
+  </data>
+  <data name="SettingsAboutText.Text" xml:space="preserve">
+    <value>BlueIDE — üreticiler ve mühendisler için Bluetooth terminali ve BLE GATT analizörü.</value>
+  </data>
+  <data name="BtnRateApp.Content" xml:space="preserve">
+    <value>Microsoft Store'da değerlendir</value>
+  </data>
+  <data name="BtnPrivacyPolicy" xml:space="preserve">
+    <value>Gizlilik politikası</value>
+  </data>
+  <data name="PrivacyPolicyTitle" xml:space="preserve">
+    <value>Gizlilik politikası</value>
+  </data>
+  <data name="PrivacyPolicyStoreFallback" xml:space="preserve">
+    <value>Tarayıcı açılamadı. Gizlilik politikasına Microsoft Store'daki BlueIDE sayfasından ulaşabilirsiniz.</value>
+  </data>
+  <data name="BtnShowOnboarding.Content" xml:space="preserve">
+    <value>Karşılama ipuçlarını göster</value>
+  </data>
+  <data name="ExportSuccessTitle" xml:space="preserve">
+    <value>Dışa aktarıldı</value>
+  </data>
+  <data name="ExportSuccessContent" xml:space="preserve">
+    <value>Ön ayarlar başarıyla dışa aktarıldı.</value>
+  </data>
+  <data name="ImportSuccessTitle" xml:space="preserve">
+    <value>İçe aktarıldı</value>
+  </data>
+  <data name="ImportSuccessContent" xml:space="preserve">
+    <value>Ön ayarlar başarıyla içe aktarıldı.</value>
+  </data>
+  <data name="OnboardTitle" xml:space="preserve">
+    <value>BlueIDE'ye hoş geldiniz</value>
+  </data>
+  <data name="OnboardStep1" xml:space="preserve">
+    <value>1. Yakındaki Classic ve BLE cihazlarını tarayın.</value>
+  </data>
+  <data name="OnboardStep2" xml:space="preserve">
+    <value>2. Gerekirse eşleştirin, ardından SPP terminali için Bağlan'a basın.</value>
+  </data>
+  <data name="OnboardStep3" xml:space="preserve">
+    <value>3. PRO araçları, ilk kullanımda başlayan 14 günlük deneme içerir (Analizör, yankı sunucusu, makrolar).</value>
+  </data>
+  <data name="OnboardGotIt" xml:space="preserve">
+    <value>Anladım</value>
+  </data>
+  <data name="StatusReconnecting" xml:space="preserve">
+    <value>Yeniden bağlanıyor...</value>
+  </data>
+  <data name="ErrorInvalidHex" xml:space="preserve">
+    <value>Geçersiz onaltılık giriş.</value>
+  </data>
+  <data name="AddPresetTitle" xml:space="preserve">
+    <value>Ön ayar ekle</value>
+  </data>
+  <data name="PresetNamePlaceholder" xml:space="preserve">
+    <value>Ön ayar adı</value>
+  </data>
+  <data name="MacroProOnly" xml:space="preserve">
+    <value>Komut makroları BlueIDE PRO gerektirir.</value>
+  </data>
+  <data name="PresetPayloadPlaceholder" xml:space="preserve">
+    <value>Komut / veri</value>
+  </data>
+  <data name="PresetEmptyMessage" xml:space="preserve">
+    <value>Ön ayar olarak kaydetmek için bir komut girin.</value>
+  </data>
+  <data name="MacroNoPresets" xml:space="preserve">
+    <value>Makro çalıştırmadan önce en az bir ön ayar ekleyin.</value>
+  </data>
+  <data name="MacroNotConnected" xml:space="preserve">
+    <value>Önce bir cihaza bağlanın veya yankı sunucusunu başlatın.</value>
+  </data>
+  <data name="ServiceSppDefault" xml:space="preserve">
+    <value>Seri Port (SPP)</value>
+  </data>
+  <data name="BtnRead.Content" xml:space="preserve">
+    <value>Oku</value>
+  </data>
+  <data name="BtnWrite.Content" xml:space="preserve">
+    <value>Yaz</value>
+  </data>
+  <data name="BtnSubscribe.Content" xml:space="preserve">
+    <value>Abone ol</value>
+  </data>
+  <data name="BtnUnsubscribe" xml:space="preserve">
+    <value>Abonelikten çık</value>
+  </data>
+  <data name="WriteBox.PlaceholderText" xml:space="preserve">
+    <value>Yazılacak değer...</value>
+  </data>
+  <data name="DescriptorsHeader.Text" xml:space="preserve">
+    <value>Tanımlayıcılar</value>
+  </data>
+  <data name="TrafficLogHeader.Text" xml:space="preserve">
+    <value>Trafik günlüğü</value>
+  </data>
+  <data name="BtnExportTxt.Content" xml:space="preserve">
+    <value>TXT olarak dışa aktar</value>
+  </data>
+  <data name="BtnExportCsv.Content" xml:space="preserve">
+    <value>CSV olarak dışa aktar</value>
+  </data>
+  <data name="BtnRunScript.Content" xml:space="preserve">
+    <value>Betiği çalıştır</value>
+  </data>
+  <data name="BleFilterBox.PlaceholderText" xml:space="preserve">
+    <value>Ad/MAC/UUID'ye göre filtrele...</value>
+  </data>
+  <data name="SvcBattery" xml:space="preserve">
+    <value>Pil Hizmeti</value>
+  </data>
+  <data name="SvcDeviceInfo" xml:space="preserve">
+    <value>Cihaz Bilgisi</value>
+  </data>
+  <data name="SvcHeartRate" xml:space="preserve">
+    <value>Kalp Atış Hızı</value>
+  </data>
+  <data name="SvcHid" xml:space="preserve">
+    <value>İnsan Arayüz Cihazı</value>
+  </data>
+  <data name="SvcGenericAccess" xml:space="preserve">
+    <value>Genel Erişim</value>
+  </data>
+  <data name="SvcGenericAttribute" xml:space="preserve">
+    <value>Genel Öznitelik</value>
+  </data>
+  <data name="SvcCustom" xml:space="preserve">
+    <value>Özel Hizmet</value>
+  </data>
+  <data name="CharBatteryLevel" xml:space="preserve">
+    <value>Pil Düzeyi</value>
+  </data>
+  <data name="CharManufacturer" xml:space="preserve">
+    <value>Üretici Adı</value>
+  </data>
+  <data name="CharModelNumber" xml:space="preserve">
+    <value>Model Numarası</value>
+  </data>
+  <data name="CharHeartRateMeas" xml:space="preserve">
+    <value>Kalp Atış Hızı Ölçümü</value>
+  </data>
+  <data name="CharDeviceName" xml:space="preserve">
+    <value>Cihaz Adı</value>
+  </data>
+  <data name="CharCustom" xml:space="preserve">
+    <value>Özel Karakteristik</value>
+  </data>
+  <data name="DescCccd" xml:space="preserve">
+    <value>İstemci Karakteristik Yapılandırması</value>
+  </data>
+  <data name="DescUserDescription" xml:space="preserve">
+    <value>Karakteristik Kullanıcı Açıklaması</value>
+  </data>
+  <data name="DescCustom" xml:space="preserve">
+    <value>Tanımlayıcı</value>
+  </data>
+  <data name="EmptyTerminalTitle.Text" xml:space="preserve">
+    <value>Terminal hazır</value>
+  </data>
+  <data name="EmptyTerminalSubtitle.Text" xml:space="preserve">
+    <value>Veri göndermek ve almak için bir Classic cihaz seçin ve Bağlan'a basın.</value>
+  </data>
+  <data name="EmptyGattTitle.Text" xml:space="preserve">
+    <value>GATT hizmeti yok</value>
+  </data>
+  <data name="EmptyGattSubtitle.Text" xml:space="preserve">
+    <value>Hizmetlerini keşfetmek için listeden bir BLE cihazı seçin.</value>
+  </data>
+  <data name="EmptyBleDevicesTitle.Text" xml:space="preserve">
+    <value>BLE cihazı yok</value>
+  </data>
+  <data name="EmptyBleDevicesSubtitle.Text" xml:space="preserve">
+    <value>Yakındaki yayıncıları bulmak için BLE Tara'ya dokunun.</value>
+  </data>
+  <data name="EmptyCharTitle.Text" xml:space="preserve">
+    <value>Karakteristik seçilmedi</value>
+  </data>
+  <data name="EmptyCharSubtitle.Text" xml:space="preserve">
+    <value>Okumak, yazmak veya abone olmak için GATT ağacından bir karakteristik seçin.</value>
+  </data>
+  <data name="SectionSelectedChar.Text" xml:space="preserve">
+    <value>Seçili karakteristik</value>
+  </data>
+  <data name="SectionReadNotify.Text" xml:space="preserve">
+    <value>Okuma / Bildirim</value>
+  </data>
+  <data name="SectionWrite.Text" xml:space="preserve">
+    <value>Yazma</value>
+  </data>
+  <data name="SectionScript.Text" xml:space="preserve">
+    <value>Betik</value>
+  </data>
+  <data name="WriteFormatHex.Content" xml:space="preserve">
+    <value>Hex</value>
+  </data>
+  <data name="WriteFormatText.Content" xml:space="preserve">
+    <value>Metin</value>
+  </data>
+  <data name="WriteFormatUint8.Content" xml:space="preserve">
+    <value>Uint8</value>
+  </data>
+  <data name="BtnWriteCccd.Content" xml:space="preserve">
+    <value>CCCD Bildirimini Yaz</value>
+  </data>
+  <data name="ScriptBox.PlaceholderText" xml:space="preserve">
+    <value># WAIT 200
+# READ 2a19
+# WRITE 2a39 hex:01</value>
+  </data>
+  <data name="ServiceCombo.PlaceholderText" xml:space="preserve">
+    <value>RFCOMM hizmeti</value>
+  </data>
+  <data name="FavoriteButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Sık kullanılan</value>
+  </data>
+  <data name="ShowUnknownMenuItem.Text" xml:space="preserve">
+    <value>Bilinmeyen cihazları göster</value>
+  </data>
+  
+  
+  <data name="ShellStatusConnected" xml:space="preserve">
+    <value>Bağlı</value>
+  </data>
+  <data name="ShellStatusConnectedTo" xml:space="preserve">
+    <value>Bağlı:</value>
+  </data>
+  <data name="ShellStatusDisconnected" xml:space="preserve">
+    <value>Bağlı değil</value>
+  </data>
+  <data name="SettingsThemeTitle.Text" xml:space="preserve">
+    <value>Tema</value>
+  </data>
+  <data name="SettingsThemeDesc.Text" xml:space="preserve">
+    <value>Sistem, açık veya koyu görünüm.</value>
+  </data>
+  <data name="SettingsCompactTitle.Text" xml:space="preserve">
+    <value>Kompakt yoğunluk</value>
+  </data>
+  <data name="SettingsCompactDesc.Text" xml:space="preserve">
+    <value>Cihaz listesinde ve araç çubuklarında daha sıkı aralık.</value>
+  </data>
+  <data name="SettingsSortTitle.Text" xml:space="preserve">
+    <value>Varsayılan sıralama</value>
+  </data>
+  <data name="SettingsSortDesc.Text" xml:space="preserve">
+    <value>Taramadan sonra cihazların nasıl sıralanacağı.</value>
+  </data>
+  <data name="SettingsLineEndingTitle.Text" xml:space="preserve">
+    <value>Satır sonu</value>
+  </data>
+  <data name="SettingsLineEndingDesc.Text" xml:space="preserve">
+    <value>Terminalden gönderirken metne eklenir.</value>
+  </data>
+  <data name="SettingsSendAsHexTitle.Text" xml:space="preserve">
+    <value>Hex olarak gönder</value>
+  </data>
+  <data name="SettingsSendAsHexDesc.Text" xml:space="preserve">
+    <value>Girdiyi varsayılan olarak onaltılık baytlar olarak ele al.</value>
+  </data>
+  <data name="SettingsAutoReconnectTitle.Text" xml:space="preserve">
+    <value>Otomatik yeniden bağlanma</value>
+  </data>
+  <data name="SettingsAutoReconnectDesc.Text" xml:space="preserve">
+    <value>RFCOMM bağlantısı koptuğunda yeniden bağlanmayı dene.</value>
+  </data>
+  <data name="SettingsPresetsTitle.Text" xml:space="preserve">
+    <value>İçe / Dışa aktar</value>
+  </data>
+  <data name="SettingsPresetsDesc.Text" xml:space="preserve">
+    <value>Komut ön ayarlarını dosya olarak yedekleyin veya geri yükleyin.</value>
+  </data>
+  <data name="LineEndingLf.Content" xml:space="preserve">
+    <value>LF (\n)</value>
+  </data>
+  <data name="LineEndingCrLf.Content" xml:space="preserve">
+    <value>CRLF (\r\n)</value>
+  </data>
+  <data name="LineEndingCr.Content" xml:space="preserve">
+    <value>CR (\r)</value>
+  </data>
+  <data name="LineEndingNone.Content" xml:space="preserve">
+    <value>Yok</value>
+  </data>
+  <data name="TipNext" xml:space="preserve">
+    <value>İleri</value>
+  </data>
+  <data name="TipSkip" xml:space="preserve">
+    <value>Atla</value>
+  </data>
+  <data name="TipDone" xml:space="preserve">
+    <value>Anladım</value>
+  </data>
+  <data name="TipScanTitle" xml:space="preserve">
+    <value>Cihazları tara</value>
+  </data>
+  <data name="TipScanSubtitle" xml:space="preserve">
+    <value>Yakındaki Classic ve BLE cihazlarını bulmak için taramayı başlatın.</value>
+  </data>
+  <data name="TipDevicesTitle" xml:space="preserve">
+    <value>Eşleştir ve bağlan</value>
+  </data>
+  <data name="TipDevicesSubtitle" xml:space="preserve">
+    <value>Gerekirse Eşleştir'i kullanın, ardından SPP terminali için Bağlan'a basın.</value>
+  </data>
+  <data name="TipTerminalTitle" xml:space="preserve">
+    <value>Komut gönder</value>
+  </data>
+  <data name="TipTerminalSubtitle" xml:space="preserve">
+    <value>Buraya yazın ve Gönder'e basın. TX ve RX trafiği günlükte renklendirilmiş olarak görünür.</value>
+  </data>
+  <data name="TipSessionTitle" xml:space="preserve">
+    <value>Oturum açık kalır</value>
+  </data>
+  <data name="TipSessionSubtitle" xml:space="preserve">
+    <value>Sekmeleri değiştirmek RFCOMM bağlantınızı korur. Durum burada ve gezinti bölmesinde gösterilir.</value>
+  </data>
+  <data name="TipAnalyzerTitle" xml:space="preserve">
+    <value>BLE Analizör</value>
+  </data>
+  <data name="TipAnalyzerSubtitle" xml:space="preserve">
+    <value>BLE yayıncılarını tarayın, bir cihaz seçin, ardından GATT hizmetlerini ve karakteristiklerini keşfedin.</value>
+  </data>
+  <data name="DisconnectWarningBar.Title" xml:space="preserve">
+    <value>Oturum korundu</value>
+  </data>
+  <data name="DisconnectWarningBar.Message" xml:space="preserve">
+    <value>Sekmeleri değiştirirken RFCOMM bağlantınız etkin kalır.</value>
+  </data>
+  <data name="AppDescription" xml:space="preserve">
+    <value>Profesyonel Bluetooth terminali (RFCOMM/SPP), yankı sunucusu ve düşük seviyeli BLE GATT analiz aracı.</value>
+  </data>
+  <data name="BtnBuyProWithPrice" xml:space="preserve">
+    <value>PRO Satın Al — {0}</value>
+  </data>
+  <data name="ProFeaturesHeader" xml:space="preserve">
+    <value>BlueIDE PRO şunları içerir:</value>
+  </data>
+  <data name="ProFeatureAnalyzer" xml:space="preserve">
+    <value>BLE GATT Analizörü: okuma, yazma, bildirim</value>
+  </data>
+  <data name="ProFeatureServer" xml:space="preserve">
+    <value>Geri döngü testleri için Bluetooth yankı sunucusu</value>
+  </data>
+  <data name="ProFeatureMacros" xml:space="preserve">
+    <value>Tekrarlayan iş akışları için komut makroları</value>
+  </data>
+  <data name="ProFeatureExport" xml:space="preserve">
+    <value>Trafiği TXT / CSV olarak dışa aktarma</value>
+  </data>
+  <data name="ProOneTimeText.Text" xml:space="preserve">
+    <value>Tek seferlik satın alma — abonelik yok, sonsuza dek sizin.</value>
+  </data>
+  <data name="ProPriceSale" xml:space="preserve">
+    <value>İndirim — önceki fiyat {0}</value>
+  </data>
+  <data name="ServerProOnly" xml:space="preserve">
+    <value>Yankı sunucusu, geri döngü testleri için bilgisayarınızın içinde bir Bluetooth kartını simüle eder.</value>
+  </data>
+  <data name="TrialEndingTitle" xml:space="preserve">
+    <value>PRO deneme yakında bitiyor</value>
+  </data>
+  <data name="TrialEndingMessage" xml:space="preserve">
+    <value>{0} gün kaldı. Ön ayarlarınız ve makroleriniz kayıtlı kalır — Analizör'ün, yankı sunucusunun ve makroların kilidini açık tutmak için PRO satın alın.</value>
+  </data>
+  <data name="TrialEndedBarMessage" xml:space="preserve">
+    <value>Ön ayarlarınız ve makroleriniz hâlâ kayıtlı. Analizör'ü, yankı sunucusunu ve makroları tekrar kullanmak için PRO'nun kilidini açın.</value>
+  </data>
+  <data name="LicenseStatusFreeTrialAvailable" xml:space="preserve">
+    <value>Lisans: Ücretsiz (PRO aracı açtığınızda 14 günlük PRO deneme başlar)</value>
+  </data>
+</root>

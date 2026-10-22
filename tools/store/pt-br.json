@@ -1,0 +1,38 @@
+{
+"d": [
+"O BlueIDE é um conjunto de ferramentas Bluetooth rápido e moderno para Windows 10 e 11. Use-o como terminal serial Bluetooth Classic (RFCOMM/SPP) ou mude para o modo BLE para explorar serviços e características GATT.",
+"",
+"Criado com WinUI 3 e Fluent Design para makers, desenvolvedores de sistemas embarcados e IoT, engenheiros de QA de hardware e qualquer pessoa que precise ver o que um dispositivo Bluetooth realmente faz. Funciona com módulos seriais como HC-05, HC-06 e HM-10, placas ESP32 e Arduino e sensores e beacons BLE comerciais.",
+"",
+"GRÁTIS",
+"• Scanner em tempo real de dispositivos Bluetooth Classic e Low Energy com radar de intensidade de sinal (RSSI) e indicações de proximidade",
+"• Filtre por nome ou endereço MAC, oculte dispositivos sem nome, ordene por RSSI, nome ou visto por último e marque favoritos",
+"• Pareie, desfaça o pareamento e reconecte automaticamente quando a conexão cair",
+"• Terminal serial via RFCOMM/SPP: envie e receba texto UTF-8 ou HEX, fim de linha configurável, registro TX/RX colorido e histórico de comandos",
+"• Predefinições de comandos: salve, reutilize, importe e exporte para um arquivo",
+"• Temas claro, escuro e do sistema, lista de dispositivos compacta",
+"",
+"PRO (teste gratuito de 14 dias)",
+"• Analisador BLE GATT: explore serviços, características e descritores; leia, escreva e assine notificações; UUIDs padrão em linguagem simples",
+"• Servidor de eco Bluetooth integrado: simule uma placa Bluetooth no seu PC para testes de loopback, sem hardware extra",
+"• Macros e scripts de comandos para tarefas repetitivas",
+"• Exportação do registro de tráfego para TXT ou CSV",
+"",
+"COMO O PRO FUNCIONA",
+"O BlueIDE é gratuito para instalar e usar como terminal Bluetooth. O teste PRO começa na primeira vez que você abre uma ferramenta PRO e dura 14 dias. Depois, uma compra única no aplicativo desbloqueia o PRO permanentemente, sem assinatura. Suas predefinições e macros ficam sempre salvas.",
+"",
+"PRIVACIDADE",
+"Não é necessária conta. Os dados Bluetooth ficam no seu dispositivo, a menos que você exporte um registro por conta própria."
+],
+"f": [
+"Scanner em tempo real de dispositivos Bluetooth Classic e Low Energy (BLE) com radar RSSI",
+"Terminal serial via RFCOMM/SPP com modos texto e HEX",
+"Predefinições de comandos, histórico, importação e exportação",
+"Parear, reconexão automática, filtro por nome ou MAC, favoritos",
+"[PRO] Analisador BLE GATT: ler, escrever e assinar características",
+"[PRO] Servidor de eco integrado para testes de loopback sem hardware",
+"[PRO] Macros de comandos e exportação de tráfego para TXT / CSV"
+],
+"s": "Terminal Bluetooth (RFCOMM/SPP), scanner BLE e analisador GATT para Windows. Terminal grátis, ferramentas PRO com 14 dias de teste.",
+"k": ["terminal bluetooth", "scanner ble", "analisador gatt", "rfcomm spp", "terminal serial", "depurar bluetooth", "terminal hex"]
+}

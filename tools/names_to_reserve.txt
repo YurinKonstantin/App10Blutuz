@@ -1,0 +1,12 @@
+es-ES | BlueIDE: Terminal Bluetooth y analizador BLE | 44
+pt-BR | BlueIDE: Terminal Bluetooth e analisador scanner BLE | 52
+it-IT | BlueIDE: Terminale Bluetooth e scanner BLE | 42
+ko-KR | BlueIDE: Bluetooth 터미널 및 BLE 스캐너 | 32
+tr-TR | BlueIDE: Bluetooth Terminal ve BLE Tarayıcı | 43
+pl-PL | BlueIDE: Terminal Bluetooth i skaner BLE | 40
+nl-NL | BlueIDE: Bluetooth-terminal en BLE-scanner | 42
+id-ID | BlueIDE: Terminal Bluetooth dan Pemindai BLE | 44
+vi-VN | BlueIDE: Terminal Bluetooth và trình quét BLE | 45
+uk-UA | BlueIDE: Bluetooth-термінал і BLE-сканер | 40
+hi-IN | BlueIDE: ब्लूटूथ टर्मिनल और BLE स्कैनर | 38
+zh-TW | BlueIDE：藍牙終端機與 BLE 掃描器 | 22

@@ -1,0 +1,850 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ScanButton.Content" xml:space="preserve">
+    <value>검색</value>
+  </data>
+  <data name="StatusTextBlock.Text" xml:space="preserve">
+    <value>상태: 연결 끊김</value>
+  </data>
+  <data name="InputTextBox.PlaceholderText" xml:space="preserve">
+    <value>보낼 텍스트를 입력하세요...</value>
+  </data>
+  <data name="TerminalLogTextBox.PlaceholderText" xml:space="preserve">
+    <value>데이터 교환 로그가 여기에 표시됩니다...</value>
+  </data>
+  <data name="SendButton.Content" xml:space="preserve">
+    <value>보내기</value>
+  </data>
+  <data name="NavDevices.Content" xml:space="preserve">
+    <value>장치</value>
+  </data>
+  <data name="NavAnalyzer.Content" xml:space="preserve">
+    <value>LE 분석기</value>
+  </data>
+  <data name="MsgBtErrorTitle" xml:space="preserve">
+    <value>Bluetooth 오류</value>
+  </data>
+  <data name="MsgBtErrorContent" xml:space="preserve">
+    <value>이 장치에서 Bluetooth 어댑터를 찾을 수 없습니다.</value>
+  </data>
+  <data name="StatusPaired" xml:space="preserve">
+    <value>페어링됨</value>
+  </data>
+  <data name="StatusAvailable" xml:space="preserve">
+    <value>사용 가능</value>
+  </data>
+  <data name="ScanErrorTitle" xml:space="preserve">
+    <value>검색 오류</value>
+  </data>
+  <data name="MsgCompatErrorTitle" xml:space="preserve">
+    <value>호환성 오류</value>
+  </data>
+  <data name="MsgCompatErrorContent" xml:space="preserve">
+    <value>Bluetooth 어댑터가 필요한 작동 표준을 지원하지 않습니다.</value>
+  </data>
+  <data name="MsgBtOffTitle" xml:space="preserve">
+    <value>Bluetooth가 꺼져 있습니다</value>
+  </data>
+  <data name="MsgBtOffContent" xml:space="preserve">
+    <value>Windows 시스템 설정에서 Bluetooth를 켜 주세요.</value>
+  </data>
+  <data name="MsgInitErrorTitle" xml:space="preserve">
+    <value>초기화 오류</value>
+  </data>
+  <data name="MsgInitErrorContent" xml:space="preserve">
+    <value>Bluetooth 상태를 확인하지 못했습니다:</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>상태: 연결 중...</value>
+  </data>
+  <data name="StatusConnectedTo" xml:space="preserve">
+    <value>상태: 연결됨:</value>
+  </data>
+  <data name="StatusConnError" xml:space="preserve">
+    <value>상태: 연결 오류</value>
+  </data>
+  <data name="StatusDisconnected" xml:space="preserve">
+    <value>상태: 연결 끊김</value>
+  </data>
+  <data name="MsgConnErrorTitle" xml:space="preserve">
+    <value>연결 오류</value>
+  </data>
+  <data name="LogOutput" xml:space="preserve">
+    <value>[출력]</value>
+  </data>
+  <data name="LogInput" xml:space="preserve">
+    <value>[입력]</value>
+  </data>
+  <data name="LogSendError" xml:space="preserve">
+    <value>[전송 오류]</value>
+  </data>
+  <data name="LogConnLost" xml:space="preserve">
+    <value>[연결 끊김]</value>
+  </data>
+  <data name="ErrorNoSppProfile" xml:space="preserve">
+    <value>장치가 표준 직렬 포트 프로필(RFCOMM/SPP)을 지원하지 않습니다.</value>
+  </data>
+  <data name="ErrorDeviceAccess" xml:space="preserve">
+    <value>장치에 액세스하지 못했습니다.</value>
+  </data>
+  <data name="ScanButtonStop" xml:space="preserve">
+    <value>중지</value>
+  </data>
+  <data name="StartServerButton.Content" xml:space="preserve">
+    <value>서버 시작</value>
+  </data>
+  <data name="StopServerButton.Content" xml:space="preserve">
+    <value>서버 중지</value>
+  </data>
+  <data name="StatusServerListening" xml:space="preserve">
+    <value>서버: 연결 대기 중...</value>
+  </data>
+  <data name="StatusServerConnected" xml:space="preserve">
+    <value>서버: 클라이언트가 연결되었습니다!</value>
+  </data>
+  <data name="StatusServerStopped" xml:space="preserve">
+    <value>서버: 중지됨</value>
+  </data>
+  <data name="ScanButtonStart" xml:space="preserve">
+    <value>검색</value>
+  </data>
+  <data name="ShowUnknownSwitch.Header" xml:space="preserve">
+    <value>알 수 없는 장치 표시</value>
+  </data>
+  <data name="UnknownDeviceLabel" xml:space="preserve">
+    <value>[알 수 없는 장치]</value>
+  </data>
+  <data name="BtnConnect" xml:space="preserve">
+    <value>연결</value>
+  </data>
+  <data name="DisconnectButton.Content" xml:space="preserve">
+    <value>연결 끊기</value>
+  </data>
+  <data name="RadarVeryClose" xml:space="preserve">
+    <value>매우 가까움</value>
+  </data>
+  <data name="RadarInRadius" xml:space="preserve">
+    <value>범위 내</value>
+  </data>
+  <data name="RadarFarAway" xml:space="preserve">
+    <value>멀리 있음(약한 신호)</value>
+  </data>
+  <data name="AnalyzerTitle.Text" xml:space="preserve">
+    <value>Bluetooth LE 분석기 (PRO)</value>
+  </data>
+  <data name="AnalyzerSubtitle.Text" xml:space="preserve">
+    <value>장치의 GATT 특성 및 설명자 검사</value>
+  </data>
+  <data name="UnlockProButton.Content" xml:space="preserve">
+    <value>PRO 버전 잠금 해제</value>
+  </data>
+  <data name="ProPurchaseSuccessTitle" xml:space="preserve">
+    <value>성공!</value>
+  </data>
+  <data name="ProPurchaseSuccessContent" xml:space="preserve">
+    <value>PRO 버전이 활성화되었습니다. 모든 기능이 잠금 해제되었습니다!</value>
+  </data>
+  <data name="ProPurchaseFailTitle" xml:space="preserve">
+    <value>구매 오류</value>
+  </data>
+  <data name="ProPurchaseFailContent" xml:space="preserve">
+    <value>구매를 완료하지 못했습니다. 다시 시도해 주세요.</value>
+  </data>
+  <data name="AnalyzerPromoText.Text" xml:space="preserve">
+    <value>이 모듈은 Bluetooth Low Energy(BLE) 장치의 고급 진단을 위해 설계되었습니다. 무료 PRO 체험 후에도 분석기를 계속 사용하려면 PRO를 잠금 해제하세요.</value>
+  </data>
+  <data name="AnalyzerFeature1.Text" xml:space="preserve">
+    <value>• 숨겨진 GATT 서비스와 특성을 검색하고 읽기</value>
+  </data>
+  <data name="AnalyzerFeature2.Text" xml:space="preserve">
+    <value>• BLE 패킷 설명자 수정 및 전송</value>
+  </data>
+  <data name="AnalyzerFeature3.Text" xml:space="preserve">
+    <value>• 저수준 트래픽을 기록하고 지속적으로 캡처</value>
+  </data>
+  <data name="BtnScanBle.Content" xml:space="preserve">
+    <value>BLE 장치 찾기</value>
+  </data>
+  <data name="ValueLabel.Text" xml:space="preserve">
+    <value>값:</value>
+  </data>
+  <data name="BleComboPlaceholder" xml:space="preserve">
+    <value>BLE 장치 선택...</value>
+  </data>
+  <data name="BleDevicesHeader" xml:space="preserve">
+    <value>BLE 장치</value>
+  </data>
+  <data name="ErrorBleScanTitle" xml:space="preserve">
+    <value>검색 오류</value>
+  </data>
+  <data name="ErrorGattTitle" xml:space="preserve">
+    <value>GATT 오류</value>
+  </data>
+  <data name="ErrorConnBleTitle" xml:space="preserve">
+    <value>BLE 연결 오류</value>
+  </data>
+  <data name="ErrorNoBleDevice" xml:space="preserve">
+    <value>BLE 장치와 연결하지 못했습니다.</value>
+  </data>
+  <data name="CharClickToRead" xml:space="preserve">
+    <value>클릭하여 읽기</value>
+  </data>
+  <data name="CharWriteOnlyError" xml:space="preserve">
+    <value>오류: 쓰기 / 알림 전용</value>
+  </data>
+  <data name="CharEmptyBuffer" xml:space="preserve">
+    <value>데이터 버퍼가 비어 있음</value>
+  </data>
+  <data name="CharReadError" xml:space="preserve">
+    <value>읽기 오류. 상태:</value>
+  </data>
+  <data name="AppTitle" xml:space="preserve">
+    <value>BlueIDE: Bluetooth 터미널 및 BLE 스캐너</value>
+  </data>
+  <data name="ServerLockTitle" xml:space="preserve">
+    <value>BlueIDE PRO에서 사용 가능</value>
+  </data>
+  <data name="ServerLockContent" xml:space="preserve">
+    <value>내장 Bluetooth 에코 서버를 사용하면 PC에서 직접 무선 보드를 시뮬레이션하여 루프백 테스트를 할 수 있습니다. PRO 버전과 모든 고급 도구를 잠금 해제하시겠습니까?</value>
+  </data>
+  <data name="BtnBuyPro" xml:space="preserve">
+    <value>PRO 구매</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>취소</value>
+  </data>
+  <data name="AnalyzerHeader" xml:space="preserve">
+    <value>사용 가능한 GATT 서비스</value>
+  </data>
+  <data name="CharacteristicsHeader" xml:space="preserve">
+    <value>특성 및 데이터</value>
+  </data>
+  <data name="DialogOk" xml:space="preserve">
+    <value>확인</value>
+  </data>
+  <data name="ServerErrorTitle" xml:space="preserve">
+    <value>서버 오류</value>
+  </data>
+  <data name="BtnPair" xml:space="preserve">
+    <value>페어링</value>
+  </data>
+  <data name="BtnUnpair" xml:space="preserve">
+    <value>페어링 해제</value>
+  </data>
+  <data name="PairErrorTitle" xml:space="preserve">
+    <value>페어링 오류</value>
+  </data>
+  <data name="PairErrorContent" xml:space="preserve">
+    <value>페어링 실패:</value>
+  </data>
+  <data name="SearchBox.PlaceholderText" xml:space="preserve">
+    <value>이름 또는 MAC으로 필터...</value>
+  </data>
+  <data name="EmptyDevicesTitle.Text" xml:space="preserve">
+    <value>아직 장치 없음</value>
+  </data>
+  <data name="EmptyDevicesSubtitle.Text" xml:space="preserve">
+    <value>검색을 눌러 주변의 Classic 및 BLE 장치를 찾으세요.</value>
+  </data>
+  <data name="BtnClearLog.Content" xml:space="preserve">
+    <value>지우기</value>
+  </data>
+  <data name="BtnCopyLog.Content" xml:space="preserve">
+    <value>복사</value>
+  </data>
+  <data name="BtnAddPreset.Content" xml:space="preserve">
+    <value>+ 프리셋</value>
+  </data>
+  <data name="BtnRunMacro.Content" xml:space="preserve">
+    <value>매크로 실행</value>
+  </data>
+  <data name="HistoryCombo.PlaceholderText" xml:space="preserve">
+    <value>명령 기록</value>
+  </data>
+  <data name="SettingsSendAsHex.Header" xml:space="preserve">
+    <value>Hex로 전송</value>
+  </data>
+  <data name="SettingsTitle.Text" xml:space="preserve">
+    <value>설정</value>
+  </data>
+  <data name="SettingsAppearanceHeader.Text" xml:space="preserve">
+    <value>모양</value>
+  </data>
+  <data name="SettingsTheme.Header" xml:space="preserve">
+    <value>테마</value>
+  </data>
+  <data name="ThemeSystem.Content" xml:space="preserve">
+    <value>시스템</value>
+  </data>
+  <data name="ThemeLight.Content" xml:space="preserve">
+    <value>밝게</value>
+  </data>
+  <data name="ThemeDark.Content" xml:space="preserve">
+    <value>어둡게</value>
+  </data>
+  <data name="SettingsCompact.Header" xml:space="preserve">
+    <value>간략한 장치 목록</value>
+  </data>
+  <data name="SettingsScannerHeader.Text" xml:space="preserve">
+    <value>스캐너</value>
+  </data>
+  <data name="SettingsSort.Header" xml:space="preserve">
+    <value>기본 정렬</value>
+  </data>
+  <data name="SortRssi.Content" xml:space="preserve">
+    <value>RSSI순</value>
+  </data>
+  <data name="SortName.Content" xml:space="preserve">
+    <value>이름순</value>
+  </data>
+  <data name="SortRecent.Content" xml:space="preserve">
+    <value>최근 발견순</value>
+  </data>
+  <data name="SettingsTerminalHeader.Text" xml:space="preserve">
+    <value>터미널</value>
+  </data>
+  <data name="SettingsLineEnding.Header" xml:space="preserve">
+    <value>줄 끝</value>
+  </data>
+  <data name="SettingsAutoReconnect.Header" xml:space="preserve">
+    <value>연결이 끊기면 자동으로 다시 연결</value>
+  </data>
+  <data name="SettingsPresetsHeader.Text" xml:space="preserve">
+    <value>명령 프리셋</value>
+  </data>
+  <data name="BtnExportPresets.Content" xml:space="preserve">
+    <value>프리셋 내보내기</value>
+  </data>
+  <data name="BtnImportPresets.Content" xml:space="preserve">
+    <value>프리셋 가져오기</value>
+  </data>
+  <data name="SettingsAboutHeader.Text" xml:space="preserve">
+    <value>정보</value>
+  </data>
+  <data name="SettingsLicenseHeader.Text" xml:space="preserve">
+    <value>라이선스</value>
+  </data>
+  <data name="SettingsLicenseTitle.Text" xml:space="preserve">
+    <value>BlueIDE PRO</value>
+  </data>
+  <data name="TrialBannerTitle" xml:space="preserve">
+    <value>PRO 체험 중</value>
+  </data>
+  <data name="TrialBannerMessage" xml:space="preserve">
+    <value>{0}일 남음. 체험 후에도 분석기, 에코 서버, 매크로를 사용하려면 PRO를 구매하세요.</value>
+  </data>
+  <data name="TrialEndedTitle" xml:space="preserve">
+    <value>PRO 체험 종료</value>
+  </data>
+  <data name="TrialEndedContent" xml:space="preserve">
+    <value>14일 PRO 체험이 종료되었습니다. BLE 분석기, 에코 서버, 매크로를 계속 사용하려면 PRO를 잠금 해제하세요.</value>
+  </data>
+  <data name="LicenseStatusTrial" xml:space="preserve">
+    <value>라이선스: PRO 체험({0}일 남음)</value>
+  </data>
+  <data name="LicenseStatusPro" xml:space="preserve">
+    <value>라이선스: BlueIDE PRO</value>
+  </data>
+  <data name="LicenseStatusFree" xml:space="preserve">
+    <value>라이선스: 무료(체험 종료)</value>
+  </data>
+  <data name="BtnRefreshLicense" xml:space="preserve">
+    <value>구매 복원</value>
+  </data>
+  <data name="LicenseRestoreTitle" xml:space="preserve">
+    <value>구매 복원</value>
+  </data>
+  <data name="LicenseRestoreFound" xml:space="preserve">
+    <value>BlueIDE PRO 구매가 이 장치에서 활성화되어 있습니다.</value>
+  </data>
+  <data name="LicenseRestoreNotFound" xml:space="preserve">
+    <value>이 장치에서 이 Microsoft 계정의 활성 BlueIDE PRO 구매를 찾을 수 없습니다.</value>
+  </data>
+  <data name="SettingsAboutText.Text" xml:space="preserve">
+    <value>BlueIDE — 메이커와 엔지니어를 위한 Bluetooth 터미널 및 BLE GATT 분석기.</value>
+  </data>
+  <data name="BtnRateApp.Content" xml:space="preserve">
+    <value>Microsoft Store에서 평가</value>
+  </data>
+  <data name="BtnPrivacyPolicy" xml:space="preserve">
+    <value>개인 정보 보호 정책</value>
+  </data>
+  <data name="PrivacyPolicyTitle" xml:space="preserve">
+    <value>개인 정보 보호 정책</value>
+  </data>
+  <data name="PrivacyPolicyStoreFallback" xml:space="preserve">
+    <value>브라우저를 열 수 없습니다. 개인 정보 보호 정책은 Microsoft Store의 BlueIDE 페이지에서 확인할 수 있습니다.</value>
+  </data>
+  <data name="BtnShowOnboarding.Content" xml:space="preserve">
+    <value>시작 팁 표시</value>
+  </data>
+  <data name="ExportSuccessTitle" xml:space="preserve">
+    <value>내보내기 완료</value>
+  </data>
+  <data name="ExportSuccessContent" xml:space="preserve">
+    <value>프리셋을 내보냈습니다.</value>
+  </data>
+  <data name="ImportSuccessTitle" xml:space="preserve">
+    <value>가져오기 완료</value>
+  </data>
+  <data name="ImportSuccessContent" xml:space="preserve">
+    <value>프리셋을 가져왔습니다.</value>
+  </data>
+  <data name="OnboardTitle" xml:space="preserve">
+    <value>BlueIDE에 오신 것을 환영합니다</value>
+  </data>
+  <data name="OnboardStep1" xml:space="preserve">
+    <value>1. 주변의 Classic 및 BLE 장치를 검색하세요.</value>
+  </data>
+  <data name="OnboardStep2" xml:space="preserve">
+    <value>2. 필요하면 페어링한 다음 SPP 터미널용 연결을 누르세요.</value>
+  </data>
+  <data name="OnboardStep3" xml:space="preserve">
+    <value>3. PRO 도구에는 처음 사용할 때 시작되는 14일 체험이 포함됩니다(분석기, 에코 서버, 매크로).</value>
+  </data>
+  <data name="OnboardGotIt" xml:space="preserve">
+    <value>확인</value>
+  </data>
+  <data name="StatusReconnecting" xml:space="preserve">
+    <value>다시 연결 중...</value>
+  </data>
+  <data name="ErrorInvalidHex" xml:space="preserve">
+    <value>잘못된 16진수 입력입니다.</value>
+  </data>
+  <data name="AddPresetTitle" xml:space="preserve">
+    <value>프리셋 추가</value>
+  </data>
+  <data name="PresetNamePlaceholder" xml:space="preserve">
+    <value>프리셋 이름</value>
+  </data>
+  <data name="MacroProOnly" xml:space="preserve">
+    <value>명령 매크로는 BlueIDE PRO가 필요합니다.</value>
+  </data>
+  <data name="PresetPayloadPlaceholder" xml:space="preserve">
+    <value>명령 / 페이로드</value>
+  </data>
+  <data name="PresetEmptyMessage" xml:space="preserve">
+    <value>프리셋으로 저장할 명령을 입력하세요.</value>
+  </data>
+  <data name="MacroNoPresets" xml:space="preserve">
+    <value>매크로를 실행하기 전에 프리셋을 하나 이상 추가하세요.</value>
+  </data>
+  <data name="MacroNotConnected" xml:space="preserve">
+    <value>먼저 장치에 연결하거나 에코 서버를 시작하세요.</value>
+  </data>
+  <data name="ServiceSppDefault" xml:space="preserve">
+    <value>직렬 포트(SPP)</value>
+  </data>
+  <data name="BtnRead.Content" xml:space="preserve">
+    <value>읽기</value>
+  </data>
+  <data name="BtnWrite.Content" xml:space="preserve">
+    <value>쓰기</value>
+  </data>
+  <data name="BtnSubscribe.Content" xml:space="preserve">
+    <value>구독</value>
+  </data>
+  <data name="BtnUnsubscribe" xml:space="preserve">
+    <value>구독 취소</value>
+  </data>
+  <data name="WriteBox.PlaceholderText" xml:space="preserve">
+    <value>쓸 값...</value>
+  </data>
+  <data name="DescriptorsHeader.Text" xml:space="preserve">
+    <value>설명자</value>
+  </data>
+  <data name="TrafficLogHeader.Text" xml:space="preserve">
+    <value>트래픽 로그</value>
+  </data>
+  <data name="BtnExportTxt.Content" xml:space="preserve">
+    <value>TXT 내보내기</value>
+  </data>
+  <data name="BtnExportCsv.Content" xml:space="preserve">
+    <value>CSV 내보내기</value>
+  </data>
+  <data name="BtnRunScript.Content" xml:space="preserve">
+    <value>스크립트 실행</value>
+  </data>
+  <data name="BleFilterBox.PlaceholderText" xml:space="preserve">
+    <value>이름/MAC/UUID 필터...</value>
+  </data>
+  <data name="SvcBattery" xml:space="preserve">
+    <value>배터리 서비스</value>
+  </data>
+  <data name="SvcDeviceInfo" xml:space="preserve">
+    <value>장치 정보</value>
+  </data>
+  <data name="SvcHeartRate" xml:space="preserve">
+    <value>심박수</value>
+  </data>
+  <data name="SvcHid" xml:space="preserve">
+    <value>휴먼 인터페이스 장치</value>
+  </data>
+  <data name="SvcGenericAccess" xml:space="preserve">
+    <value>일반 액세스</value>
+  </data>
+  <data name="SvcGenericAttribute" xml:space="preserve">
+    <value>일반 특성</value>
+  </data>
+  <data name="SvcCustom" xml:space="preserve">
+    <value>사용자 지정 서비스</value>
+  </data>
+  <data name="CharBatteryLevel" xml:space="preserve">
+    <value>배터리 잔량</value>
+  </data>
+  <data name="CharManufacturer" xml:space="preserve">
+    <value>제조업체 이름</value>
+  </data>
+  <data name="CharModelNumber" xml:space="preserve">
+    <value>모델 번호</value>
+  </data>
+  <data name="CharHeartRateMeas" xml:space="preserve">
+    <value>심박수 측정</value>
+  </data>
+  <data name="CharDeviceName" xml:space="preserve">
+    <value>장치 이름</value>
+  </data>
+  <data name="CharCustom" xml:space="preserve">
+    <value>사용자 지정 특성</value>
+  </data>
+  <data name="DescCccd" xml:space="preserve">
+    <value>클라이언트 특성 구성</value>
+  </data>
+  <data name="DescUserDescription" xml:space="preserve">
+    <value>특성 사용자 설명</value>
+  </data>
+  <data name="DescCustom" xml:space="preserve">
+    <value>설명자</value>
+  </data>
+  <data name="EmptyTerminalTitle.Text" xml:space="preserve">
+    <value>터미널 준비됨</value>
+  </data>
+  <data name="EmptyTerminalSubtitle.Text" xml:space="preserve">
+    <value>Classic 장치를 선택하고 연결을 눌러 데이터를 주고받으세요.</value>
+  </data>
+  <data name="EmptyGattTitle.Text" xml:space="preserve">
+    <value>GATT 서비스 없음</value>
+  </data>
+  <data name="EmptyGattSubtitle.Text" xml:space="preserve">
+    <value>목록에서 BLE 장치를 선택하여 서비스를 살펴보세요.</value>
+  </data>
+  <data name="EmptyBleDevicesTitle.Text" xml:space="preserve">
+    <value>BLE 장치 없음</value>
+  </data>
+  <data name="EmptyBleDevicesSubtitle.Text" xml:space="preserve">
+    <value>BLE 검색을 눌러 주변의 광고 장치를 찾으세요.</value>
+  </data>
+  <data name="EmptyCharTitle.Text" xml:space="preserve">
+    <value>선택한 특성 없음</value>
+  </data>
+  <data name="EmptyCharSubtitle.Text" xml:space="preserve">
+    <value>GATT 트리에서 특성을 선택하여 읽기, 쓰기 또는 구독하세요.</value>
+  </data>
+  <data name="SectionSelectedChar.Text" xml:space="preserve">
+    <value>선택한 특성</value>
+  </data>
+  <data name="SectionReadNotify.Text" xml:space="preserve">
+    <value>읽기 / 알림</value>
+  </data>
+  <data name="SectionWrite.Text" xml:space="preserve">
+    <value>쓰기</value>
+  </data>
+  <data name="SectionScript.Text" xml:space="preserve">
+    <value>스크립트</value>
+  </data>
+  <data name="WriteFormatHex.Content" xml:space="preserve">
+    <value>Hex</value>
+  </data>
+  <data name="WriteFormatText.Content" xml:space="preserve">
+    <value>텍스트</value>
+  </data>
+  <data name="WriteFormatUint8.Content" xml:space="preserve">
+    <value>Uint8</value>
+  </data>
+  <data name="BtnWriteCccd.Content" xml:space="preserve">
+    <value>CCCD 알림 쓰기</value>
+  </data>
+  <data name="ScriptBox.PlaceholderText" xml:space="preserve">
+    <value># WAIT 200
+# READ 2a19
+# WRITE 2a39 hex:01</value>
+  </data>
+  <data name="ServiceCombo.PlaceholderText" xml:space="preserve">
+    <value>RFCOMM 서비스</value>
+  </data>
+  <data name="FavoriteButton.AutomationProperties.Name" xml:space="preserve">
+    <value>즐겨찾기</value>
+  </data>
+  <data name="ShowUnknownMenuItem.Text" xml:space="preserve">
+    <value>알 수 없는 장치 표시</value>
+  </data>
+  
+  
+  <data name="ShellStatusConnected" xml:space="preserve">
+    <value>연결됨</value>
+  </data>
+  <data name="ShellStatusConnectedTo" xml:space="preserve">
+    <value>연결됨:</value>
+  </data>
+  <data name="ShellStatusDisconnected" xml:space="preserve">
+    <value>연결 끊김</value>
+  </data>
+  <data name="SettingsThemeTitle.Text" xml:space="preserve">
+    <value>테마</value>
+  </data>
+  <data name="SettingsThemeDesc.Text" xml:space="preserve">
+    <value>시스템, 밝게 또는 어둡게 모양.</value>
+  </data>
+  <data name="SettingsCompactTitle.Text" xml:space="preserve">
+    <value>간략한 밀도</value>
+  </data>
+  <data name="SettingsCompactDesc.Text" xml:space="preserve">
+    <value>장치 목록과 도구 모음의 간격을 좁힙니다.</value>
+  </data>
+  <data name="SettingsSortTitle.Text" xml:space="preserve">
+    <value>기본 정렬</value>
+  </data>
+  <data name="SettingsSortDesc.Text" xml:space="preserve">
+    <value>검색 후 장치를 정렬하는 방식입니다.</value>
+  </data>
+  <data name="SettingsLineEndingTitle.Text" xml:space="preserve">
+    <value>줄 끝</value>
+  </data>
+  <data name="SettingsLineEndingDesc.Text" xml:space="preserve">
+    <value>터미널에서 보낼 때 텍스트 뒤에 추가됩니다.</value>
+  </data>
+  <data name="SettingsSendAsHexTitle.Text" xml:space="preserve">
+    <value>Hex로 전송</value>
+  </data>
+  <data name="SettingsSendAsHexDesc.Text" xml:space="preserve">
+    <value>기본적으로 입력을 16진수 바이트로 처리합니다.</value>
+  </data>
+  <data name="SettingsAutoReconnectTitle.Text" xml:space="preserve">
+    <value>자동 다시 연결</value>
+  </data>
+  <data name="SettingsAutoReconnectDesc.Text" xml:space="preserve">
+    <value>RFCOMM 연결이 끊기면 다시 연결을 시도합니다.</value>
+  </data>
+  <data name="SettingsPresetsTitle.Text" xml:space="preserve">
+    <value>가져오기 / 내보내기</value>
+  </data>
+  <data name="SettingsPresetsDesc.Text" xml:space="preserve">
+    <value>명령 프리셋을 파일로 백업하거나 복원합니다.</value>
+  </data>
+  <data name="LineEndingLf.Content" xml:space="preserve">
+    <value>LF (\n)</value>
+  </data>
+  <data name="LineEndingCrLf.Content" xml:space="preserve">
+    <value>CRLF (\r\n)</value>
+  </data>
+  <data name="LineEndingCr.Content" xml:space="preserve">
+    <value>CR (\r)</value>
+  </data>
+  <data name="LineEndingNone.Content" xml:space="preserve">
+    <value>없음</value>
+  </data>
+  <data name="TipNext" xml:space="preserve">
+    <value>다음</value>
+  </data>
+  <data name="TipSkip" xml:space="preserve">
+    <value>건너뛰기</value>
+  </data>
+  <data name="TipDone" xml:space="preserve">
+    <value>확인</value>
+  </data>
+  <data name="TipScanTitle" xml:space="preserve">
+    <value>장치 검색</value>
+  </data>
+  <data name="TipScanSubtitle" xml:space="preserve">
+    <value>검색을 시작하여 주변의 Classic 및 BLE 장치를 찾으세요.</value>
+  </data>
+  <data name="TipDevicesTitle" xml:space="preserve">
+    <value>페어링 및 연결</value>
+  </data>
+  <data name="TipDevicesSubtitle" xml:space="preserve">
+    <value>필요하면 페어링을 사용한 다음 SPP 터미널용 연결을 누르세요.</value>
+  </data>
+  <data name="TipTerminalTitle" xml:space="preserve">
+    <value>명령 보내기</value>
+  </data>
+  <data name="TipTerminalSubtitle" xml:space="preserve">
+    <value>여기에 입력하고 보내기를 누르세요. TX 및 RX 트래픽이 로그에 색상으로 구분되어 표시됩니다.</value>
+  </data>
+  <data name="TipSessionTitle" xml:space="preserve">
+    <value>세션 유지</value>
+  </data>
+  <data name="TipSessionSubtitle" xml:space="preserve">
+    <value>탭을 전환해도 RFCOMM 연결이 유지됩니다. 상태는 여기와 탐색 창에 표시됩니다.</value>
+  </data>
+  <data name="TipAnalyzerTitle" xml:space="preserve">
+    <value>BLE 분석기</value>
+  </data>
+  <data name="TipAnalyzerSubtitle" xml:space="preserve">
+    <value>BLE 광고 장치를 검색하고 장치를 선택한 다음 GATT 서비스와 특성을 살펴보세요.</value>
+  </data>
+  <data name="DisconnectWarningBar.Title" xml:space="preserve">
+    <value>세션 유지됨</value>
+  </data>
+  <data name="DisconnectWarningBar.Message" xml:space="preserve">
+    <value>탭을 전환하는 동안에도 RFCOMM 연결이 활성 상태로 유지됩니다.</value>
+  </data>
+  <data name="AppDescription" xml:space="preserve">
+    <value>전문 Bluetooth 터미널(RFCOMM/SPP), 에코 서버 및 저수준 BLE GATT 분석 도구.</value>
+  </data>
+  <data name="BtnBuyProWithPrice" xml:space="preserve">
+    <value>PRO 구매 — {0}</value>
+  </data>
+  <data name="ProFeaturesHeader" xml:space="preserve">
+    <value>BlueIDE PRO에 포함된 기능:</value>
+  </data>
+  <data name="ProFeatureAnalyzer" xml:space="preserve">
+    <value>BLE GATT 분석기: 읽기, 쓰기, 알림</value>
+  </data>
+  <data name="ProFeatureServer" xml:space="preserve">
+    <value>루프백 테스트용 Bluetooth 에코 서버</value>
+  </data>
+  <data name="ProFeatureMacros" xml:space="preserve">
+    <value>반복 작업을 위한 명령 매크로</value>
+  </data>
+  <data name="ProFeatureExport" xml:space="preserve">
+    <value>트래픽을 TXT / CSV로 내보내기</value>
+  </data>
+  <data name="ProOneTimeText.Text" xml:space="preserve">
+    <value>일회성 구매 — 구독 없이 영구 소장.</value>
+  </data>
+  <data name="ProPriceSale" xml:space="preserve">
+    <value>할인 — 기존 {0}</value>
+  </data>
+  <data name="ServerProOnly" xml:space="preserve">
+    <value>에코 서버는 루프백 테스트를 위해 PC에서 Bluetooth 보드를 시뮬레이션합니다.</value>
+  </data>
+  <data name="TrialEndingTitle" xml:space="preserve">
+    <value>PRO 체험이 곧 종료됩니다</value>
+  </data>
+  <data name="TrialEndingMessage" xml:space="preserve">
+    <value>{0}일 남음. 프리셋과 매크로는 계속 저장됩니다 — 분석기, 에코 서버, 매크로를 계속 사용하려면 PRO를 구매하세요.</value>
+  </data>
+  <data name="TrialEndedBarMessage" xml:space="preserve">
+    <value>프리셋과 매크로는 계속 저장되어 있습니다. 분석기, 에코 서버, 매크로를 다시 사용하려면 PRO를 잠금 해제하세요.</value>
+  </data>
+  <data name="LicenseStatusFreeTrialAvailable" xml:space="preserve">
+    <value>라이선스: 무료(PRO 도구를 열면 14일 PRO 체험이 시작됩니다)</value>
+  </data>
+</root>

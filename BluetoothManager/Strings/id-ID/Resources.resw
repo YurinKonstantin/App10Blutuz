@@ -1,0 +1,850 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ScanButton.Content" xml:space="preserve">
+    <value>Pindai</value>
+  </data>
+  <data name="StatusTextBlock.Text" xml:space="preserve">
+    <value>Status: Terputus</value>
+  </data>
+  <data name="InputTextBox.PlaceholderText" xml:space="preserve">
+    <value>Masukkan teks untuk dikirim...</value>
+  </data>
+  <data name="TerminalLogTextBox.PlaceholderText" xml:space="preserve">
+    <value>Log pertukaran data akan muncul di sini...</value>
+  </data>
+  <data name="SendButton.Content" xml:space="preserve">
+    <value>Kirim</value>
+  </data>
+  <data name="NavDevices.Content" xml:space="preserve">
+    <value>Perangkat</value>
+  </data>
+  <data name="NavAnalyzer.Content" xml:space="preserve">
+    <value>Penganalisis LE</value>
+  </data>
+  <data name="MsgBtErrorTitle" xml:space="preserve">
+    <value>Kesalahan Bluetooth</value>
+  </data>
+  <data name="MsgBtErrorContent" xml:space="preserve">
+    <value>Adaptor Bluetooth tidak ditemukan pada perangkat ini.</value>
+  </data>
+  <data name="StatusPaired" xml:space="preserve">
+    <value>Terpasang</value>
+  </data>
+  <data name="StatusAvailable" xml:space="preserve">
+    <value>Tersedia</value>
+  </data>
+  <data name="ScanErrorTitle" xml:space="preserve">
+    <value>Kesalahan Pemindaian</value>
+  </data>
+  <data name="MsgCompatErrorTitle" xml:space="preserve">
+    <value>Kesalahan Kompatibilitas</value>
+  </data>
+  <data name="MsgCompatErrorContent" xml:space="preserve">
+    <value>Adaptor Bluetooth Anda tidak mendukung standar operasi yang diperlukan.</value>
+  </data>
+  <data name="MsgBtOffTitle" xml:space="preserve">
+    <value>Bluetooth Nonaktif</value>
+  </data>
+  <data name="MsgBtOffContent" xml:space="preserve">
+    <value>Aktifkan Bluetooth di pengaturan sistem Windows.</value>
+  </data>
+  <data name="MsgInitErrorTitle" xml:space="preserve">
+    <value>Kesalahan Inisialisasi</value>
+  </data>
+  <data name="MsgInitErrorContent" xml:space="preserve">
+    <value>Gagal memeriksa status Bluetooth:</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>Status: Menghubungkan...</value>
+  </data>
+  <data name="StatusConnectedTo" xml:space="preserve">
+    <value>Status: Terhubung ke</value>
+  </data>
+  <data name="StatusConnError" xml:space="preserve">
+    <value>Status: Kesalahan koneksi</value>
+  </data>
+  <data name="StatusDisconnected" xml:space="preserve">
+    <value>Status: Terputus</value>
+  </data>
+  <data name="MsgConnErrorTitle" xml:space="preserve">
+    <value>Kesalahan Koneksi</value>
+  </data>
+  <data name="LogOutput" xml:space="preserve">
+    <value>[KELUAR]</value>
+  </data>
+  <data name="LogInput" xml:space="preserve">
+    <value>[MASUK]</value>
+  </data>
+  <data name="LogSendError" xml:space="preserve">
+    <value>[KESALAHAN KIRIM]</value>
+  </data>
+  <data name="LogConnLost" xml:space="preserve">
+    <value>[KONEKSI TERPUTUS]</value>
+  </data>
+  <data name="ErrorNoSppProfile" xml:space="preserve">
+    <value>Perangkat tidak mendukung profil port serial standar (RFCOMM/SPP).</value>
+  </data>
+  <data name="ErrorDeviceAccess" xml:space="preserve">
+    <value>Gagal mengakses perangkat.</value>
+  </data>
+  <data name="ScanButtonStop" xml:space="preserve">
+    <value>Berhenti</value>
+  </data>
+  <data name="StartServerButton.Content" xml:space="preserve">
+    <value>Mulai Server</value>
+  </data>
+  <data name="StopServerButton.Content" xml:space="preserve">
+    <value>Hentikan Server</value>
+  </data>
+  <data name="StatusServerListening" xml:space="preserve">
+    <value>Server: Menunggu koneksi...</value>
+  </data>
+  <data name="StatusServerConnected" xml:space="preserve">
+    <value>Server: Klien terhubung!</value>
+  </data>
+  <data name="StatusServerStopped" xml:space="preserve">
+    <value>Server: Dihentikan</value>
+  </data>
+  <data name="ScanButtonStart" xml:space="preserve">
+    <value>Pindai</value>
+  </data>
+  <data name="ShowUnknownSwitch.Header" xml:space="preserve">
+    <value>Tampilkan perangkat tidak dikenal</value>
+  </data>
+  <data name="UnknownDeviceLabel" xml:space="preserve">
+    <value>[Perangkat Tidak Dikenal]</value>
+  </data>
+  <data name="BtnConnect" xml:space="preserve">
+    <value>Hubungkan</value>
+  </data>
+  <data name="DisconnectButton.Content" xml:space="preserve">
+    <value>Putuskan</value>
+  </data>
+  <data name="RadarVeryClose" xml:space="preserve">
+    <value>Sangat Dekat</value>
+  </data>
+  <data name="RadarInRadius" xml:space="preserve">
+    <value>Dalam Jangkauan</value>
+  </data>
+  <data name="RadarFarAway" xml:space="preserve">
+    <value>Jauh (Sinyal Lemah)</value>
+  </data>
+  <data name="AnalyzerTitle.Text" xml:space="preserve">
+    <value>Penganalisis Bluetooth LE (PRO)</value>
+  </data>
+  <data name="AnalyzerSubtitle.Text" xml:space="preserve">
+    <value>Inspeksi karakteristik dan deskriptor GATT perangkat</value>
+  </data>
+  <data name="UnlockProButton.Content" xml:space="preserve">
+    <value>Buka Kunci Versi PRO</value>
+  </data>
+  <data name="ProPurchaseSuccessTitle" xml:space="preserve">
+    <value>Berhasil!</value>
+  </data>
+  <data name="ProPurchaseSuccessContent" xml:space="preserve">
+    <value>Versi PRO berhasil diaktifkan. Semua fitur terbuka!</value>
+  </data>
+  <data name="ProPurchaseFailTitle" xml:space="preserve">
+    <value>Kesalahan Pembelian</value>
+  </data>
+  <data name="ProPurchaseFailContent" xml:space="preserve">
+    <value>Gagal menyelesaikan pembelian. Silakan coba lagi.</value>
+  </data>
+  <data name="AnalyzerPromoText.Text" xml:space="preserve">
+    <value>Modul ini dirancang untuk diagnostik lanjutan perangkat Bluetooth Low Energy (BLE). Setelah uji coba PRO gratis, buka kunci PRO untuk mempertahankan akses penuh ke Penganalisis.</value>
+  </data>
+  <data name="AnalyzerFeature1.Text" xml:space="preserve">
+    <value>• Temukan dan baca layanan serta karakteristik GATT tersembunyi</value>
+  </data>
+  <data name="AnalyzerFeature2.Text" xml:space="preserve">
+    <value>• Ubah dan kirim deskriptor paket BLE</value>
+  </data>
+  <data name="AnalyzerFeature3.Text" xml:space="preserve">
+    <value>• Catat dan tangkap lalu lintas tingkat rendah secara berkelanjutan</value>
+  </data>
+  <data name="BtnScanBle.Content" xml:space="preserve">
+    <value>Temukan Perangkat BLE</value>
+  </data>
+  <data name="ValueLabel.Text" xml:space="preserve">
+    <value>Nilai:</value>
+  </data>
+  <data name="BleComboPlaceholder" xml:space="preserve">
+    <value>Pilih Perangkat BLE...</value>
+  </data>
+  <data name="BleDevicesHeader" xml:space="preserve">
+    <value>Perangkat BLE</value>
+  </data>
+  <data name="ErrorBleScanTitle" xml:space="preserve">
+    <value>Kesalahan Pemindaian</value>
+  </data>
+  <data name="ErrorGattTitle" xml:space="preserve">
+    <value>Kesalahan GATT</value>
+  </data>
+  <data name="ErrorConnBleTitle" xml:space="preserve">
+    <value>Kesalahan Koneksi BLE</value>
+  </data>
+  <data name="ErrorNoBleDevice" xml:space="preserve">
+    <value>Gagal membuat koneksi dengan perangkat BLE.</value>
+  </data>
+  <data name="CharClickToRead" xml:space="preserve">
+    <value>Klik untuk membaca</value>
+  </data>
+  <data name="CharWriteOnlyError" xml:space="preserve">
+    <value>Kesalahan: Hanya Tulis / Notifikasi</value>
+  </data>
+  <data name="CharEmptyBuffer" xml:space="preserve">
+    <value>Buffer data kosong</value>
+  </data>
+  <data name="CharReadError" xml:space="preserve">
+    <value>Kesalahan baca. Status:</value>
+  </data>
+  <data name="AppTitle" xml:space="preserve">
+    <value>BlueIDE: Terminal Bluetooth dan Pemindai BLE</value>
+  </data>
+  <data name="ServerLockTitle" xml:space="preserve">
+    <value>Tersedia di BlueIDE PRO</value>
+  </data>
+  <data name="ServerLockContent" xml:space="preserve">
+    <value>Server gema Bluetooth bawaan memungkinkan Anda mensimulasikan papan nirkabel langsung di PC untuk pengujian loopback. Ingin membuka kunci versi PRO dan semua alat lanjutan?</value>
+  </data>
+  <data name="BtnBuyPro" xml:space="preserve">
+    <value>Beli PRO</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Batal</value>
+  </data>
+  <data name="AnalyzerHeader" xml:space="preserve">
+    <value>Layanan GATT yang Tersedia</value>
+  </data>
+  <data name="CharacteristicsHeader" xml:space="preserve">
+    <value>Karakteristik &amp; Data</value>
+  </data>
+  <data name="DialogOk" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="ServerErrorTitle" xml:space="preserve">
+    <value>Kesalahan Server</value>
+  </data>
+  <data name="BtnPair" xml:space="preserve">
+    <value>Pasangkan</value>
+  </data>
+  <data name="BtnUnpair" xml:space="preserve">
+    <value>Lepas pasangan</value>
+  </data>
+  <data name="PairErrorTitle" xml:space="preserve">
+    <value>Kesalahan Pemasangan</value>
+  </data>
+  <data name="PairErrorContent" xml:space="preserve">
+    <value>Pemasangan gagal:</value>
+  </data>
+  <data name="SearchBox.PlaceholderText" xml:space="preserve">
+    <value>Filter berdasarkan nama atau MAC...</value>
+  </data>
+  <data name="EmptyDevicesTitle.Text" xml:space="preserve">
+    <value>Belum ada perangkat</value>
+  </data>
+  <data name="EmptyDevicesSubtitle.Text" xml:space="preserve">
+    <value>Ketuk Pindai untuk menemukan perangkat Classic dan BLE di sekitar.</value>
+  </data>
+  <data name="BtnClearLog.Content" xml:space="preserve">
+    <value>Hapus</value>
+  </data>
+  <data name="BtnCopyLog.Content" xml:space="preserve">
+    <value>Salin</value>
+  </data>
+  <data name="BtnAddPreset.Content" xml:space="preserve">
+    <value>+ Preset</value>
+  </data>
+  <data name="BtnRunMacro.Content" xml:space="preserve">
+    <value>Jalankan makro</value>
+  </data>
+  <data name="HistoryCombo.PlaceholderText" xml:space="preserve">
+    <value>Riwayat perintah</value>
+  </data>
+  <data name="SettingsSendAsHex.Header" xml:space="preserve">
+    <value>Kirim sebagai Hex</value>
+  </data>
+  <data name="SettingsTitle.Text" xml:space="preserve">
+    <value>Pengaturan</value>
+  </data>
+  <data name="SettingsAppearanceHeader.Text" xml:space="preserve">
+    <value>Tampilan</value>
+  </data>
+  <data name="SettingsTheme.Header" xml:space="preserve">
+    <value>Tema</value>
+  </data>
+  <data name="ThemeSystem.Content" xml:space="preserve">
+    <value>Sistem</value>
+  </data>
+  <data name="ThemeLight.Content" xml:space="preserve">
+    <value>Terang</value>
+  </data>
+  <data name="ThemeDark.Content" xml:space="preserve">
+    <value>Gelap</value>
+  </data>
+  <data name="SettingsCompact.Header" xml:space="preserve">
+    <value>Daftar perangkat ringkas</value>
+  </data>
+  <data name="SettingsScannerHeader.Text" xml:space="preserve">
+    <value>Pemindai</value>
+  </data>
+  <data name="SettingsSort.Header" xml:space="preserve">
+    <value>Urutan default</value>
+  </data>
+  <data name="SortRssi.Content" xml:space="preserve">
+    <value>Menurut RSSI</value>
+  </data>
+  <data name="SortName.Content" xml:space="preserve">
+    <value>Menurut nama</value>
+  </data>
+  <data name="SortRecent.Content" xml:space="preserve">
+    <value>Terakhir terlihat</value>
+  </data>
+  <data name="SettingsTerminalHeader.Text" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="SettingsLineEnding.Header" xml:space="preserve">
+    <value>Akhir baris</value>
+  </data>
+  <data name="SettingsAutoReconnect.Header" xml:space="preserve">
+    <value>Sambungkan ulang otomatis saat terputus</value>
+  </data>
+  <data name="SettingsPresetsHeader.Text" xml:space="preserve">
+    <value>Preset perintah</value>
+  </data>
+  <data name="BtnExportPresets.Content" xml:space="preserve">
+    <value>Ekspor preset</value>
+  </data>
+  <data name="BtnImportPresets.Content" xml:space="preserve">
+    <value>Impor preset</value>
+  </data>
+  <data name="SettingsAboutHeader.Text" xml:space="preserve">
+    <value>Tentang</value>
+  </data>
+  <data name="SettingsLicenseHeader.Text" xml:space="preserve">
+    <value>Lisensi</value>
+  </data>
+  <data name="SettingsLicenseTitle.Text" xml:space="preserve">
+    <value>BlueIDE PRO</value>
+  </data>
+  <data name="TrialBannerTitle" xml:space="preserve">
+    <value>Uji coba PRO aktif</value>
+  </data>
+  <data name="TrialBannerMessage" xml:space="preserve">
+    <value>Sisa {0} hari. Beli PRO untuk mempertahankan Penganalisis, server gema, dan makro setelah uji coba.</value>
+  </data>
+  <data name="TrialEndedTitle" xml:space="preserve">
+    <value>Uji coba PRO berakhir</value>
+  </data>
+  <data name="TrialEndedContent" xml:space="preserve">
+    <value>Uji coba PRO 14 hari Anda telah berakhir. Buka kunci PRO untuk terus menggunakan Penganalisis BLE, server gema, dan makro.</value>
+  </data>
+  <data name="LicenseStatusTrial" xml:space="preserve">
+    <value>Lisensi: uji coba PRO (sisa {0} hari)</value>
+  </data>
+  <data name="LicenseStatusPro" xml:space="preserve">
+    <value>Lisensi: BlueIDE PRO</value>
+  </data>
+  <data name="LicenseStatusFree" xml:space="preserve">
+    <value>Lisensi: Gratis (uji coba berakhir)</value>
+  </data>
+  <data name="BtnRefreshLicense" xml:space="preserve">
+    <value>Pulihkan pembelian</value>
+  </data>
+  <data name="LicenseRestoreTitle" xml:space="preserve">
+    <value>Pulihkan pembelian</value>
+  </data>
+  <data name="LicenseRestoreFound" xml:space="preserve">
+    <value>Pembelian BlueIDE PRO Anda aktif di perangkat ini.</value>
+  </data>
+  <data name="LicenseRestoreNotFound" xml:space="preserve">
+    <value>Tidak ditemukan pembelian BlueIDE PRO yang aktif untuk akun Microsoft ini di perangkat ini.</value>
+  </data>
+  <data name="SettingsAboutText.Text" xml:space="preserve">
+    <value>BlueIDE — terminal Bluetooth dan penganalisis BLE GATT untuk maker dan insinyur.</value>
+  </data>
+  <data name="BtnRateApp.Content" xml:space="preserve">
+    <value>Beri nilai di Microsoft Store</value>
+  </data>
+  <data name="BtnPrivacyPolicy" xml:space="preserve">
+    <value>Kebijakan privasi</value>
+  </data>
+  <data name="PrivacyPolicyTitle" xml:space="preserve">
+    <value>Kebijakan privasi</value>
+  </data>
+  <data name="PrivacyPolicyStoreFallback" xml:space="preserve">
+    <value>Tidak dapat membuka browser. Kebijakan privasi tersedia di halaman BlueIDE di Microsoft Store.</value>
+  </data>
+  <data name="BtnShowOnboarding.Content" xml:space="preserve">
+    <value>Tampilkan tips selamat datang</value>
+  </data>
+  <data name="ExportSuccessTitle" xml:space="preserve">
+    <value>Diekspor</value>
+  </data>
+  <data name="ExportSuccessContent" xml:space="preserve">
+    <value>Preset berhasil diekspor.</value>
+  </data>
+  <data name="ImportSuccessTitle" xml:space="preserve">
+    <value>Diimpor</value>
+  </data>
+  <data name="ImportSuccessContent" xml:space="preserve">
+    <value>Preset berhasil diimpor.</value>
+  </data>
+  <data name="OnboardTitle" xml:space="preserve">
+    <value>Selamat datang di BlueIDE</value>
+  </data>
+  <data name="OnboardStep1" xml:space="preserve">
+    <value>1. Pindai perangkat Classic dan BLE di sekitar.</value>
+  </data>
+  <data name="OnboardStep2" xml:space="preserve">
+    <value>2. Pasangkan jika perlu, lalu tekan Hubungkan untuk terminal SPP.</value>
+  </data>
+  <data name="OnboardStep3" xml:space="preserve">
+    <value>3. Alat PRO mencakup uji coba 14 hari yang dimulai saat pertama kali digunakan (Penganalisis, server gema, makro).</value>
+  </data>
+  <data name="OnboardGotIt" xml:space="preserve">
+    <value>Mengerti</value>
+  </data>
+  <data name="StatusReconnecting" xml:space="preserve">
+    <value>Menyambungkan ulang...</value>
+  </data>
+  <data name="ErrorInvalidHex" xml:space="preserve">
+    <value>Input heksadesimal tidak valid.</value>
+  </data>
+  <data name="AddPresetTitle" xml:space="preserve">
+    <value>Tambah preset</value>
+  </data>
+  <data name="PresetNamePlaceholder" xml:space="preserve">
+    <value>Nama preset</value>
+  </data>
+  <data name="MacroProOnly" xml:space="preserve">
+    <value>Makro perintah memerlukan BlueIDE PRO.</value>
+  </data>
+  <data name="PresetPayloadPlaceholder" xml:space="preserve">
+    <value>Perintah / payload</value>
+  </data>
+  <data name="PresetEmptyMessage" xml:space="preserve">
+    <value>Masukkan perintah untuk disimpan sebagai preset.</value>
+  </data>
+  <data name="MacroNoPresets" xml:space="preserve">
+    <value>Tambahkan setidaknya satu preset sebelum menjalankan makro.</value>
+  </data>
+  <data name="MacroNotConnected" xml:space="preserve">
+    <value>Hubungkan ke perangkat atau mulai server gema terlebih dahulu.</value>
+  </data>
+  <data name="ServiceSppDefault" xml:space="preserve">
+    <value>Port Serial (SPP)</value>
+  </data>
+  <data name="BtnRead.Content" xml:space="preserve">
+    <value>Baca</value>
+  </data>
+  <data name="BtnWrite.Content" xml:space="preserve">
+    <value>Tulis</value>
+  </data>
+  <data name="BtnSubscribe.Content" xml:space="preserve">
+    <value>Berlangganan</value>
+  </data>
+  <data name="BtnUnsubscribe" xml:space="preserve">
+    <value>Berhenti berlangganan</value>
+  </data>
+  <data name="WriteBox.PlaceholderText" xml:space="preserve">
+    <value>Nilai yang akan ditulis...</value>
+  </data>
+  <data name="DescriptorsHeader.Text" xml:space="preserve">
+    <value>Deskriptor</value>
+  </data>
+  <data name="TrafficLogHeader.Text" xml:space="preserve">
+    <value>Log lalu lintas</value>
+  </data>
+  <data name="BtnExportTxt.Content" xml:space="preserve">
+    <value>Ekspor TXT</value>
+  </data>
+  <data name="BtnExportCsv.Content" xml:space="preserve">
+    <value>Ekspor CSV</value>
+  </data>
+  <data name="BtnRunScript.Content" xml:space="preserve">
+    <value>Jalankan skrip</value>
+  </data>
+  <data name="BleFilterBox.PlaceholderText" xml:space="preserve">
+    <value>Filter nama/MAC/UUID...</value>
+  </data>
+  <data name="SvcBattery" xml:space="preserve">
+    <value>Layanan Baterai</value>
+  </data>
+  <data name="SvcDeviceInfo" xml:space="preserve">
+    <value>Informasi Perangkat</value>
+  </data>
+  <data name="SvcHeartRate" xml:space="preserve">
+    <value>Detak Jantung</value>
+  </data>
+  <data name="SvcHid" xml:space="preserve">
+    <value>Perangkat Antarmuka Manusia</value>
+  </data>
+  <data name="SvcGenericAccess" xml:space="preserve">
+    <value>Akses Umum</value>
+  </data>
+  <data name="SvcGenericAttribute" xml:space="preserve">
+    <value>Atribut Umum</value>
+  </data>
+  <data name="SvcCustom" xml:space="preserve">
+    <value>Layanan Khusus</value>
+  </data>
+  <data name="CharBatteryLevel" xml:space="preserve">
+    <value>Level Baterai</value>
+  </data>
+  <data name="CharManufacturer" xml:space="preserve">
+    <value>Nama Produsen</value>
+  </data>
+  <data name="CharModelNumber" xml:space="preserve">
+    <value>Nomor Model</value>
+  </data>
+  <data name="CharHeartRateMeas" xml:space="preserve">
+    <value>Pengukuran Detak Jantung</value>
+  </data>
+  <data name="CharDeviceName" xml:space="preserve">
+    <value>Nama Perangkat</value>
+  </data>
+  <data name="CharCustom" xml:space="preserve">
+    <value>Karakteristik Khusus</value>
+  </data>
+  <data name="DescCccd" xml:space="preserve">
+    <value>Konfigurasi Karakteristik Klien</value>
+  </data>
+  <data name="DescUserDescription" xml:space="preserve">
+    <value>Deskripsi Pengguna Karakteristik</value>
+  </data>
+  <data name="DescCustom" xml:space="preserve">
+    <value>Deskriptor</value>
+  </data>
+  <data name="EmptyTerminalTitle.Text" xml:space="preserve">
+    <value>Terminal siap</value>
+  </data>
+  <data name="EmptyTerminalSubtitle.Text" xml:space="preserve">
+    <value>Pilih perangkat Classic dan tekan Hubungkan untuk mengirim dan menerima data.</value>
+  </data>
+  <data name="EmptyGattTitle.Text" xml:space="preserve">
+    <value>Tidak ada layanan GATT</value>
+  </data>
+  <data name="EmptyGattSubtitle.Text" xml:space="preserve">
+    <value>Pilih perangkat BLE dari daftar untuk menjelajahi layanannya.</value>
+  </data>
+  <data name="EmptyBleDevicesTitle.Text" xml:space="preserve">
+    <value>Tidak ada perangkat BLE</value>
+  </data>
+  <data name="EmptyBleDevicesSubtitle.Text" xml:space="preserve">
+    <value>Ketuk Pindai BLE untuk menemukan perangkat pengiklan di sekitar.</value>
+  </data>
+  <data name="EmptyCharTitle.Text" xml:space="preserve">
+    <value>Tidak ada karakteristik dipilih</value>
+  </data>
+  <data name="EmptyCharSubtitle.Text" xml:space="preserve">
+    <value>Pilih karakteristik di pohon GATT untuk membaca, menulis, atau berlangganan.</value>
+  </data>
+  <data name="SectionSelectedChar.Text" xml:space="preserve">
+    <value>Karakteristik terpilih</value>
+  </data>
+  <data name="SectionReadNotify.Text" xml:space="preserve">
+    <value>Baca / Notifikasi</value>
+  </data>
+  <data name="SectionWrite.Text" xml:space="preserve">
+    <value>Tulis</value>
+  </data>
+  <data name="SectionScript.Text" xml:space="preserve">
+    <value>Skrip</value>
+  </data>
+  <data name="WriteFormatHex.Content" xml:space="preserve">
+    <value>Hex</value>
+  </data>
+  <data name="WriteFormatText.Content" xml:space="preserve">
+    <value>Teks</value>
+  </data>
+  <data name="WriteFormatUint8.Content" xml:space="preserve">
+    <value>Uint8</value>
+  </data>
+  <data name="BtnWriteCccd.Content" xml:space="preserve">
+    <value>Tulis Notifikasi CCCD</value>
+  </data>
+  <data name="ScriptBox.PlaceholderText" xml:space="preserve">
+    <value># WAIT 200
+# READ 2a19
+# WRITE 2a39 hex:01</value>
+  </data>
+  <data name="ServiceCombo.PlaceholderText" xml:space="preserve">
+    <value>Layanan RFCOMM</value>
+  </data>
+  <data name="FavoriteButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Favorit</value>
+  </data>
+  <data name="ShowUnknownMenuItem.Text" xml:space="preserve">
+    <value>Tampilkan perangkat tidak dikenal</value>
+  </data>
+  
+  
+  <data name="ShellStatusConnected" xml:space="preserve">
+    <value>Terhubung</value>
+  </data>
+  <data name="ShellStatusConnectedTo" xml:space="preserve">
+    <value>Terhubung:</value>
+  </data>
+  <data name="ShellStatusDisconnected" xml:space="preserve">
+    <value>Terputus</value>
+  </data>
+  <data name="SettingsThemeTitle.Text" xml:space="preserve">
+    <value>Tema</value>
+  </data>
+  <data name="SettingsThemeDesc.Text" xml:space="preserve">
+    <value>Tampilan sistem, terang, atau gelap.</value>
+  </data>
+  <data name="SettingsCompactTitle.Text" xml:space="preserve">
+    <value>Kerapatan ringkas</value>
+  </data>
+  <data name="SettingsCompactDesc.Text" xml:space="preserve">
+    <value>Jarak lebih rapat pada daftar perangkat dan bilah alat.</value>
+  </data>
+  <data name="SettingsSortTitle.Text" xml:space="preserve">
+    <value>Urutan default</value>
+  </data>
+  <data name="SettingsSortDesc.Text" xml:space="preserve">
+    <value>Cara perangkat diurutkan setelah pemindaian.</value>
+  </data>
+  <data name="SettingsLineEndingTitle.Text" xml:space="preserve">
+    <value>Akhir baris</value>
+  </data>
+  <data name="SettingsLineEndingDesc.Text" xml:space="preserve">
+    <value>Ditambahkan ke teks saat mengirim dari terminal.</value>
+  </data>
+  <data name="SettingsSendAsHexTitle.Text" xml:space="preserve">
+    <value>Kirim sebagai Hex</value>
+  </data>
+  <data name="SettingsSendAsHexDesc.Text" xml:space="preserve">
+    <value>Perlakukan input sebagai byte heksadesimal secara default.</value>
+  </data>
+  <data name="SettingsAutoReconnectTitle.Text" xml:space="preserve">
+    <value>Sambung ulang otomatis</value>
+  </data>
+  <data name="SettingsAutoReconnectDesc.Text" xml:space="preserve">
+    <value>Coba sambungkan ulang saat tautan RFCOMM terputus.</value>
+  </data>
+  <data name="SettingsPresetsTitle.Text" xml:space="preserve">
+    <value>Impor / Ekspor</value>
+  </data>
+  <data name="SettingsPresetsDesc.Text" xml:space="preserve">
+    <value>Cadangkan atau pulihkan preset perintah sebagai file.</value>
+  </data>
+  <data name="LineEndingLf.Content" xml:space="preserve">
+    <value>LF (\n)</value>
+  </data>
+  <data name="LineEndingCrLf.Content" xml:space="preserve">
+    <value>CRLF (\r\n)</value>
+  </data>
+  <data name="LineEndingCr.Content" xml:space="preserve">
+    <value>CR (\r)</value>
+  </data>
+  <data name="LineEndingNone.Content" xml:space="preserve">
+    <value>Tidak ada</value>
+  </data>
+  <data name="TipNext" xml:space="preserve">
+    <value>Berikutnya</value>
+  </data>
+  <data name="TipSkip" xml:space="preserve">
+    <value>Lewati</value>
+  </data>
+  <data name="TipDone" xml:space="preserve">
+    <value>Mengerti</value>
+  </data>
+  <data name="TipScanTitle" xml:space="preserve">
+    <value>Pindai perangkat</value>
+  </data>
+  <data name="TipScanSubtitle" xml:space="preserve">
+    <value>Mulai pemindaian untuk menemukan perangkat Classic dan BLE di sekitar.</value>
+  </data>
+  <data name="TipDevicesTitle" xml:space="preserve">
+    <value>Pasangkan dan hubungkan</value>
+  </data>
+  <data name="TipDevicesSubtitle" xml:space="preserve">
+    <value>Gunakan Pasangkan jika perlu, lalu Hubungkan untuk terminal SPP.</value>
+  </data>
+  <data name="TipTerminalTitle" xml:space="preserve">
+    <value>Kirim perintah</value>
+  </data>
+  <data name="TipTerminalSubtitle" xml:space="preserve">
+    <value>Ketik di sini dan tekan Kirim. Lalu lintas TX dan RX muncul dengan kode warna di log.</value>
+  </data>
+  <data name="TipSessionTitle" xml:space="preserve">
+    <value>Sesi tetap aktif</value>
+  </data>
+  <data name="TipSessionSubtitle" xml:space="preserve">
+    <value>Berpindah tab tetap mempertahankan koneksi RFCOMM Anda. Status ditampilkan di sini dan di panel navigasi.</value>
+  </data>
+  <data name="TipAnalyzerTitle" xml:space="preserve">
+    <value>Penganalisis BLE</value>
+  </data>
+  <data name="TipAnalyzerSubtitle" xml:space="preserve">
+    <value>Pindai pengiklan BLE, pilih perangkat, lalu jelajahi layanan dan karakteristik GATT.</value>
+  </data>
+  <data name="DisconnectWarningBar.Title" xml:space="preserve">
+    <value>Sesi dipertahankan</value>
+  </data>
+  <data name="DisconnectWarningBar.Message" xml:space="preserve">
+    <value>Koneksi RFCOMM Anda tetap aktif saat Anda berpindah tab.</value>
+  </data>
+  <data name="AppDescription" xml:space="preserve">
+    <value>Terminal Bluetooth profesional (RFCOMM/SPP), server gema, dan alat penganalisis BLE GATT tingkat rendah.</value>
+  </data>
+  <data name="BtnBuyProWithPrice" xml:space="preserve">
+    <value>Beli PRO — {0}</value>
+  </data>
+  <data name="ProFeaturesHeader" xml:space="preserve">
+    <value>BlueIDE PRO mencakup:</value>
+  </data>
+  <data name="ProFeatureAnalyzer" xml:space="preserve">
+    <value>Penganalisis BLE GATT: baca, tulis, notifikasi</value>
+  </data>
+  <data name="ProFeatureServer" xml:space="preserve">
+    <value>Server gema Bluetooth untuk pengujian loopback</value>
+  </data>
+  <data name="ProFeatureMacros" xml:space="preserve">
+    <value>Makro perintah untuk alur kerja berulang</value>
+  </data>
+  <data name="ProFeatureExport" xml:space="preserve">
+    <value>Ekspor lalu lintas ke TXT / CSV</value>
+  </data>
+  <data name="ProOneTimeText.Text" xml:space="preserve">
+    <value>Pembelian sekali bayar — tanpa langganan, milik Anda selamanya.</value>
+  </data>
+  <data name="ProPriceSale" xml:space="preserve">
+    <value>Diskon — sebelumnya {0}</value>
+  </data>
+  <data name="ServerProOnly" xml:space="preserve">
+    <value>Server gema mensimulasikan papan Bluetooth di PC Anda untuk pengujian loopback.</value>
+  </data>
+  <data name="TrialEndingTitle" xml:space="preserve">
+    <value>Uji coba PRO segera berakhir</value>
+  </data>
+  <data name="TrialEndingMessage" xml:space="preserve">
+    <value>Sisa {0} hari. Preset dan makro Anda tetap tersimpan — beli PRO untuk menjaga Penganalisis, server gema, dan makro tetap terbuka.</value>
+  </data>
+  <data name="TrialEndedBarMessage" xml:space="preserve">
+    <value>Preset dan makro Anda masih tersimpan. Buka kunci PRO untuk menggunakan Penganalisis, server gema, dan makro lagi.</value>
+  </data>
+  <data name="LicenseStatusFreeTrialAvailable" xml:space="preserve">
+    <value>Lisensi: Gratis (uji coba PRO 14 hari dimulai saat Anda membuka alat PRO)</value>
+  </data>
+</root>

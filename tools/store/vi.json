@@ -1,0 +1,38 @@
+{
+"d": [
+"BlueIDE là bộ công cụ Bluetooth nhanh và hiện đại cho Windows 10 và 11. Dùng như terminal nối tiếp Bluetooth Classic (RFCOMM/SPP) hoặc chuyển sang chế độ BLE để khám phá các dịch vụ và đặc tính GATT.",
+"",
+"Được xây dựng bằng WinUI 3 và Fluent Design, dành cho người làm dự án, nhà phát triển hệ thống nhúng và IoT, kỹ sư kiểm thử phần cứng và bất kỳ ai muốn thấy thiết bị Bluetooth thực sự đang làm gì. Hoạt động với các mô-đun nối tiếp như HC-05, HC-06 và HM-10, bo mạch ESP32 và Arduino, cùng cảm biến và beacon BLE thương mại.",
+"",
+"MIỄN PHÍ",
+"• Trình quét thời gian thực cho thiết bị Bluetooth Classic và Low Energy với radar cường độ tín hiệu (RSSI) và gợi ý khoảng cách",
+"• Lọc theo tên hoặc địa chỉ MAC, ẩn thiết bị không tên, sắp xếp theo RSSI, tên hoặc lần thấy gần nhất, đánh dấu yêu thích",
+"• Ghép nối, hủy ghép nối và tự động kết nối lại khi mất liên kết",
+"• Terminal nối tiếp qua RFCOMM/SPP: gửi và nhận văn bản UTF-8 hoặc HEX, kết thúc dòng tùy chỉnh, nhật ký TX/RX theo màu, lịch sử lệnh",
+"• Lệnh cài sẵn: lưu, dùng lại, nhập và xuất thành tệp",
+"• Chủ đề sáng, tối và theo hệ thống, danh sách thiết bị thu gọn",
+"",
+"PRO (dùng thử miễn phí 14 ngày)",
+"• Trình phân tích BLE GATT: duyệt dịch vụ, đặc tính và bộ mô tả; đọc, ghi và đăng ký thông báo; UUID chuẩn hiển thị bằng ngôn ngữ dễ hiểu",
+"• Máy chủ phản hồi Bluetooth tích hợp: mô phỏng bo mạch Bluetooth trên PC để kiểm tra vòng lặp, không cần thêm phần cứng",
+"• Macro và tập lệnh cho các tác vụ lặp lại",
+"• Xuất nhật ký lưu lượng sang TXT hoặc CSV",
+"",
+"PRO HOẠT ĐỘNG NHƯ THẾ NÀO",
+"BlueIDE miễn phí để cài đặt và dùng như terminal Bluetooth. Thời gian dùng thử PRO bắt đầu khi bạn mở một công cụ PRO lần đầu và kéo dài 14 ngày. Sau đó, một lần mua trong ứng dụng sẽ mở khóa PRO vĩnh viễn, không cần đăng ký. Lệnh cài sẵn và macro của bạn luôn được lưu.",
+"",
+"QUYỀN RIÊNG TƯ",
+"Không cần tài khoản. Dữ liệu Bluetooth luôn nằm trên thiết bị của bạn trừ khi bạn tự xuất nhật ký."
+],
+"f": [
+"Trình quét thời gian thực thiết bị Bluetooth Classic và Low Energy (BLE) với radar RSSI",
+"Terminal nối tiếp qua RFCOMM/SPP với chế độ văn bản và HEX",
+"Lệnh cài sẵn, lịch sử, nhập và xuất",
+"Ghép nối, tự động kết nối lại, lọc theo tên hoặc MAC, yêu thích",
+"[PRO] Trình phân tích BLE GATT: đọc, ghi và đăng ký đặc tính",
+"[PRO] Máy chủ phản hồi tích hợp để kiểm tra vòng lặp không cần phần cứng",
+"[PRO] Macro lệnh và xuất lưu lượng sang TXT / CSV"
+],
+"s": "Terminal Bluetooth (RFCOMM/SPP), trình quét BLE và trình phân tích GATT cho Windows. Terminal miễn phí, công cụ PRO dùng thử 14 ngày.",
+"k": ["terminal bluetooth", "trình quét ble", "phân tích gatt", "rfcomm spp", "terminal nối tiếp", "gỡ lỗi bluetooth", "terminal hex"]
+}

@@ -121,6 +121,7 @@
     <HoursBetweenUpdateChecks>0</HoursBetweenUpdateChecks>
     <AppxBundlePlatforms>x86|x64|arm64</AppxBundlePlatforms>
     <DefaultLanguage>en-US</DefaultLanguage>
+    <AppxDefaultResourceQualifiers>Language=en-US;ru-RU;de-DE;es-ES;fr-FR;ja-JP;pt-BR;zh-CN;zh-TW;it-IT;ko-KR;tr-TR;pl-PL;nl-NL;id-ID;vi-VN;uk-UA;hi-IN</AppxDefaultResourceQualifiers>
     <!-- Keep locale resources in each architecture package instead of splitting them into language packages. -->
     <AppxBundleAutoResourcePackageQualifiers>Scale|DXFeatureLevel</AppxBundleAutoResourcePackageQualifiers>
   </PropertyGroup>

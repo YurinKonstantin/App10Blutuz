@@ -1,0 +1,38 @@
+{
+"d": [
+"BlueIDE is a fast, modern Bluetooth toolbox for Windows 10 and 11. Use it as a Bluetooth Classic serial terminal (RFCOMM/SPP) or switch to BLE mode to explore GATT services and characteristics.",
+"",
+"Built with WinUI 3 and Fluent Design, it is made for makers, embedded and IoT developers, hardware QA engineers and anyone who needs to see what a Bluetooth device is really doing. It works with serial modules such as HC-05, HC-06 and HM-10, ESP32 and Arduino boards, and commercial BLE sensors and beacons.",
+"",
+"FREE",
+"• Real-time scanner for Bluetooth Classic and Low Energy devices with a signal strength (RSSI) radar and proximity hints",
+"• Filter by name or MAC address, hide nameless devices, sort by RSSI, name or last seen, mark favorites",
+"• Pair, unpair and reconnect automatically when the link drops",
+"• Serial terminal over RFCOMM/SPP: send and receive UTF-8 text or HEX, configurable line ending, color-coded TX/RX log, command history",
+"• Command presets: save, reuse, import and export them as a file",
+"• Light, dark and system themes, compact device list",
+"",
+"PRO (14-day free trial)",
+"• BLE GATT analyzer: browse services, characteristics and descriptors; read, write and subscribe to notifications; standard UUIDs shown in plain language",
+"• Built-in Bluetooth echo server: simulate a Bluetooth board on your PC for loopback tests, no extra hardware needed",
+"• Command macros and scripts for repetitive workflows",
+"• Traffic log export to TXT or CSV",
+"",
+"HOW PRO WORKS",
+"BlueIDE is free to install and use as a Bluetooth terminal. The PRO trial starts the first time you open a PRO tool and lasts 14 days. After that, a one-time in-app purchase unlocks PRO permanently, with no subscription. Your presets and macros always stay saved.",
+"",
+"PRIVACY",
+"No account is required. Bluetooth data stays on your device unless you export a log yourself."
+],
+"f": [
+"Real-time scanner for Bluetooth Classic and Low Energy (BLE) devices with RSSI radar",
+"Serial terminal over RFCOMM/SPP with text and HEX modes",
+"Command presets, history, import and export",
+"Pair, auto-reconnect, filter by name or MAC, favorites",
+"[PRO] BLE GATT analyzer: read, write and subscribe to characteristics",
+"[PRO] Built-in echo server for hardware-free loopback tests",
+"[PRO] Command macros and traffic export to TXT / CSV"
+],
+"s": "Bluetooth terminal (RFCOMM/SPP), BLE scanner and GATT analyzer for Windows. Free terminal, PRO tools with a 14-day trial.",
+"k": ["bluetooth terminal", "ble scanner", "gatt analyzer", "rfcomm spp", "serial terminal", "bluetooth debug", "hex terminal"]
+}

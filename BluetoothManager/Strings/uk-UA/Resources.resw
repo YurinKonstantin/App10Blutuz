@@ -1,0 +1,850 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ScanButton.Content" xml:space="preserve">
+    <value>Сканувати</value>
+  </data>
+  <data name="StatusTextBlock.Text" xml:space="preserve">
+    <value>Стан: Відключено</value>
+  </data>
+  <data name="InputTextBox.PlaceholderText" xml:space="preserve">
+    <value>Введіть текст для надсилання...</value>
+  </data>
+  <data name="TerminalLogTextBox.PlaceholderText" xml:space="preserve">
+    <value>Журнал обміну даними з'явиться тут...</value>
+  </data>
+  <data name="SendButton.Content" xml:space="preserve">
+    <value>Надіслати</value>
+  </data>
+  <data name="NavDevices.Content" xml:space="preserve">
+    <value>Пристрої</value>
+  </data>
+  <data name="NavAnalyzer.Content" xml:space="preserve">
+    <value>LE-аналізатор</value>
+  </data>
+  <data name="MsgBtErrorTitle" xml:space="preserve">
+    <value>Помилка Bluetooth</value>
+  </data>
+  <data name="MsgBtErrorContent" xml:space="preserve">
+    <value>На цьому пристрої не знайдено адаптера Bluetooth.</value>
+  </data>
+  <data name="StatusPaired" xml:space="preserve">
+    <value>Сполучено</value>
+  </data>
+  <data name="StatusAvailable" xml:space="preserve">
+    <value>Доступно</value>
+  </data>
+  <data name="ScanErrorTitle" xml:space="preserve">
+    <value>Помилка сканування</value>
+  </data>
+  <data name="MsgCompatErrorTitle" xml:space="preserve">
+    <value>Помилка сумісності</value>
+  </data>
+  <data name="MsgCompatErrorContent" xml:space="preserve">
+    <value>Ваш адаптер Bluetooth не підтримує необхідні стандарти роботи.</value>
+  </data>
+  <data name="MsgBtOffTitle" xml:space="preserve">
+    <value>Bluetooth вимкнено</value>
+  </data>
+  <data name="MsgBtOffContent" xml:space="preserve">
+    <value>Увімкніть Bluetooth у системних параметрах Windows.</value>
+  </data>
+  <data name="MsgInitErrorTitle" xml:space="preserve">
+    <value>Помилка ініціалізації</value>
+  </data>
+  <data name="MsgInitErrorContent" xml:space="preserve">
+    <value>Не вдалося перевірити стан Bluetooth:</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>Стан: Підключення...</value>
+  </data>
+  <data name="StatusConnectedTo" xml:space="preserve">
+    <value>Стан: Підключено до</value>
+  </data>
+  <data name="StatusConnError" xml:space="preserve">
+    <value>Стан: Помилка підключення</value>
+  </data>
+  <data name="StatusDisconnected" xml:space="preserve">
+    <value>Стан: Відключено</value>
+  </data>
+  <data name="MsgConnErrorTitle" xml:space="preserve">
+    <value>Помилка підключення</value>
+  </data>
+  <data name="LogOutput" xml:space="preserve">
+    <value>[ВИХІД]</value>
+  </data>
+  <data name="LogInput" xml:space="preserve">
+    <value>[ВХІД]</value>
+  </data>
+  <data name="LogSendError" xml:space="preserve">
+    <value>[ПОМИЛКА НАДСИЛАННЯ]</value>
+  </data>
+  <data name="LogConnLost" xml:space="preserve">
+    <value>[З'ЄДНАННЯ ВТРАЧЕНО]</value>
+  </data>
+  <data name="ErrorNoSppProfile" xml:space="preserve">
+    <value>Пристрій не підтримує стандартний профіль послідовного порту (RFCOMM/SPP).</value>
+  </data>
+  <data name="ErrorDeviceAccess" xml:space="preserve">
+    <value>Не вдалося отримати доступ до пристрою.</value>
+  </data>
+  <data name="ScanButtonStop" xml:space="preserve">
+    <value>Зупинити</value>
+  </data>
+  <data name="StartServerButton.Content" xml:space="preserve">
+    <value>Запустити сервер</value>
+  </data>
+  <data name="StopServerButton.Content" xml:space="preserve">
+    <value>Зупинити сервер</value>
+  </data>
+  <data name="StatusServerListening" xml:space="preserve">
+    <value>Сервер: Очікування підключень...</value>
+  </data>
+  <data name="StatusServerConnected" xml:space="preserve">
+    <value>Сервер: Клієнт підключився!</value>
+  </data>
+  <data name="StatusServerStopped" xml:space="preserve">
+    <value>Сервер: Зупинено</value>
+  </data>
+  <data name="ScanButtonStart" xml:space="preserve">
+    <value>Сканувати</value>
+  </data>
+  <data name="ShowUnknownSwitch.Header" xml:space="preserve">
+    <value>Показувати невідомі пристрої</value>
+  </data>
+  <data name="UnknownDeviceLabel" xml:space="preserve">
+    <value>[Невідомий пристрій]</value>
+  </data>
+  <data name="BtnConnect" xml:space="preserve">
+    <value>Підключити</value>
+  </data>
+  <data name="DisconnectButton.Content" xml:space="preserve">
+    <value>Відключити</value>
+  </data>
+  <data name="RadarVeryClose" xml:space="preserve">
+    <value>Дуже близько</value>
+  </data>
+  <data name="RadarInRadius" xml:space="preserve">
+    <value>У межах досяжності</value>
+  </data>
+  <data name="RadarFarAway" xml:space="preserve">
+    <value>Далеко (слабкий сигнал)</value>
+  </data>
+  <data name="AnalyzerTitle.Text" xml:space="preserve">
+    <value>Аналізатор Bluetooth LE (PRO)</value>
+  </data>
+  <data name="AnalyzerSubtitle.Text" xml:space="preserve">
+    <value>Перегляд характеристик і дескрипторів GATT пристрою</value>
+  </data>
+  <data name="UnlockProButton.Content" xml:space="preserve">
+    <value>Розблокувати версію PRO</value>
+  </data>
+  <data name="ProPurchaseSuccessTitle" xml:space="preserve">
+    <value>Успішно!</value>
+  </data>
+  <data name="ProPurchaseSuccessContent" xml:space="preserve">
+    <value>Версію PRO активовано. Усі функції розблоковано!</value>
+  </data>
+  <data name="ProPurchaseFailTitle" xml:space="preserve">
+    <value>Помилка покупки</value>
+  </data>
+  <data name="ProPurchaseFailContent" xml:space="preserve">
+    <value>Не вдалося завершити покупку. Спробуйте ще раз.</value>
+  </data>
+  <data name="AnalyzerPromoText.Text" xml:space="preserve">
+    <value>Цей модуль призначений для розширеної діагностики пристроїв Bluetooth Low Energy (BLE). Після безкоштовного пробного періоду PRO розблокуйте PRO, щоб зберегти повний доступ до Аналізатора.</value>
+  </data>
+  <data name="AnalyzerFeature1.Text" xml:space="preserve">
+    <value>• Виявляйте та читайте приховані сервіси й характеристики GATT</value>
+  </data>
+  <data name="AnalyzerFeature2.Text" xml:space="preserve">
+    <value>• Змінюйте й надсилайте дескриптори пакетів BLE</value>
+  </data>
+  <data name="AnalyzerFeature3.Text" xml:space="preserve">
+    <value>• Записуйте та безперервно перехоплюйте трафік низького рівня</value>
+  </data>
+  <data name="BtnScanBle.Content" xml:space="preserve">
+    <value>Знайти пристрої BLE</value>
+  </data>
+  <data name="ValueLabel.Text" xml:space="preserve">
+    <value>Значення:</value>
+  </data>
+  <data name="BleComboPlaceholder" xml:space="preserve">
+    <value>Виберіть пристрій BLE...</value>
+  </data>
+  <data name="BleDevicesHeader" xml:space="preserve">
+    <value>Пристрої BLE</value>
+  </data>
+  <data name="ErrorBleScanTitle" xml:space="preserve">
+    <value>Помилка сканування</value>
+  </data>
+  <data name="ErrorGattTitle" xml:space="preserve">
+    <value>Помилка GATT</value>
+  </data>
+  <data name="ErrorConnBleTitle" xml:space="preserve">
+    <value>Помилка підключення BLE</value>
+  </data>
+  <data name="ErrorNoBleDevice" xml:space="preserve">
+    <value>Не вдалося встановити з'єднання з пристроєм BLE.</value>
+  </data>
+  <data name="CharClickToRead" xml:space="preserve">
+    <value>Натисніть, щоб прочитати</value>
+  </data>
+  <data name="CharWriteOnlyError" xml:space="preserve">
+    <value>Помилка: лише запис / сповіщення</value>
+  </data>
+  <data name="CharEmptyBuffer" xml:space="preserve">
+    <value>Порожній буфер даних</value>
+  </data>
+  <data name="CharReadError" xml:space="preserve">
+    <value>Помилка читання. Стан:</value>
+  </data>
+  <data name="AppTitle" xml:space="preserve">
+    <value>BlueIDE: Bluetooth-термінал і BLE-сканер</value>
+  </data>
+  <data name="ServerLockTitle" xml:space="preserve">
+    <value>Доступно в BlueIDE PRO</value>
+  </data>
+  <data name="ServerLockContent" xml:space="preserve">
+    <value>Вбудований ехо-сервер Bluetooth дає змогу імітувати бездротові плати просто на ПК для тестів зворотного зв'язку. Бажаєте розблокувати версію PRO та всі розширені інструменти?</value>
+  </data>
+  <data name="BtnBuyPro" xml:space="preserve">
+    <value>Купити PRO</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Скасувати</value>
+  </data>
+  <data name="AnalyzerHeader" xml:space="preserve">
+    <value>Доступні сервіси GATT</value>
+  </data>
+  <data name="CharacteristicsHeader" xml:space="preserve">
+    <value>Характеристики та дані</value>
+  </data>
+  <data name="DialogOk" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="ServerErrorTitle" xml:space="preserve">
+    <value>Помилка сервера</value>
+  </data>
+  <data name="BtnPair" xml:space="preserve">
+    <value>Сполучити</value>
+  </data>
+  <data name="BtnUnpair" xml:space="preserve">
+    <value>Роз'єднати</value>
+  </data>
+  <data name="PairErrorTitle" xml:space="preserve">
+    <value>Помилка сполучення</value>
+  </data>
+  <data name="PairErrorContent" xml:space="preserve">
+    <value>Не вдалося сполучити:</value>
+  </data>
+  <data name="SearchBox.PlaceholderText" xml:space="preserve">
+    <value>Фільтр за назвою або MAC...</value>
+  </data>
+  <data name="EmptyDevicesTitle.Text" xml:space="preserve">
+    <value>Пристроїв ще немає</value>
+  </data>
+  <data name="EmptyDevicesSubtitle.Text" xml:space="preserve">
+    <value>Натисніть «Сканувати», щоб знайти поблизу пристрої Classic і BLE.</value>
+  </data>
+  <data name="BtnClearLog.Content" xml:space="preserve">
+    <value>Очистити</value>
+  </data>
+  <data name="BtnCopyLog.Content" xml:space="preserve">
+    <value>Копіювати</value>
+  </data>
+  <data name="BtnAddPreset.Content" xml:space="preserve">
+    <value>+ Шаблон</value>
+  </data>
+  <data name="BtnRunMacro.Content" xml:space="preserve">
+    <value>Запустити макрос</value>
+  </data>
+  <data name="HistoryCombo.PlaceholderText" xml:space="preserve">
+    <value>Історія команд</value>
+  </data>
+  <data name="SettingsSendAsHex.Header" xml:space="preserve">
+    <value>Надсилати як Hex</value>
+  </data>
+  <data name="SettingsTitle.Text" xml:space="preserve">
+    <value>Параметри</value>
+  </data>
+  <data name="SettingsAppearanceHeader.Text" xml:space="preserve">
+    <value>Вигляд</value>
+  </data>
+  <data name="SettingsTheme.Header" xml:space="preserve">
+    <value>Тема</value>
+  </data>
+  <data name="ThemeSystem.Content" xml:space="preserve">
+    <value>Системна</value>
+  </data>
+  <data name="ThemeLight.Content" xml:space="preserve">
+    <value>Світла</value>
+  </data>
+  <data name="ThemeDark.Content" xml:space="preserve">
+    <value>Темна</value>
+  </data>
+  <data name="SettingsCompact.Header" xml:space="preserve">
+    <value>Компактний список пристроїв</value>
+  </data>
+  <data name="SettingsScannerHeader.Text" xml:space="preserve">
+    <value>Сканер</value>
+  </data>
+  <data name="SettingsSort.Header" xml:space="preserve">
+    <value>Сортування за замовчуванням</value>
+  </data>
+  <data name="SortRssi.Content" xml:space="preserve">
+    <value>За RSSI</value>
+  </data>
+  <data name="SortName.Content" xml:space="preserve">
+    <value>За назвою</value>
+  </data>
+  <data name="SortRecent.Content" xml:space="preserve">
+    <value>Нещодавно виявлені</value>
+  </data>
+  <data name="SettingsTerminalHeader.Text" xml:space="preserve">
+    <value>Термінал</value>
+  </data>
+  <data name="SettingsLineEnding.Header" xml:space="preserve">
+    <value>Кінець рядка</value>
+  </data>
+  <data name="SettingsAutoReconnect.Header" xml:space="preserve">
+    <value>Автоматичне перепідключення при розриві</value>
+  </data>
+  <data name="SettingsPresetsHeader.Text" xml:space="preserve">
+    <value>Шаблони команд</value>
+  </data>
+  <data name="BtnExportPresets.Content" xml:space="preserve">
+    <value>Експортувати шаблони</value>
+  </data>
+  <data name="BtnImportPresets.Content" xml:space="preserve">
+    <value>Імпортувати шаблони</value>
+  </data>
+  <data name="SettingsAboutHeader.Text" xml:space="preserve">
+    <value>Про програму</value>
+  </data>
+  <data name="SettingsLicenseHeader.Text" xml:space="preserve">
+    <value>Ліцензія</value>
+  </data>
+  <data name="SettingsLicenseTitle.Text" xml:space="preserve">
+    <value>BlueIDE PRO</value>
+  </data>
+  <data name="TrialBannerTitle" xml:space="preserve">
+    <value>Пробний період PRO активний</value>
+  </data>
+  <data name="TrialBannerMessage" xml:space="preserve">
+    <value>Залишилося днів: {0}. Придбайте PRO, щоб після пробного періоду зберегти Аналізатор, ехо-сервер і макроси.</value>
+  </data>
+  <data name="TrialEndedTitle" xml:space="preserve">
+    <value>Пробний період PRO завершено</value>
+  </data>
+  <data name="TrialEndedContent" xml:space="preserve">
+    <value>Ваш 14-денний пробний період PRO завершено. Розблокуйте PRO, щоб і далі користуватися BLE-аналізатором, ехо-сервером і макросами.</value>
+  </data>
+  <data name="LicenseStatusTrial" xml:space="preserve">
+    <value>Ліцензія: пробний період PRO (залишилося днів: {0})</value>
+  </data>
+  <data name="LicenseStatusPro" xml:space="preserve">
+    <value>Ліцензія: BlueIDE PRO</value>
+  </data>
+  <data name="LicenseStatusFree" xml:space="preserve">
+    <value>Ліцензія: безкоштовна (пробний період завершено)</value>
+  </data>
+  <data name="BtnRefreshLicense" xml:space="preserve">
+    <value>Відновити покупки</value>
+  </data>
+  <data name="LicenseRestoreTitle" xml:space="preserve">
+    <value>Відновити покупки</value>
+  </data>
+  <data name="LicenseRestoreFound" xml:space="preserve">
+    <value>Вашу покупку BlueIDE PRO активовано на цьому пристрої.</value>
+  </data>
+  <data name="LicenseRestoreNotFound" xml:space="preserve">
+    <value>Для цього облікового запису Microsoft на цьому пристрої не знайдено активної покупки BlueIDE PRO.</value>
+  </data>
+  <data name="SettingsAboutText.Text" xml:space="preserve">
+    <value>BlueIDE — Bluetooth-термінал і BLE GATT-аналізатор для мейкерів та інженерів.</value>
+  </data>
+  <data name="BtnRateApp.Content" xml:space="preserve">
+    <value>Оцінити в Microsoft Store</value>
+  </data>
+  <data name="BtnPrivacyPolicy" xml:space="preserve">
+    <value>Політика конфіденційності</value>
+  </data>
+  <data name="PrivacyPolicyTitle" xml:space="preserve">
+    <value>Політика конфіденційності</value>
+  </data>
+  <data name="PrivacyPolicyStoreFallback" xml:space="preserve">
+    <value>Не вдалося відкрити браузер. Політика конфіденційності доступна на сторінці BlueIDE у Microsoft Store.</value>
+  </data>
+  <data name="BtnShowOnboarding.Content" xml:space="preserve">
+    <value>Показати вітальні підказки</value>
+  </data>
+  <data name="ExportSuccessTitle" xml:space="preserve">
+    <value>Експортовано</value>
+  </data>
+  <data name="ExportSuccessContent" xml:space="preserve">
+    <value>Шаблони успішно експортовано.</value>
+  </data>
+  <data name="ImportSuccessTitle" xml:space="preserve">
+    <value>Імпортовано</value>
+  </data>
+  <data name="ImportSuccessContent" xml:space="preserve">
+    <value>Шаблони успішно імпортовано.</value>
+  </data>
+  <data name="OnboardTitle" xml:space="preserve">
+    <value>Вітаємо в BlueIDE</value>
+  </data>
+  <data name="OnboardStep1" xml:space="preserve">
+    <value>1. Скануйте пристрої Classic і BLE поблизу.</value>
+  </data>
+  <data name="OnboardStep2" xml:space="preserve">
+    <value>2. За потреби сполучіть, потім натисніть «Підключити» для терміналу SPP.</value>
+  </data>
+  <data name="OnboardStep3" xml:space="preserve">
+    <value>3. Інструменти PRO мають 14-денний пробний період, який починається під час першого використання (Аналізатор, ехо-сервер, макроси).</value>
+  </data>
+  <data name="OnboardGotIt" xml:space="preserve">
+    <value>Зрозуміло</value>
+  </data>
+  <data name="StatusReconnecting" xml:space="preserve">
+    <value>Перепідключення...</value>
+  </data>
+  <data name="ErrorInvalidHex" xml:space="preserve">
+    <value>Некоректні шістнадцяткові дані.</value>
+  </data>
+  <data name="AddPresetTitle" xml:space="preserve">
+    <value>Додати шаблон</value>
+  </data>
+  <data name="PresetNamePlaceholder" xml:space="preserve">
+    <value>Назва шаблону</value>
+  </data>
+  <data name="MacroProOnly" xml:space="preserve">
+    <value>Макроси команд потребують BlueIDE PRO.</value>
+  </data>
+  <data name="PresetPayloadPlaceholder" xml:space="preserve">
+    <value>Команда / дані</value>
+  </data>
+  <data name="PresetEmptyMessage" xml:space="preserve">
+    <value>Введіть команду, щоб зберегти її як шаблон.</value>
+  </data>
+  <data name="MacroNoPresets" xml:space="preserve">
+    <value>Додайте принаймні один шаблон перед запуском макроса.</value>
+  </data>
+  <data name="MacroNotConnected" xml:space="preserve">
+    <value>Спершу підключіться до пристрою або запустіть ехо-сервер.</value>
+  </data>
+  <data name="ServiceSppDefault" xml:space="preserve">
+    <value>Послідовний порт (SPP)</value>
+  </data>
+  <data name="BtnRead.Content" xml:space="preserve">
+    <value>Читати</value>
+  </data>
+  <data name="BtnWrite.Content" xml:space="preserve">
+    <value>Записати</value>
+  </data>
+  <data name="BtnSubscribe.Content" xml:space="preserve">
+    <value>Підписатися</value>
+  </data>
+  <data name="BtnUnsubscribe" xml:space="preserve">
+    <value>Відписатися</value>
+  </data>
+  <data name="WriteBox.PlaceholderText" xml:space="preserve">
+    <value>Значення для запису...</value>
+  </data>
+  <data name="DescriptorsHeader.Text" xml:space="preserve">
+    <value>Дескриптори</value>
+  </data>
+  <data name="TrafficLogHeader.Text" xml:space="preserve">
+    <value>Журнал трафіку</value>
+  </data>
+  <data name="BtnExportTxt.Content" xml:space="preserve">
+    <value>Експорт TXT</value>
+  </data>
+  <data name="BtnExportCsv.Content" xml:space="preserve">
+    <value>Експорт CSV</value>
+  </data>
+  <data name="BtnRunScript.Content" xml:space="preserve">
+    <value>Запустити скрипт</value>
+  </data>
+  <data name="BleFilterBox.PlaceholderText" xml:space="preserve">
+    <value>Фільтр за назвою/MAC/UUID...</value>
+  </data>
+  <data name="SvcBattery" xml:space="preserve">
+    <value>Сервіс батареї</value>
+  </data>
+  <data name="SvcDeviceInfo" xml:space="preserve">
+    <value>Інформація про пристрій</value>
+  </data>
+  <data name="SvcHeartRate" xml:space="preserve">
+    <value>Пульс</value>
+  </data>
+  <data name="SvcHid" xml:space="preserve">
+    <value>Пристрій інтерфейсу користувача (HID)</value>
+  </data>
+  <data name="SvcGenericAccess" xml:space="preserve">
+    <value>Загальний доступ</value>
+  </data>
+  <data name="SvcGenericAttribute" xml:space="preserve">
+    <value>Загальний атрибут</value>
+  </data>
+  <data name="SvcCustom" xml:space="preserve">
+    <value>Користувацький сервіс</value>
+  </data>
+  <data name="CharBatteryLevel" xml:space="preserve">
+    <value>Рівень заряду</value>
+  </data>
+  <data name="CharManufacturer" xml:space="preserve">
+    <value>Назва виробника</value>
+  </data>
+  <data name="CharModelNumber" xml:space="preserve">
+    <value>Номер моделі</value>
+  </data>
+  <data name="CharHeartRateMeas" xml:space="preserve">
+    <value>Вимірювання пульсу</value>
+  </data>
+  <data name="CharDeviceName" xml:space="preserve">
+    <value>Назва пристрою</value>
+  </data>
+  <data name="CharCustom" xml:space="preserve">
+    <value>Користувацька характеристика</value>
+  </data>
+  <data name="DescCccd" xml:space="preserve">
+    <value>Конфігурація характеристики клієнта</value>
+  </data>
+  <data name="DescUserDescription" xml:space="preserve">
+    <value>Користувацький опис характеристики</value>
+  </data>
+  <data name="DescCustom" xml:space="preserve">
+    <value>Дескриптор</value>
+  </data>
+  <data name="EmptyTerminalTitle.Text" xml:space="preserve">
+    <value>Термінал готовий</value>
+  </data>
+  <data name="EmptyTerminalSubtitle.Text" xml:space="preserve">
+    <value>Виберіть пристрій Classic і натисніть «Підключити», щоб надсилати й отримувати дані.</value>
+  </data>
+  <data name="EmptyGattTitle.Text" xml:space="preserve">
+    <value>Немає сервісів GATT</value>
+  </data>
+  <data name="EmptyGattSubtitle.Text" xml:space="preserve">
+    <value>Виберіть пристрій BLE зі списку, щоб переглянути його сервіси.</value>
+  </data>
+  <data name="EmptyBleDevicesTitle.Text" xml:space="preserve">
+    <value>Немає пристроїв BLE</value>
+  </data>
+  <data name="EmptyBleDevicesSubtitle.Text" xml:space="preserve">
+    <value>Натисніть «Сканувати BLE», щоб знайти поблизу пристрої, що рекламуються.</value>
+  </data>
+  <data name="EmptyCharTitle.Text" xml:space="preserve">
+    <value>Характеристику не вибрано</value>
+  </data>
+  <data name="EmptyCharSubtitle.Text" xml:space="preserve">
+    <value>Виберіть характеристику в дереві GATT, щоб прочитати, записати або підписатися.</value>
+  </data>
+  <data name="SectionSelectedChar.Text" xml:space="preserve">
+    <value>Вибрана характеристика</value>
+  </data>
+  <data name="SectionReadNotify.Text" xml:space="preserve">
+    <value>Читання / Сповіщення</value>
+  </data>
+  <data name="SectionWrite.Text" xml:space="preserve">
+    <value>Запис</value>
+  </data>
+  <data name="SectionScript.Text" xml:space="preserve">
+    <value>Скрипт</value>
+  </data>
+  <data name="WriteFormatHex.Content" xml:space="preserve">
+    <value>Hex</value>
+  </data>
+  <data name="WriteFormatText.Content" xml:space="preserve">
+    <value>Текст</value>
+  </data>
+  <data name="WriteFormatUint8.Content" xml:space="preserve">
+    <value>Uint8</value>
+  </data>
+  <data name="BtnWriteCccd.Content" xml:space="preserve">
+    <value>Записати сповіщення CCCD</value>
+  </data>
+  <data name="ScriptBox.PlaceholderText" xml:space="preserve">
+    <value># WAIT 200
+# READ 2a19
+# WRITE 2a39 hex:01</value>
+  </data>
+  <data name="ServiceCombo.PlaceholderText" xml:space="preserve">
+    <value>Сервіс RFCOMM</value>
+  </data>
+  <data name="FavoriteButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Обране</value>
+  </data>
+  <data name="ShowUnknownMenuItem.Text" xml:space="preserve">
+    <value>Показувати невідомі пристрої</value>
+  </data>
+  
+  
+  <data name="ShellStatusConnected" xml:space="preserve">
+    <value>Підключено</value>
+  </data>
+  <data name="ShellStatusConnectedTo" xml:space="preserve">
+    <value>Підключено:</value>
+  </data>
+  <data name="ShellStatusDisconnected" xml:space="preserve">
+    <value>Відключено</value>
+  </data>
+  <data name="SettingsThemeTitle.Text" xml:space="preserve">
+    <value>Тема</value>
+  </data>
+  <data name="SettingsThemeDesc.Text" xml:space="preserve">
+    <value>Системний, світлий або темний вигляд.</value>
+  </data>
+  <data name="SettingsCompactTitle.Text" xml:space="preserve">
+    <value>Компактна щільність</value>
+  </data>
+  <data name="SettingsCompactDesc.Text" xml:space="preserve">
+    <value>Менші відступи в списку пристроїв і на панелях інструментів.</value>
+  </data>
+  <data name="SettingsSortTitle.Text" xml:space="preserve">
+    <value>Сортування за замовчуванням</value>
+  </data>
+  <data name="SettingsSortDesc.Text" xml:space="preserve">
+    <value>Як упорядковуються пристрої після сканування.</value>
+  </data>
+  <data name="SettingsLineEndingTitle.Text" xml:space="preserve">
+    <value>Кінець рядка</value>
+  </data>
+  <data name="SettingsLineEndingDesc.Text" xml:space="preserve">
+    <value>Додається до тексту під час надсилання з терміналу.</value>
+  </data>
+  <data name="SettingsSendAsHexTitle.Text" xml:space="preserve">
+    <value>Надсилати як Hex</value>
+  </data>
+  <data name="SettingsSendAsHexDesc.Text" xml:space="preserve">
+    <value>За замовчуванням вважати введені дані шістнадцятковими байтами.</value>
+  </data>
+  <data name="SettingsAutoReconnectTitle.Text" xml:space="preserve">
+    <value>Автоперепідключення</value>
+  </data>
+  <data name="SettingsAutoReconnectDesc.Text" xml:space="preserve">
+    <value>Намагатися перепідключитися, коли зв'язок RFCOMM розривається.</value>
+  </data>
+  <data name="SettingsPresetsTitle.Text" xml:space="preserve">
+    <value>Імпорт / Експорт</value>
+  </data>
+  <data name="SettingsPresetsDesc.Text" xml:space="preserve">
+    <value>Резервне копіювання або відновлення шаблонів команд із файлу.</value>
+  </data>
+  <data name="LineEndingLf.Content" xml:space="preserve">
+    <value>LF (\n)</value>
+  </data>
+  <data name="LineEndingCrLf.Content" xml:space="preserve">
+    <value>CRLF (\r\n)</value>
+  </data>
+  <data name="LineEndingCr.Content" xml:space="preserve">
+    <value>CR (\r)</value>
+  </data>
+  <data name="LineEndingNone.Content" xml:space="preserve">
+    <value>Немає</value>
+  </data>
+  <data name="TipNext" xml:space="preserve">
+    <value>Далі</value>
+  </data>
+  <data name="TipSkip" xml:space="preserve">
+    <value>Пропустити</value>
+  </data>
+  <data name="TipDone" xml:space="preserve">
+    <value>Зрозуміло</value>
+  </data>
+  <data name="TipScanTitle" xml:space="preserve">
+    <value>Скануйте пристрої</value>
+  </data>
+  <data name="TipScanSubtitle" xml:space="preserve">
+    <value>Запустіть сканування, щоб знайти поблизу пристрої Classic і BLE.</value>
+  </data>
+  <data name="TipDevicesTitle" xml:space="preserve">
+    <value>Сполучення та підключення</value>
+  </data>
+  <data name="TipDevicesSubtitle" xml:space="preserve">
+    <value>За потреби скористайтеся «Сполучити», потім «Підключити» для терміналу SPP.</value>
+  </data>
+  <data name="TipTerminalTitle" xml:space="preserve">
+    <value>Надсилайте команди</value>
+  </data>
+  <data name="TipTerminalSubtitle" xml:space="preserve">
+    <value>Введіть тут і натисніть «Надіслати». Трафік TX і RX відображається в журналі різними кольорами.</value>
+  </data>
+  <data name="TipSessionTitle" xml:space="preserve">
+    <value>Сеанс зберігається</value>
+  </data>
+  <data name="TipSessionSubtitle" xml:space="preserve">
+    <value>Перемикання вкладок не розриває з'єднання RFCOMM. Стан показано тут і в панелі навігації.</value>
+  </data>
+  <data name="TipAnalyzerTitle" xml:space="preserve">
+    <value>BLE-аналізатор</value>
+  </data>
+  <data name="TipAnalyzerSubtitle" xml:space="preserve">
+    <value>Скануйте пристрої BLE, виберіть один і досліджуйте сервіси та характеристики GATT.</value>
+  </data>
+  <data name="DisconnectWarningBar.Title" xml:space="preserve">
+    <value>Сеанс збережено</value>
+  </data>
+  <data name="DisconnectWarningBar.Message" xml:space="preserve">
+    <value>З'єднання RFCOMM лишається активним під час перемикання вкладок.</value>
+  </data>
+  <data name="AppDescription" xml:space="preserve">
+    <value>Професійний Bluetooth-термінал (RFCOMM/SPP), ехо-сервер і низькорівневий аналізатор BLE GATT.</value>
+  </data>
+  <data name="BtnBuyProWithPrice" xml:space="preserve">
+    <value>Купити PRO — {0}</value>
+  </data>
+  <data name="ProFeaturesHeader" xml:space="preserve">
+    <value>BlueIDE PRO включає:</value>
+  </data>
+  <data name="ProFeatureAnalyzer" xml:space="preserve">
+    <value>BLE GATT-аналізатор: читання, запис, сповіщення</value>
+  </data>
+  <data name="ProFeatureServer" xml:space="preserve">
+    <value>Ехо-сервер Bluetooth для тестів зворотного зв'язку</value>
+  </data>
+  <data name="ProFeatureMacros" xml:space="preserve">
+    <value>Макроси команд для повторюваних завдань</value>
+  </data>
+  <data name="ProFeatureExport" xml:space="preserve">
+    <value>Експорт трафіку в TXT / CSV</value>
+  </data>
+  <data name="ProOneTimeText.Text" xml:space="preserve">
+    <value>Одноразова покупка — без підписки, назавжди ваша.</value>
+  </data>
+  <data name="ProPriceSale" xml:space="preserve">
+    <value>Знижка — було {0}</value>
+  </data>
+  <data name="ServerProOnly" xml:space="preserve">
+    <value>Ехо-сервер імітує плату Bluetooth на вашому ПК для тестів зворотного зв'язку.</value>
+  </data>
+  <data name="TrialEndingTitle" xml:space="preserve">
+    <value>Пробний період PRO скоро завершиться</value>
+  </data>
+  <data name="TrialEndingMessage" xml:space="preserve">
+    <value>Залишилося днів: {0}. Ваші шаблони та макроси збережуться — придбайте PRO, щоб Аналізатор, ехо-сервер і макроси лишалися розблокованими.</value>
+  </data>
+  <data name="TrialEndedBarMessage" xml:space="preserve">
+    <value>Ваші шаблони та макроси досі збережені. Розблокуйте PRO, щоб знову користуватися Аналізатором, ехо-сервером і макросами.</value>
+  </data>
+  <data name="LicenseStatusFreeTrialAvailable" xml:space="preserve">
+    <value>Ліцензія: безкоштовна (14-денний пробний період PRO починається, коли ви відкриваєте інструмент PRO)</value>
+  </data>
+</root>

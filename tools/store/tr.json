@@ -1,0 +1,38 @@
+{
+"d": [
+"BlueIDE, Windows 10 ve 11 için hızlı ve modern bir Bluetooth araç setidir. Bluetooth Classic seri terminali (RFCOMM/SPP) olarak kullanabilir veya BLE moduna geçerek GATT hizmetlerini ve karakteristiklerini inceleyebilirsiniz.",
+"",
+"WinUI 3 ve Fluent Design ile geliştirilen uygulama; üreticiler, gömülü sistem ve IoT geliştiricileri, donanım kalite mühendisleri ve bir Bluetooth cihazının gerçekte ne yaptığını görmek isteyen herkes için tasarlandı. HC-05, HC-06 ve HM-10 gibi seri modüllerle, ESP32 ve Arduino kartlarıyla ve piyasadaki BLE sensörleri ile işaretçileriyle çalışır.",
+"",
+"ÜCRETSİZ",
+"• Sinyal gücü (RSSI) radarı ve yakınlık ipuçlarıyla Bluetooth Classic ve Low Energy cihazları için gerçek zamanlı tarayıcı",
+"• Ada veya MAC adresine göre filtreleme, isimsiz cihazları gizleme, RSSI'ye, ada veya son görülmeye göre sıralama, favoriler",
+"• Eşleştirme, eşleştirmeyi kaldırma ve bağlantı koptuğunda otomatik yeniden bağlanma",
+"• RFCOMM/SPP üzerinden seri terminal: UTF-8 metin veya HEX gönderme ve alma, ayarlanabilir satır sonu, renk kodlu TX/RX günlüğü, komut geçmişi",
+"• Komut ön ayarları: kaydedin, yeniden kullanın, dosya olarak içe ve dışa aktarın",
+"• Açık, koyu ve sistem temaları, kompakt cihaz listesi",
+"",
+"PRO (14 gün ücretsiz deneme)",
+"• BLE GATT analizörü: hizmetlere, karakteristiklere ve tanımlayıcılara göz atın; okuyun, yazın, bildirimlere abone olun; standart UUID'ler anlaşılır dilde gösterilir",
+"• Yerleşik Bluetooth yankı sunucusu: ek donanım gerekmeden bilgisayarınızda bir Bluetooth kartını simüle ederek geri döngü testleri yapın",
+"• Tekrarlayan iş akışları için komut makroları ve betikler",
+"• Trafik günlüğünü TXT veya CSV olarak dışa aktarma",
+"",
+"PRO NASIL ÇALIŞIR",
+"BlueIDE'yi Bluetooth terminali olarak ücretsiz yükleyip kullanabilirsiniz. PRO denemesi, bir PRO aracını ilk açtığınızda başlar ve 14 gün sürer. Sonrasında tek seferlik uygulama içi satın alma PRO'yu kalıcı olarak açar; abonelik yoktur. Ön ayarlarınız ve makrolarınız her zaman kayıtlı kalır.",
+"",
+"GİZLİLİK",
+"Hesap gerekmez. Günlüğü kendiniz dışa aktarmadıkça Bluetooth verileri cihazınızda kalır."
+],
+"f": [
+"RSSI radarlı Bluetooth Classic ve Low Energy (BLE) cihazları için gerçek zamanlı tarayıcı",
+"RFCOMM/SPP üzerinden metin ve HEX modlu seri terminal",
+"Komut ön ayarları, geçmiş, içe ve dışa aktarma",
+"Eşleştirme, otomatik yeniden bağlanma, ada veya MAC'e göre filtre, favoriler",
+"[PRO] BLE GATT analizörü: karakteristikleri okuyun, yazın, abone olun",
+"[PRO] Donanımsız geri döngü testleri için yerleşik yankı sunucusu",
+"[PRO] Komut makroları ve trafiği TXT / CSV olarak dışa aktarma"
+],
+"s": "Windows için Bluetooth terminali (RFCOMM/SPP), BLE tarayıcı ve GATT analizörü. Terminal ücretsiz, PRO araçları 14 gün deneme ile.",
+"k": ["bluetooth terminali", "ble tarayıcı", "gatt analizörü", "rfcomm spp", "seri terminal", "bluetooth hata ayıklama", "hex terminal"]
+}

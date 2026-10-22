@@ -1,0 +1,850 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ScanButton.Content" xml:space="preserve">
+    <value>Scannen</value>
+  </data>
+  <data name="StatusTextBlock.Text" xml:space="preserve">
+    <value>Status: Verbinding verbroken</value>
+  </data>
+  <data name="InputTextBox.PlaceholderText" xml:space="preserve">
+    <value>Voer tekst in om te verzenden...</value>
+  </data>
+  <data name="TerminalLogTextBox.PlaceholderText" xml:space="preserve">
+    <value>Het logboek van de gegevensuitwisseling verschijnt hier...</value>
+  </data>
+  <data name="SendButton.Content" xml:space="preserve">
+    <value>Verzenden</value>
+  </data>
+  <data name="NavDevices.Content" xml:space="preserve">
+    <value>Apparaten</value>
+  </data>
+  <data name="NavAnalyzer.Content" xml:space="preserve">
+    <value>LE-analyzer</value>
+  </data>
+  <data name="MsgBtErrorTitle" xml:space="preserve">
+    <value>Bluetooth-fout</value>
+  </data>
+  <data name="MsgBtErrorContent" xml:space="preserve">
+    <value>Er is geen Bluetooth-adapter gevonden op dit apparaat.</value>
+  </data>
+  <data name="StatusPaired" xml:space="preserve">
+    <value>Gekoppeld</value>
+  </data>
+  <data name="StatusAvailable" xml:space="preserve">
+    <value>Beschikbaar</value>
+  </data>
+  <data name="ScanErrorTitle" xml:space="preserve">
+    <value>Scanfout</value>
+  </data>
+  <data name="MsgCompatErrorTitle" xml:space="preserve">
+    <value>Compatibiliteitsfout</value>
+  </data>
+  <data name="MsgCompatErrorContent" xml:space="preserve">
+    <value>Uw Bluetooth-adapter ondersteunt de vereiste bewerkingsstandaarden niet.</value>
+  </data>
+  <data name="MsgBtOffTitle" xml:space="preserve">
+    <value>Bluetooth staat uit</value>
+  </data>
+  <data name="MsgBtOffContent" xml:space="preserve">
+    <value>Schakel Bluetooth in via de Windows-systeeminstellingen.</value>
+  </data>
+  <data name="MsgInitErrorTitle" xml:space="preserve">
+    <value>Initialisatiefout</value>
+  </data>
+  <data name="MsgInitErrorContent" xml:space="preserve">
+    <value>Kan de Bluetooth-status niet controleren:</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>Status: Verbinden...</value>
+  </data>
+  <data name="StatusConnectedTo" xml:space="preserve">
+    <value>Status: Verbonden met</value>
+  </data>
+  <data name="StatusConnError" xml:space="preserve">
+    <value>Status: Verbindingsfout</value>
+  </data>
+  <data name="StatusDisconnected" xml:space="preserve">
+    <value>Status: Verbinding verbroken</value>
+  </data>
+  <data name="MsgConnErrorTitle" xml:space="preserve">
+    <value>Verbindingsfout</value>
+  </data>
+  <data name="LogOutput" xml:space="preserve">
+    <value>[UITVOER]</value>
+  </data>
+  <data name="LogInput" xml:space="preserve">
+    <value>[INVOER]</value>
+  </data>
+  <data name="LogSendError" xml:space="preserve">
+    <value>[VERZENDFOUT]</value>
+  </data>
+  <data name="LogConnLost" xml:space="preserve">
+    <value>[VERBINDING VERLOREN]</value>
+  </data>
+  <data name="ErrorNoSppProfile" xml:space="preserve">
+    <value>Het apparaat ondersteunt het standaard seriëlepoortprofiel (RFCOMM/SPP) niet.</value>
+  </data>
+  <data name="ErrorDeviceAccess" xml:space="preserve">
+    <value>Geen toegang tot het apparaat.</value>
+  </data>
+  <data name="ScanButtonStop" xml:space="preserve">
+    <value>Stoppen</value>
+  </data>
+  <data name="StartServerButton.Content" xml:space="preserve">
+    <value>Server starten</value>
+  </data>
+  <data name="StopServerButton.Content" xml:space="preserve">
+    <value>Server stoppen</value>
+  </data>
+  <data name="StatusServerListening" xml:space="preserve">
+    <value>Server: Wacht op verbindingen...</value>
+  </data>
+  <data name="StatusServerConnected" xml:space="preserve">
+    <value>Server: Client verbonden!</value>
+  </data>
+  <data name="StatusServerStopped" xml:space="preserve">
+    <value>Server: Gestopt</value>
+  </data>
+  <data name="ScanButtonStart" xml:space="preserve">
+    <value>Scannen</value>
+  </data>
+  <data name="ShowUnknownSwitch.Header" xml:space="preserve">
+    <value>Onbekende apparaten tonen</value>
+  </data>
+  <data name="UnknownDeviceLabel" xml:space="preserve">
+    <value>[Onbekend apparaat]</value>
+  </data>
+  <data name="BtnConnect" xml:space="preserve">
+    <value>Verbinden</value>
+  </data>
+  <data name="DisconnectButton.Content" xml:space="preserve">
+    <value>Verbinding verbreken</value>
+  </data>
+  <data name="RadarVeryClose" xml:space="preserve">
+    <value>Zeer dichtbij</value>
+  </data>
+  <data name="RadarInRadius" xml:space="preserve">
+    <value>Binnen bereik</value>
+  </data>
+  <data name="RadarFarAway" xml:space="preserve">
+    <value>Ver weg (zwak signaal)</value>
+  </data>
+  <data name="AnalyzerTitle.Text" xml:space="preserve">
+    <value>Bluetooth LE-analyzer (PRO)</value>
+  </data>
+  <data name="AnalyzerSubtitle.Text" xml:space="preserve">
+    <value>Inspectie van GATT-kenmerken en -descriptors van het apparaat</value>
+  </data>
+  <data name="UnlockProButton.Content" xml:space="preserve">
+    <value>PRO-versie ontgrendelen</value>
+  </data>
+  <data name="ProPurchaseSuccessTitle" xml:space="preserve">
+    <value>Gelukt!</value>
+  </data>
+  <data name="ProPurchaseSuccessContent" xml:space="preserve">
+    <value>PRO-versie succesvol geactiveerd. Alle functies zijn ontgrendeld!</value>
+  </data>
+  <data name="ProPurchaseFailTitle" xml:space="preserve">
+    <value>Aankoopfout</value>
+  </data>
+  <data name="ProPurchaseFailContent" xml:space="preserve">
+    <value>De aankoop kon niet worden voltooid. Probeer het opnieuw.</value>
+  </data>
+  <data name="AnalyzerPromoText.Text" xml:space="preserve">
+    <value>Deze module is bedoeld voor geavanceerde diagnose van Bluetooth Low Energy (BLE)-apparaten. Ontgrendel PRO na de gratis PRO-proefperiode om volledige toegang tot de analyzer te behouden.</value>
+  </data>
+  <data name="AnalyzerFeature1.Text" xml:space="preserve">
+    <value>• Ontdek en lees verborgen GATT-services en -kenmerken</value>
+  </data>
+  <data name="AnalyzerFeature2.Text" xml:space="preserve">
+    <value>• Wijzig en verzend BLE-pakketdescriptors</value>
+  </data>
+  <data name="AnalyzerFeature3.Text" xml:space="preserve">
+    <value>• Log en leg laagniveauverkeer continu vast</value>
+  </data>
+  <data name="BtnScanBle.Content" xml:space="preserve">
+    <value>BLE-apparaten zoeken</value>
+  </data>
+  <data name="ValueLabel.Text" xml:space="preserve">
+    <value>Waarde:</value>
+  </data>
+  <data name="BleComboPlaceholder" xml:space="preserve">
+    <value>Selecteer BLE-apparaat...</value>
+  </data>
+  <data name="BleDevicesHeader" xml:space="preserve">
+    <value>BLE-apparaten</value>
+  </data>
+  <data name="ErrorBleScanTitle" xml:space="preserve">
+    <value>Scanfout</value>
+  </data>
+  <data name="ErrorGattTitle" xml:space="preserve">
+    <value>GATT-fout</value>
+  </data>
+  <data name="ErrorConnBleTitle" xml:space="preserve">
+    <value>BLE-verbindingsfout</value>
+  </data>
+  <data name="ErrorNoBleDevice" xml:space="preserve">
+    <value>Kan geen verbinding maken met het BLE-apparaat.</value>
+  </data>
+  <data name="CharClickToRead" xml:space="preserve">
+    <value>Klik om te lezen</value>
+  </data>
+  <data name="CharWriteOnlyError" xml:space="preserve">
+    <value>Fout: alleen schrijven / melden</value>
+  </data>
+  <data name="CharEmptyBuffer" xml:space="preserve">
+    <value>Lege gegevensbuffer</value>
+  </data>
+  <data name="CharReadError" xml:space="preserve">
+    <value>Leesfout. Status:</value>
+  </data>
+  <data name="AppTitle" xml:space="preserve">
+    <value>BlueIDE: Bluetooth-terminal en BLE-scanner</value>
+  </data>
+  <data name="ServerLockTitle" xml:space="preserve">
+    <value>Beschikbaar in BlueIDE PRO</value>
+  </data>
+  <data name="ServerLockContent" xml:space="preserve">
+    <value>Met de ingebouwde Bluetooth-echoserver simuleert u draadloze borden rechtstreeks op uw pc voor loopbacktests. Wilt u de PRO-versie en alle geavanceerde tools ontgrendelen?</value>
+  </data>
+  <data name="BtnBuyPro" xml:space="preserve">
+    <value>PRO kopen</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Annuleren</value>
+  </data>
+  <data name="AnalyzerHeader" xml:space="preserve">
+    <value>Beschikbare GATT-services</value>
+  </data>
+  <data name="CharacteristicsHeader" xml:space="preserve">
+    <value>Kenmerken en gegevens</value>
+  </data>
+  <data name="DialogOk" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="ServerErrorTitle" xml:space="preserve">
+    <value>Serverfout</value>
+  </data>
+  <data name="BtnPair" xml:space="preserve">
+    <value>Koppelen</value>
+  </data>
+  <data name="BtnUnpair" xml:space="preserve">
+    <value>Ontkoppelen</value>
+  </data>
+  <data name="PairErrorTitle" xml:space="preserve">
+    <value>Koppelfout</value>
+  </data>
+  <data name="PairErrorContent" xml:space="preserve">
+    <value>Koppelen mislukt:</value>
+  </data>
+  <data name="SearchBox.PlaceholderText" xml:space="preserve">
+    <value>Filteren op naam of MAC...</value>
+  </data>
+  <data name="EmptyDevicesTitle.Text" xml:space="preserve">
+    <value>Nog geen apparaten</value>
+  </data>
+  <data name="EmptyDevicesSubtitle.Text" xml:space="preserve">
+    <value>Tik op Scannen om Classic- en BLE-apparaten in de buurt te vinden.</value>
+  </data>
+  <data name="BtnClearLog.Content" xml:space="preserve">
+    <value>Wissen</value>
+  </data>
+  <data name="BtnCopyLog.Content" xml:space="preserve">
+    <value>Kopiëren</value>
+  </data>
+  <data name="BtnAddPreset.Content" xml:space="preserve">
+    <value>+ Preset</value>
+  </data>
+  <data name="BtnRunMacro.Content" xml:space="preserve">
+    <value>Macro uitvoeren</value>
+  </data>
+  <data name="HistoryCombo.PlaceholderText" xml:space="preserve">
+    <value>Opdrachtgeschiedenis</value>
+  </data>
+  <data name="SettingsSendAsHex.Header" xml:space="preserve">
+    <value>Verzenden als hex</value>
+  </data>
+  <data name="SettingsTitle.Text" xml:space="preserve">
+    <value>Instellingen</value>
+  </data>
+  <data name="SettingsAppearanceHeader.Text" xml:space="preserve">
+    <value>Weergave</value>
+  </data>
+  <data name="SettingsTheme.Header" xml:space="preserve">
+    <value>Thema</value>
+  </data>
+  <data name="ThemeSystem.Content" xml:space="preserve">
+    <value>Systeem</value>
+  </data>
+  <data name="ThemeLight.Content" xml:space="preserve">
+    <value>Licht</value>
+  </data>
+  <data name="ThemeDark.Content" xml:space="preserve">
+    <value>Donker</value>
+  </data>
+  <data name="SettingsCompact.Header" xml:space="preserve">
+    <value>Compacte apparatenlijst</value>
+  </data>
+  <data name="SettingsScannerHeader.Text" xml:space="preserve">
+    <value>Scanner</value>
+  </data>
+  <data name="SettingsSort.Header" xml:space="preserve">
+    <value>Standaardsortering</value>
+  </data>
+  <data name="SortRssi.Content" xml:space="preserve">
+    <value>Op RSSI</value>
+  </data>
+  <data name="SortName.Content" xml:space="preserve">
+    <value>Op naam</value>
+  </data>
+  <data name="SortRecent.Content" xml:space="preserve">
+    <value>Recent gezien</value>
+  </data>
+  <data name="SettingsTerminalHeader.Text" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="SettingsLineEnding.Header" xml:space="preserve">
+    <value>Regeleinde</value>
+  </data>
+  <data name="SettingsAutoReconnect.Header" xml:space="preserve">
+    <value>Automatisch opnieuw verbinden bij verbreking</value>
+  </data>
+  <data name="SettingsPresetsHeader.Text" xml:space="preserve">
+    <value>Opdrachtpresets</value>
+  </data>
+  <data name="BtnExportPresets.Content" xml:space="preserve">
+    <value>Presets exporteren</value>
+  </data>
+  <data name="BtnImportPresets.Content" xml:space="preserve">
+    <value>Presets importeren</value>
+  </data>
+  <data name="SettingsAboutHeader.Text" xml:space="preserve">
+    <value>Info</value>
+  </data>
+  <data name="SettingsLicenseHeader.Text" xml:space="preserve">
+    <value>Licentie</value>
+  </data>
+  <data name="SettingsLicenseTitle.Text" xml:space="preserve">
+    <value>BlueIDE PRO</value>
+  </data>
+  <data name="TrialBannerTitle" xml:space="preserve">
+    <value>PRO-proefperiode actief</value>
+  </data>
+  <data name="TrialBannerMessage" xml:space="preserve">
+    <value>Nog {0} dag(en). Koop PRO om de analyzer, echoserver en macro's na de proefperiode te behouden.</value>
+  </data>
+  <data name="TrialEndedTitle" xml:space="preserve">
+    <value>PRO-proefperiode afgelopen</value>
+  </data>
+  <data name="TrialEndedContent" xml:space="preserve">
+    <value>Uw proefperiode van 14 dagen voor PRO is afgelopen. Ontgrendel PRO om de BLE-analyzer, echoserver en macro's te blijven gebruiken.</value>
+  </data>
+  <data name="LicenseStatusTrial" xml:space="preserve">
+    <value>Licentie: PRO-proefperiode (nog {0} dag(en))</value>
+  </data>
+  <data name="LicenseStatusPro" xml:space="preserve">
+    <value>Licentie: BlueIDE PRO</value>
+  </data>
+  <data name="LicenseStatusFree" xml:space="preserve">
+    <value>Licentie: Gratis (proefperiode afgelopen)</value>
+  </data>
+  <data name="BtnRefreshLicense" xml:space="preserve">
+    <value>Aankopen herstellen</value>
+  </data>
+  <data name="LicenseRestoreTitle" xml:space="preserve">
+    <value>Aankopen herstellen</value>
+  </data>
+  <data name="LicenseRestoreFound" xml:space="preserve">
+    <value>Uw BlueIDE PRO-aankoop is actief op dit apparaat.</value>
+  </data>
+  <data name="LicenseRestoreNotFound" xml:space="preserve">
+    <value>Er is geen actieve BlueIDE PRO-aankoop gevonden voor dit Microsoft-account op dit apparaat.</value>
+  </data>
+  <data name="SettingsAboutText.Text" xml:space="preserve">
+    <value>BlueIDE — Bluetooth-terminal en BLE GATT-analyzer voor makers en engineers.</value>
+  </data>
+  <data name="BtnRateApp.Content" xml:space="preserve">
+    <value>Beoordelen in Microsoft Store</value>
+  </data>
+  <data name="BtnPrivacyPolicy" xml:space="preserve">
+    <value>Privacybeleid</value>
+  </data>
+  <data name="PrivacyPolicyTitle" xml:space="preserve">
+    <value>Privacybeleid</value>
+  </data>
+  <data name="PrivacyPolicyStoreFallback" xml:space="preserve">
+    <value>De browser kon niet worden geopend. Het privacybeleid staat op de BlueIDE-pagina in de Microsoft Store.</value>
+  </data>
+  <data name="BtnShowOnboarding.Content" xml:space="preserve">
+    <value>Welkomsttips tonen</value>
+  </data>
+  <data name="ExportSuccessTitle" xml:space="preserve">
+    <value>Geëxporteerd</value>
+  </data>
+  <data name="ExportSuccessContent" xml:space="preserve">
+    <value>Presets zijn geëxporteerd.</value>
+  </data>
+  <data name="ImportSuccessTitle" xml:space="preserve">
+    <value>Geïmporteerd</value>
+  </data>
+  <data name="ImportSuccessContent" xml:space="preserve">
+    <value>Presets zijn geïmporteerd.</value>
+  </data>
+  <data name="OnboardTitle" xml:space="preserve">
+    <value>Welkom bij BlueIDE</value>
+  </data>
+  <data name="OnboardStep1" xml:space="preserve">
+    <value>1. Scan naar Classic- en BLE-apparaten in de buurt.</value>
+  </data>
+  <data name="OnboardStep2" xml:space="preserve">
+    <value>2. Koppel indien nodig en kies daarna Verbinden voor de SPP-terminal.</value>
+  </data>
+  <data name="OnboardStep3" xml:space="preserve">
+    <value>3. PRO-tools bevatten een proefperiode van 14 dagen die bij het eerste gebruik begint (analyzer, echoserver, macro's).</value>
+  </data>
+  <data name="OnboardGotIt" xml:space="preserve">
+    <value>Begrepen</value>
+  </data>
+  <data name="StatusReconnecting" xml:space="preserve">
+    <value>Opnieuw verbinden...</value>
+  </data>
+  <data name="ErrorInvalidHex" xml:space="preserve">
+    <value>Ongeldige hexadecimale invoer.</value>
+  </data>
+  <data name="AddPresetTitle" xml:space="preserve">
+    <value>Preset toevoegen</value>
+  </data>
+  <data name="PresetNamePlaceholder" xml:space="preserve">
+    <value>Presetnaam</value>
+  </data>
+  <data name="MacroProOnly" xml:space="preserve">
+    <value>Opdrachtmacro's vereisen BlueIDE PRO.</value>
+  </data>
+  <data name="PresetPayloadPlaceholder" xml:space="preserve">
+    <value>Opdracht / payload</value>
+  </data>
+  <data name="PresetEmptyMessage" xml:space="preserve">
+    <value>Voer een opdracht in om als preset op te slaan.</value>
+  </data>
+  <data name="MacroNoPresets" xml:space="preserve">
+    <value>Voeg ten minste één preset toe voordat u een macro uitvoert.</value>
+  </data>
+  <data name="MacroNotConnected" xml:space="preserve">
+    <value>Maak eerst verbinding met een apparaat of start de echoserver.</value>
+  </data>
+  <data name="ServiceSppDefault" xml:space="preserve">
+    <value>Seriële poort (SPP)</value>
+  </data>
+  <data name="BtnRead.Content" xml:space="preserve">
+    <value>Lezen</value>
+  </data>
+  <data name="BtnWrite.Content" xml:space="preserve">
+    <value>Schrijven</value>
+  </data>
+  <data name="BtnSubscribe.Content" xml:space="preserve">
+    <value>Abonneren</value>
+  </data>
+  <data name="BtnUnsubscribe" xml:space="preserve">
+    <value>Abonnement opzeggen</value>
+  </data>
+  <data name="WriteBox.PlaceholderText" xml:space="preserve">
+    <value>Te schrijven waarde...</value>
+  </data>
+  <data name="DescriptorsHeader.Text" xml:space="preserve">
+    <value>Descriptors</value>
+  </data>
+  <data name="TrafficLogHeader.Text" xml:space="preserve">
+    <value>Verkeerslogboek</value>
+  </data>
+  <data name="BtnExportTxt.Content" xml:space="preserve">
+    <value>TXT exporteren</value>
+  </data>
+  <data name="BtnExportCsv.Content" xml:space="preserve">
+    <value>CSV exporteren</value>
+  </data>
+  <data name="BtnRunScript.Content" xml:space="preserve">
+    <value>Script uitvoeren</value>
+  </data>
+  <data name="BleFilterBox.PlaceholderText" xml:space="preserve">
+    <value>Filter op naam/MAC/UUID...</value>
+  </data>
+  <data name="SvcBattery" xml:space="preserve">
+    <value>Batterijservice</value>
+  </data>
+  <data name="SvcDeviceInfo" xml:space="preserve">
+    <value>Apparaatinformatie</value>
+  </data>
+  <data name="SvcHeartRate" xml:space="preserve">
+    <value>Hartslag</value>
+  </data>
+  <data name="SvcHid" xml:space="preserve">
+    <value>Human Interface Device</value>
+  </data>
+  <data name="SvcGenericAccess" xml:space="preserve">
+    <value>Algemene toegang</value>
+  </data>
+  <data name="SvcGenericAttribute" xml:space="preserve">
+    <value>Algemeen kenmerk</value>
+  </data>
+  <data name="SvcCustom" xml:space="preserve">
+    <value>Aangepaste service</value>
+  </data>
+  <data name="CharBatteryLevel" xml:space="preserve">
+    <value>Batterijniveau</value>
+  </data>
+  <data name="CharManufacturer" xml:space="preserve">
+    <value>Fabrikantnaam</value>
+  </data>
+  <data name="CharModelNumber" xml:space="preserve">
+    <value>Modelnummer</value>
+  </data>
+  <data name="CharHeartRateMeas" xml:space="preserve">
+    <value>Hartslagmeting</value>
+  </data>
+  <data name="CharDeviceName" xml:space="preserve">
+    <value>Apparaatnaam</value>
+  </data>
+  <data name="CharCustom" xml:space="preserve">
+    <value>Aangepast kenmerk</value>
+  </data>
+  <data name="DescCccd" xml:space="preserve">
+    <value>Configuratie van clientkenmerk</value>
+  </data>
+  <data name="DescUserDescription" xml:space="preserve">
+    <value>Gebruikersbeschrijving van kenmerk</value>
+  </data>
+  <data name="DescCustom" xml:space="preserve">
+    <value>Descriptor</value>
+  </data>
+  <data name="EmptyTerminalTitle.Text" xml:space="preserve">
+    <value>Terminal gereed</value>
+  </data>
+  <data name="EmptyTerminalSubtitle.Text" xml:space="preserve">
+    <value>Selecteer een Classic-apparaat en kies Verbinden om gegevens te verzenden en te ontvangen.</value>
+  </data>
+  <data name="EmptyGattTitle.Text" xml:space="preserve">
+    <value>Geen GATT-services</value>
+  </data>
+  <data name="EmptyGattSubtitle.Text" xml:space="preserve">
+    <value>Kies een BLE-apparaat uit de lijst om de services te verkennen.</value>
+  </data>
+  <data name="EmptyBleDevicesTitle.Text" xml:space="preserve">
+    <value>Geen BLE-apparaten</value>
+  </data>
+  <data name="EmptyBleDevicesSubtitle.Text" xml:space="preserve">
+    <value>Tik op BLE scannen om adverterende apparaten in de buurt te vinden.</value>
+  </data>
+  <data name="EmptyCharTitle.Text" xml:space="preserve">
+    <value>Geen kenmerk geselecteerd</value>
+  </data>
+  <data name="EmptyCharSubtitle.Text" xml:space="preserve">
+    <value>Selecteer een kenmerk in de GATT-structuur om te lezen, te schrijven of te abonneren.</value>
+  </data>
+  <data name="SectionSelectedChar.Text" xml:space="preserve">
+    <value>Geselecteerd kenmerk</value>
+  </data>
+  <data name="SectionReadNotify.Text" xml:space="preserve">
+    <value>Lezen / Melden</value>
+  </data>
+  <data name="SectionWrite.Text" xml:space="preserve">
+    <value>Schrijven</value>
+  </data>
+  <data name="SectionScript.Text" xml:space="preserve">
+    <value>Script</value>
+  </data>
+  <data name="WriteFormatHex.Content" xml:space="preserve">
+    <value>Hex</value>
+  </data>
+  <data name="WriteFormatText.Content" xml:space="preserve">
+    <value>Tekst</value>
+  </data>
+  <data name="WriteFormatUint8.Content" xml:space="preserve">
+    <value>Uint8</value>
+  </data>
+  <data name="BtnWriteCccd.Content" xml:space="preserve">
+    <value>CCCD-melding schrijven</value>
+  </data>
+  <data name="ScriptBox.PlaceholderText" xml:space="preserve">
+    <value># WAIT 200
+# READ 2a19
+# WRITE 2a39 hex:01</value>
+  </data>
+  <data name="ServiceCombo.PlaceholderText" xml:space="preserve">
+    <value>RFCOMM-service</value>
+  </data>
+  <data name="FavoriteButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Favoriet</value>
+  </data>
+  <data name="ShowUnknownMenuItem.Text" xml:space="preserve">
+    <value>Onbekende apparaten tonen</value>
+  </data>
+  
+  
+  <data name="ShellStatusConnected" xml:space="preserve">
+    <value>Verbonden</value>
+  </data>
+  <data name="ShellStatusConnectedTo" xml:space="preserve">
+    <value>Verbonden:</value>
+  </data>
+  <data name="ShellStatusDisconnected" xml:space="preserve">
+    <value>Verbinding verbroken</value>
+  </data>
+  <data name="SettingsThemeTitle.Text" xml:space="preserve">
+    <value>Thema</value>
+  </data>
+  <data name="SettingsThemeDesc.Text" xml:space="preserve">
+    <value>Systeem, licht of donker uiterlijk.</value>
+  </data>
+  <data name="SettingsCompactTitle.Text" xml:space="preserve">
+    <value>Compacte dichtheid</value>
+  </data>
+  <data name="SettingsCompactDesc.Text" xml:space="preserve">
+    <value>Krappere afstanden in de apparatenlijst en werkbalken.</value>
+  </data>
+  <data name="SettingsSortTitle.Text" xml:space="preserve">
+    <value>Standaardsortering</value>
+  </data>
+  <data name="SettingsSortDesc.Text" xml:space="preserve">
+    <value>Hoe apparaten na een scan worden gesorteerd.</value>
+  </data>
+  <data name="SettingsLineEndingTitle.Text" xml:space="preserve">
+    <value>Regeleinde</value>
+  </data>
+  <data name="SettingsLineEndingDesc.Text" xml:space="preserve">
+    <value>Wordt aan tekst toegevoegd bij verzenden vanuit de terminal.</value>
+  </data>
+  <data name="SettingsSendAsHexTitle.Text" xml:space="preserve">
+    <value>Verzenden als hex</value>
+  </data>
+  <data name="SettingsSendAsHexDesc.Text" xml:space="preserve">
+    <value>Behandel invoer standaard als hexadecimale bytes.</value>
+  </data>
+  <data name="SettingsAutoReconnectTitle.Text" xml:space="preserve">
+    <value>Automatisch opnieuw verbinden</value>
+  </data>
+  <data name="SettingsAutoReconnectDesc.Text" xml:space="preserve">
+    <value>Probeer opnieuw te verbinden als de RFCOMM-verbinding wegvalt.</value>
+  </data>
+  <data name="SettingsPresetsTitle.Text" xml:space="preserve">
+    <value>Importeren / Exporteren</value>
+  </data>
+  <data name="SettingsPresetsDesc.Text" xml:space="preserve">
+    <value>Maak een back-up van opdrachtpresets of herstel ze uit een bestand.</value>
+  </data>
+  <data name="LineEndingLf.Content" xml:space="preserve">
+    <value>LF (\n)</value>
+  </data>
+  <data name="LineEndingCrLf.Content" xml:space="preserve">
+    <value>CRLF (\r\n)</value>
+  </data>
+  <data name="LineEndingCr.Content" xml:space="preserve">
+    <value>CR (\r)</value>
+  </data>
+  <data name="LineEndingNone.Content" xml:space="preserve">
+    <value>Geen</value>
+  </data>
+  <data name="TipNext" xml:space="preserve">
+    <value>Volgende</value>
+  </data>
+  <data name="TipSkip" xml:space="preserve">
+    <value>Overslaan</value>
+  </data>
+  <data name="TipDone" xml:space="preserve">
+    <value>Begrepen</value>
+  </data>
+  <data name="TipScanTitle" xml:space="preserve">
+    <value>Apparaten scannen</value>
+  </data>
+  <data name="TipScanSubtitle" xml:space="preserve">
+    <value>Start een scan om Classic- en BLE-apparaten in de buurt te vinden.</value>
+  </data>
+  <data name="TipDevicesTitle" xml:space="preserve">
+    <value>Koppelen en verbinden</value>
+  </data>
+  <data name="TipDevicesSubtitle" xml:space="preserve">
+    <value>Gebruik indien nodig Koppelen en daarna Verbinden voor de SPP-terminal.</value>
+  </data>
+  <data name="TipTerminalTitle" xml:space="preserve">
+    <value>Opdrachten verzenden</value>
+  </data>
+  <data name="TipTerminalSubtitle" xml:space="preserve">
+    <value>Typ hier en kies Verzenden. TX- en RX-verkeer verschijnt kleurgecodeerd in het logboek.</value>
+  </data>
+  <data name="TipSessionTitle" xml:space="preserve">
+    <value>Sessie blijft actief</value>
+  </data>
+  <data name="TipSessionSubtitle" xml:space="preserve">
+    <value>Van tabblad wisselen behoudt uw RFCOMM-verbinding. De status wordt hier en in het navigatiepaneel getoond.</value>
+  </data>
+  <data name="TipAnalyzerTitle" xml:space="preserve">
+    <value>BLE-analyzer</value>
+  </data>
+  <data name="TipAnalyzerSubtitle" xml:space="preserve">
+    <value>Scan naar BLE-adverteerders, kies een apparaat en verken daarna de GATT-services en -kenmerken.</value>
+  </data>
+  <data name="DisconnectWarningBar.Title" xml:space="preserve">
+    <value>Sessie behouden</value>
+  </data>
+  <data name="DisconnectWarningBar.Message" xml:space="preserve">
+    <value>Uw RFCOMM-verbinding blijft actief terwijl u van tabblad wisselt.</value>
+  </data>
+  <data name="AppDescription" xml:space="preserve">
+    <value>Professionele Bluetooth-terminal (RFCOMM/SPP), echoserver en laagniveau BLE GATT-analysetool.</value>
+  </data>
+  <data name="BtnBuyProWithPrice" xml:space="preserve">
+    <value>PRO kopen — {0}</value>
+  </data>
+  <data name="ProFeaturesHeader" xml:space="preserve">
+    <value>BlueIDE PRO bevat:</value>
+  </data>
+  <data name="ProFeatureAnalyzer" xml:space="preserve">
+    <value>BLE GATT-analyzer: lezen, schrijven, melden</value>
+  </data>
+  <data name="ProFeatureServer" xml:space="preserve">
+    <value>Bluetooth-echoserver voor loopbacktests</value>
+  </data>
+  <data name="ProFeatureMacros" xml:space="preserve">
+    <value>Opdrachtmacro's voor repetitieve workflows</value>
+  </data>
+  <data name="ProFeatureExport" xml:space="preserve">
+    <value>Verkeer exporteren naar TXT / CSV</value>
+  </data>
+  <data name="ProOneTimeText.Text" xml:space="preserve">
+    <value>Eenmalige aankoop — geen abonnement, voor altijd van u.</value>
+  </data>
+  <data name="ProPriceSale" xml:space="preserve">
+    <value>Aanbieding — was {0}</value>
+  </data>
+  <data name="ServerProOnly" xml:space="preserve">
+    <value>De echoserver simuleert een Bluetooth-bord op uw pc voor loopbacktests.</value>
+  </data>
+  <data name="TrialEndingTitle" xml:space="preserve">
+    <value>PRO-proefperiode eindigt binnenkort</value>
+  </data>
+  <data name="TrialEndingMessage" xml:space="preserve">
+    <value>Nog {0} dag(en). Uw presets en macro's blijven bewaard — koop PRO om de analyzer, echoserver en macro's ontgrendeld te houden.</value>
+  </data>
+  <data name="TrialEndedBarMessage" xml:space="preserve">
+    <value>Uw presets en macro's zijn nog steeds opgeslagen. Ontgrendel PRO om de analyzer, echoserver en macro's weer te gebruiken.</value>
+  </data>
+  <data name="LicenseStatusFreeTrialAvailable" xml:space="preserve">
+    <value>Licentie: Gratis (14 dagen PRO-proefperiode start wanneer u een PRO-tool opent)</value>
+  </data>
+</root>

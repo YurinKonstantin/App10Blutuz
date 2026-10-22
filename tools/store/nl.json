@@ -1,0 +1,38 @@
+{
+"d": [
+"BlueIDE is een snelle, moderne Bluetooth-toolbox voor Windows 10 en 11. Gebruik het als seriële Bluetooth Classic-terminal (RFCOMM/SPP) of schakel over naar de BLE-modus om GATT-services en -kenmerken te verkennen.",
+"",
+"Gebouwd met WinUI 3 en Fluent Design, voor makers, embedded- en IoT-ontwikkelaars, hardware-QA-engineers en iedereen die wil zien wat een Bluetooth-apparaat echt doet. Werkt met seriële modules zoals HC-05, HC-06 en HM-10, ESP32- en Arduino-borden en commerciële BLE-sensoren en -beacons.",
+"",
+"GRATIS",
+"• Realtime scanner voor Bluetooth Classic- en Low Energy-apparaten met een signaalsterkteradar (RSSI) en afstandshints",
+"• Filter op naam of MAC-adres, verberg apparaten zonder naam, sorteer op RSSI, naam of laatst gezien en markeer favorieten",
+"• Koppelen, ontkoppelen en automatisch opnieuw verbinden wanneer de verbinding wegvalt",
+"• Seriële terminal via RFCOMM/SPP: verzend en ontvang UTF-8-tekst of HEX, instelbaar regeleinde, kleurgecodeerd TX/RX-logboek, opdrachtgeschiedenis",
+"• Opdrachtpresets: bewaar, hergebruik, importeer en exporteer ze als bestand",
+"• Lichte, donkere en systeemthema's, compacte apparatenlijst",
+"",
+"PRO (14 dagen gratis proberen)",
+"• BLE GATT-analyzer: blader door services, kenmerken en descriptors; lees, schrijf en abonneer op meldingen; standaard-UUID's in gewone taal",
+"• Ingebouwde Bluetooth-echoserver: simuleer een Bluetooth-bord op uw pc voor loopbacktests, zonder extra hardware",
+"• Opdrachtmacro's en scripts voor repetitieve taken",
+"• Verkeerslogboek exporteren naar TXT of CSV",
+"",
+"HOE PRO WERKT",
+"BlueIDE is gratis te installeren en te gebruiken als Bluetooth-terminal. De PRO-proefperiode begint wanneer u voor het eerst een PRO-tool opent en duurt 14 dagen. Daarna ontgrendelt een eenmalige aankoop in de app PRO permanent, zonder abonnement. Uw presets en macro's blijven altijd bewaard.",
+"",
+"PRIVACY",
+"Een account is niet nodig. Bluetooth-gegevens blijven op uw apparaat, tenzij u zelf een logboek exporteert."
+],
+"f": [
+"Realtime scanner voor Bluetooth Classic- en Low Energy-apparaten (BLE) met RSSI-radar",
+"Seriële terminal via RFCOMM/SPP met tekst- en HEX-modus",
+"Opdrachtpresets, geschiedenis, importeren en exporteren",
+"Koppelen, automatisch opnieuw verbinden, filter op naam of MAC, favorieten",
+"[PRO] BLE GATT-analyzer: kenmerken lezen, schrijven en abonneren",
+"[PRO] Ingebouwde echoserver voor loopbacktests zonder hardware",
+"[PRO] Opdrachtmacro's en verkeer exporteren naar TXT / CSV"
+],
+"s": "Bluetooth-terminal (RFCOMM/SPP), BLE-scanner en GATT-analyzer voor Windows. Terminal gratis, PRO-tools met 14 dagen proefperiode.",
+"k": ["bluetooth terminal", "ble scanner", "gatt analyzer", "rfcomm spp", "seriële terminal", "bluetooth debuggen", "hex terminal"]
+}

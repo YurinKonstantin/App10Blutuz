@@ -15,7 +15,8 @@ namespace BluetoothManager
     {
         public static readonly string[] SupportedLanguages =
         {
-            "en-US", "ru-RU", "de-DE", "es-ES", "fr-FR", "ja-JP", "pt-BR", "zh-CN"
+            "en-US", "ru-RU", "de-DE", "es-ES", "fr-FR", "ja-JP", "pt-BR", "zh-CN",
+            "zh-TW", "it-IT", "ko-KR", "tr-TR", "pl-PL", "nl-NL", "id-ID", "vi-VN", "uk-UA", "hi-IN"
         };
 
         public static string ResolveWindowsLanguage()
@@ -27,6 +28,11 @@ namespace BluetoothManager
                 if (exact != null)
                     return exact;
 
+                if (IsTraditionalChinese(preferred))
+                {
+                    return "zh-TW";
+                }
+
                 string prefix = preferred.Split('-', '_')[0];
                 string? byPrefix = SupportedLanguages.FirstOrDefault(s =>
                     s.StartsWith(prefix + "-", StringComparison.OrdinalIgnoreCase) ||
@@ -36,6 +42,15 @@ namespace BluetoothManager
             }
 
             return "en-US";
+        }
+
+        private static bool IsTraditionalChinese(string tag)
+        {
+            return tag.StartsWith("zh", StringComparison.OrdinalIgnoreCase) &&
+                   (tag.Contains("Hant", StringComparison.OrdinalIgnoreCase) ||
+                    tag.EndsWith("-TW", StringComparison.OrdinalIgnoreCase) ||
+                    tag.EndsWith("-HK", StringComparison.OrdinalIgnoreCase) ||
+                    tag.EndsWith("-MO", StringComparison.OrdinalIgnoreCase));
         }
 
         public static void ApplyWindowsLanguage()

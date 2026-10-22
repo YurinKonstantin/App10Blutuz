@@ -1,0 +1,850 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ScanButton.Content" xml:space="preserve">
+    <value>स्कैन करें</value>
+  </data>
+  <data name="StatusTextBlock.Text" xml:space="preserve">
+    <value>स्थिति: डिस्कनेक्ट हो गया</value>
+  </data>
+  <data name="InputTextBox.PlaceholderText" xml:space="preserve">
+    <value>भेजने के लिए टेक्स्ट दर्ज करें...</value>
+  </data>
+  <data name="TerminalLogTextBox.PlaceholderText" xml:space="preserve">
+    <value>डेटा आदान-प्रदान का लॉग यहाँ दिखाई देगा...</value>
+  </data>
+  <data name="SendButton.Content" xml:space="preserve">
+    <value>भेजें</value>
+  </data>
+  <data name="NavDevices.Content" xml:space="preserve">
+    <value>डिवाइस</value>
+  </data>
+  <data name="NavAnalyzer.Content" xml:space="preserve">
+    <value>LE एनालाइज़र</value>
+  </data>
+  <data name="MsgBtErrorTitle" xml:space="preserve">
+    <value>ब्लूटूथ त्रुटि</value>
+  </data>
+  <data name="MsgBtErrorContent" xml:space="preserve">
+    <value>इस डिवाइस पर ब्लूटूथ एडाप्टर नहीं मिला।</value>
+  </data>
+  <data name="StatusPaired" xml:space="preserve">
+    <value>पेयर किया गया</value>
+  </data>
+  <data name="StatusAvailable" xml:space="preserve">
+    <value>उपलब्ध</value>
+  </data>
+  <data name="ScanErrorTitle" xml:space="preserve">
+    <value>स्कैन त्रुटि</value>
+  </data>
+  <data name="MsgCompatErrorTitle" xml:space="preserve">
+    <value>संगतता त्रुटि</value>
+  </data>
+  <data name="MsgCompatErrorContent" xml:space="preserve">
+    <value>आपका ब्लूटूथ एडाप्टर आवश्यक संचालन मानकों का समर्थन नहीं करता।</value>
+  </data>
+  <data name="MsgBtOffTitle" xml:space="preserve">
+    <value>ब्लूटूथ बंद है</value>
+  </data>
+  <data name="MsgBtOffContent" xml:space="preserve">
+    <value>कृपया Windows सिस्टम सेटिंग में ब्लूटूथ चालू करें।</value>
+  </data>
+  <data name="MsgInitErrorTitle" xml:space="preserve">
+    <value>प्रारंभीकरण त्रुटि</value>
+  </data>
+  <data name="MsgInitErrorContent" xml:space="preserve">
+    <value>ब्लूटूथ की स्थिति जाँची नहीं जा सकी:</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>स्थिति: कनेक्ट हो रहा है...</value>
+  </data>
+  <data name="StatusConnectedTo" xml:space="preserve">
+    <value>स्थिति: कनेक्ट हुआ:</value>
+  </data>
+  <data name="StatusConnError" xml:space="preserve">
+    <value>स्थिति: कनेक्शन त्रुटि</value>
+  </data>
+  <data name="StatusDisconnected" xml:space="preserve">
+    <value>स्थिति: डिस्कनेक्ट हो गया</value>
+  </data>
+  <data name="MsgConnErrorTitle" xml:space="preserve">
+    <value>कनेक्शन त्रुटि</value>
+  </data>
+  <data name="LogOutput" xml:space="preserve">
+    <value>[आउटपुट]</value>
+  </data>
+  <data name="LogInput" xml:space="preserve">
+    <value>[इनपुट]</value>
+  </data>
+  <data name="LogSendError" xml:space="preserve">
+    <value>[भेजने में त्रुटि]</value>
+  </data>
+  <data name="LogConnLost" xml:space="preserve">
+    <value>[कनेक्शन टूट गया]</value>
+  </data>
+  <data name="ErrorNoSppProfile" xml:space="preserve">
+    <value>डिवाइस मानक सीरियल पोर्ट प्रोफ़ाइल (RFCOMM/SPP) का समर्थन नहीं करता।</value>
+  </data>
+  <data name="ErrorDeviceAccess" xml:space="preserve">
+    <value>डिवाइस तक पहुँच नहीं हो सकी।</value>
+  </data>
+  <data name="ScanButtonStop" xml:space="preserve">
+    <value>रोकें</value>
+  </data>
+  <data name="StartServerButton.Content" xml:space="preserve">
+    <value>सर्वर शुरू करें</value>
+  </data>
+  <data name="StopServerButton.Content" xml:space="preserve">
+    <value>सर्वर रोकें</value>
+  </data>
+  <data name="StatusServerListening" xml:space="preserve">
+    <value>सर्वर: कनेक्शन की प्रतीक्षा में...</value>
+  </data>
+  <data name="StatusServerConnected" xml:space="preserve">
+    <value>सर्वर: क्लाइंट कनेक्ट हो गया!</value>
+  </data>
+  <data name="StatusServerStopped" xml:space="preserve">
+    <value>सर्वर: रुका हुआ</value>
+  </data>
+  <data name="ScanButtonStart" xml:space="preserve">
+    <value>स्कैन करें</value>
+  </data>
+  <data name="ShowUnknownSwitch.Header" xml:space="preserve">
+    <value>अज्ञात डिवाइस दिखाएँ</value>
+  </data>
+  <data name="UnknownDeviceLabel" xml:space="preserve">
+    <value>[अज्ञात डिवाइस]</value>
+  </data>
+  <data name="BtnConnect" xml:space="preserve">
+    <value>कनेक्ट करें</value>
+  </data>
+  <data name="DisconnectButton.Content" xml:space="preserve">
+    <value>डिस्कनेक्ट करें</value>
+  </data>
+  <data name="RadarVeryClose" xml:space="preserve">
+    <value>बहुत पास</value>
+  </data>
+  <data name="RadarInRadius" xml:space="preserve">
+    <value>दायरे में</value>
+  </data>
+  <data name="RadarFarAway" xml:space="preserve">
+    <value>दूर (कमज़ोर सिग्नल)</value>
+  </data>
+  <data name="AnalyzerTitle.Text" xml:space="preserve">
+    <value>ब्लूटूथ LE एनालाइज़र (PRO)</value>
+  </data>
+  <data name="AnalyzerSubtitle.Text" xml:space="preserve">
+    <value>डिवाइस की GATT विशेषताओं और डिस्क्रिप्टर का निरीक्षण</value>
+  </data>
+  <data name="UnlockProButton.Content" xml:space="preserve">
+    <value>PRO संस्करण अनलॉक करें</value>
+  </data>
+  <data name="ProPurchaseSuccessTitle" xml:space="preserve">
+    <value>सफल!</value>
+  </data>
+  <data name="ProPurchaseSuccessContent" xml:space="preserve">
+    <value>PRO संस्करण सफलतापूर्वक सक्रिय हो गया। सभी सुविधाएँ अनलॉक हैं!</value>
+  </data>
+  <data name="ProPurchaseFailTitle" xml:space="preserve">
+    <value>खरीद त्रुटि</value>
+  </data>
+  <data name="ProPurchaseFailContent" xml:space="preserve">
+    <value>खरीद पूरी नहीं हो सकी। कृपया पुनः प्रयास करें।</value>
+  </data>
+  <data name="AnalyzerPromoText.Text" xml:space="preserve">
+    <value>यह मॉड्यूल ब्लूटूथ लो एनर्जी (BLE) डिवाइस के उन्नत निदान के लिए बनाया गया है। निःशुल्क PRO ट्रायल के बाद एनालाइज़र की पूरी सुविधा बनाए रखने के लिए PRO अनलॉक करें।</value>
+  </data>
+  <data name="AnalyzerFeature1.Text" xml:space="preserve">
+    <value>• छिपी हुई GATT सेवाओं और विशेषताओं को खोजें और पढ़ें</value>
+  </data>
+  <data name="AnalyzerFeature2.Text" xml:space="preserve">
+    <value>• BLE पैकेट डिस्क्रिप्टर बदलें और भेजें</value>
+  </data>
+  <data name="AnalyzerFeature3.Text" xml:space="preserve">
+    <value>• निम्न-स्तरीय ट्रैफ़िक को लॉग करें और लगातार कैप्चर करें</value>
+  </data>
+  <data name="BtnScanBle.Content" xml:space="preserve">
+    <value>BLE डिवाइस खोजें</value>
+  </data>
+  <data name="ValueLabel.Text" xml:space="preserve">
+    <value>मान:</value>
+  </data>
+  <data name="BleComboPlaceholder" xml:space="preserve">
+    <value>BLE डिवाइस चुनें...</value>
+  </data>
+  <data name="BleDevicesHeader" xml:space="preserve">
+    <value>BLE डिवाइस</value>
+  </data>
+  <data name="ErrorBleScanTitle" xml:space="preserve">
+    <value>स्कैन त्रुटि</value>
+  </data>
+  <data name="ErrorGattTitle" xml:space="preserve">
+    <value>GATT त्रुटि</value>
+  </data>
+  <data name="ErrorConnBleTitle" xml:space="preserve">
+    <value>BLE कनेक्शन त्रुटि</value>
+  </data>
+  <data name="ErrorNoBleDevice" xml:space="preserve">
+    <value>BLE डिवाइस के साथ कनेक्शन स्थापित नहीं हो सका।</value>
+  </data>
+  <data name="CharClickToRead" xml:space="preserve">
+    <value>पढ़ने के लिए क्लिक करें</value>
+  </data>
+  <data name="CharWriteOnlyError" xml:space="preserve">
+    <value>त्रुटि: केवल लिखना / सूचना</value>
+  </data>
+  <data name="CharEmptyBuffer" xml:space="preserve">
+    <value>डेटा बफ़र खाली है</value>
+  </data>
+  <data name="CharReadError" xml:space="preserve">
+    <value>पढ़ने में त्रुटि। स्थिति:</value>
+  </data>
+  <data name="AppTitle" xml:space="preserve">
+    <value>BlueIDE: ब्लूटूथ टर्मिनल और BLE स्कैनर</value>
+  </data>
+  <data name="ServerLockTitle" xml:space="preserve">
+    <value>BlueIDE PRO में उपलब्ध</value>
+  </data>
+  <data name="ServerLockContent" xml:space="preserve">
+    <value>अंतर्निर्मित ब्लूटूथ इको सर्वर आपको लूपबैक परीक्षण के लिए वायरलेस बोर्ड को सीधे अपने PC में सिमुलेट करने देता है। क्या आप PRO संस्करण और सभी उन्नत टूल अनलॉक करना चाहेंगे?</value>
+  </data>
+  <data name="BtnBuyPro" xml:space="preserve">
+    <value>PRO खरीदें</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>रद्द करें</value>
+  </data>
+  <data name="AnalyzerHeader" xml:space="preserve">
+    <value>उपलब्ध GATT सेवाएँ</value>
+  </data>
+  <data name="CharacteristicsHeader" xml:space="preserve">
+    <value>विशेषताएँ और डेटा</value>
+  </data>
+  <data name="DialogOk" xml:space="preserve">
+    <value>ठीक है</value>
+  </data>
+  <data name="ServerErrorTitle" xml:space="preserve">
+    <value>सर्वर त्रुटि</value>
+  </data>
+  <data name="BtnPair" xml:space="preserve">
+    <value>पेयर करें</value>
+  </data>
+  <data name="BtnUnpair" xml:space="preserve">
+    <value>अनपेयर करें</value>
+  </data>
+  <data name="PairErrorTitle" xml:space="preserve">
+    <value>पेयरिंग त्रुटि</value>
+  </data>
+  <data name="PairErrorContent" xml:space="preserve">
+    <value>पेयरिंग विफल:</value>
+  </data>
+  <data name="SearchBox.PlaceholderText" xml:space="preserve">
+    <value>नाम या MAC से फ़िल्टर करें...</value>
+  </data>
+  <data name="EmptyDevicesTitle.Text" xml:space="preserve">
+    <value>अभी कोई डिवाइस नहीं</value>
+  </data>
+  <data name="EmptyDevicesSubtitle.Text" xml:space="preserve">
+    <value>पास के Classic और BLE डिवाइस खोजने के लिए स्कैन पर टैप करें।</value>
+  </data>
+  <data name="BtnClearLog.Content" xml:space="preserve">
+    <value>साफ़ करें</value>
+  </data>
+  <data name="BtnCopyLog.Content" xml:space="preserve">
+    <value>कॉपी करें</value>
+  </data>
+  <data name="BtnAddPreset.Content" xml:space="preserve">
+    <value>+ प्रीसेट</value>
+  </data>
+  <data name="BtnRunMacro.Content" xml:space="preserve">
+    <value>मैक्रो चलाएँ</value>
+  </data>
+  <data name="HistoryCombo.PlaceholderText" xml:space="preserve">
+    <value>कमांड इतिहास</value>
+  </data>
+  <data name="SettingsSendAsHex.Header" xml:space="preserve">
+    <value>Hex के रूप में भेजें</value>
+  </data>
+  <data name="SettingsTitle.Text" xml:space="preserve">
+    <value>सेटिंग</value>
+  </data>
+  <data name="SettingsAppearanceHeader.Text" xml:space="preserve">
+    <value>स्वरूप</value>
+  </data>
+  <data name="SettingsTheme.Header" xml:space="preserve">
+    <value>थीम</value>
+  </data>
+  <data name="ThemeSystem.Content" xml:space="preserve">
+    <value>सिस्टम</value>
+  </data>
+  <data name="ThemeLight.Content" xml:space="preserve">
+    <value>हल्का</value>
+  </data>
+  <data name="ThemeDark.Content" xml:space="preserve">
+    <value>गहरा</value>
+  </data>
+  <data name="SettingsCompact.Header" xml:space="preserve">
+    <value>संक्षिप्त डिवाइस सूची</value>
+  </data>
+  <data name="SettingsScannerHeader.Text" xml:space="preserve">
+    <value>स्कैनर</value>
+  </data>
+  <data name="SettingsSort.Header" xml:space="preserve">
+    <value>डिफ़ॉल्ट क्रम</value>
+  </data>
+  <data name="SortRssi.Content" xml:space="preserve">
+    <value>RSSI के अनुसार</value>
+  </data>
+  <data name="SortName.Content" xml:space="preserve">
+    <value>नाम के अनुसार</value>
+  </data>
+  <data name="SortRecent.Content" xml:space="preserve">
+    <value>हाल में देखे गए</value>
+  </data>
+  <data name="SettingsTerminalHeader.Text" xml:space="preserve">
+    <value>टर्मिनल</value>
+  </data>
+  <data name="SettingsLineEnding.Header" xml:space="preserve">
+    <value>पंक्ति समाप्ति</value>
+  </data>
+  <data name="SettingsAutoReconnect.Header" xml:space="preserve">
+    <value>टूटने पर स्वतः पुनः कनेक्ट करें</value>
+  </data>
+  <data name="SettingsPresetsHeader.Text" xml:space="preserve">
+    <value>कमांड प्रीसेट</value>
+  </data>
+  <data name="BtnExportPresets.Content" xml:space="preserve">
+    <value>प्रीसेट निर्यात करें</value>
+  </data>
+  <data name="BtnImportPresets.Content" xml:space="preserve">
+    <value>प्रीसेट आयात करें</value>
+  </data>
+  <data name="SettingsAboutHeader.Text" xml:space="preserve">
+    <value>के बारे में</value>
+  </data>
+  <data name="SettingsLicenseHeader.Text" xml:space="preserve">
+    <value>लाइसेंस</value>
+  </data>
+  <data name="SettingsLicenseTitle.Text" xml:space="preserve">
+    <value>BlueIDE PRO</value>
+  </data>
+  <data name="TrialBannerTitle" xml:space="preserve">
+    <value>PRO ट्रायल सक्रिय है</value>
+  </data>
+  <data name="TrialBannerMessage" xml:space="preserve">
+    <value>{0} दिन शेष। ट्रायल के बाद एनालाइज़र, इको सर्वर और मैक्रो बनाए रखने के लिए PRO खरीदें।</value>
+  </data>
+  <data name="TrialEndedTitle" xml:space="preserve">
+    <value>PRO ट्रायल समाप्त हो गया</value>
+  </data>
+  <data name="TrialEndedContent" xml:space="preserve">
+    <value>आपका 14 दिन का PRO ट्रायल समाप्त हो गया है। BLE एनालाइज़र, इको सर्वर और मैक्रो का उपयोग जारी रखने के लिए PRO अनलॉक करें।</value>
+  </data>
+  <data name="LicenseStatusTrial" xml:space="preserve">
+    <value>लाइसेंस: PRO ट्रायल ({0} दिन शेष)</value>
+  </data>
+  <data name="LicenseStatusPro" xml:space="preserve">
+    <value>लाइसेंस: BlueIDE PRO</value>
+  </data>
+  <data name="LicenseStatusFree" xml:space="preserve">
+    <value>लाइसेंस: निःशुल्क (ट्रायल समाप्त)</value>
+  </data>
+  <data name="BtnRefreshLicense" xml:space="preserve">
+    <value>खरीद पुनर्स्थापित करें</value>
+  </data>
+  <data name="LicenseRestoreTitle" xml:space="preserve">
+    <value>खरीद पुनर्स्थापित करें</value>
+  </data>
+  <data name="LicenseRestoreFound" xml:space="preserve">
+    <value>आपकी BlueIDE PRO खरीद इस डिवाइस पर सक्रिय है।</value>
+  </data>
+  <data name="LicenseRestoreNotFound" xml:space="preserve">
+    <value>इस डिवाइस पर इस Microsoft खाते के लिए कोई सक्रिय BlueIDE PRO खरीद नहीं मिली।</value>
+  </data>
+  <data name="SettingsAboutText.Text" xml:space="preserve">
+    <value>BlueIDE — मेकर्स और इंजीनियरों के लिए ब्लूटूथ टर्मिनल और BLE GATT एनालाइज़र।</value>
+  </data>
+  <data name="BtnRateApp.Content" xml:space="preserve">
+    <value>Microsoft Store में रेट करें</value>
+  </data>
+  <data name="BtnPrivacyPolicy" xml:space="preserve">
+    <value>गोपनीयता नीति</value>
+  </data>
+  <data name="PrivacyPolicyTitle" xml:space="preserve">
+    <value>गोपनीयता नीति</value>
+  </data>
+  <data name="PrivacyPolicyStoreFallback" xml:space="preserve">
+    <value>ब्राउज़र नहीं खुल सका। गोपनीयता नीति Microsoft Store में BlueIDE पृष्ठ पर उपलब्ध है।</value>
+  </data>
+  <data name="BtnShowOnboarding.Content" xml:space="preserve">
+    <value>स्वागत सुझाव दिखाएँ</value>
+  </data>
+  <data name="ExportSuccessTitle" xml:space="preserve">
+    <value>निर्यात हो गया</value>
+  </data>
+  <data name="ExportSuccessContent" xml:space="preserve">
+    <value>प्रीसेट सफलतापूर्वक निर्यात हुए।</value>
+  </data>
+  <data name="ImportSuccessTitle" xml:space="preserve">
+    <value>आयात हो गया</value>
+  </data>
+  <data name="ImportSuccessContent" xml:space="preserve">
+    <value>प्रीसेट सफलतापूर्वक आयात हुए।</value>
+  </data>
+  <data name="OnboardTitle" xml:space="preserve">
+    <value>BlueIDE में आपका स्वागत है</value>
+  </data>
+  <data name="OnboardStep1" xml:space="preserve">
+    <value>1. पास के Classic और BLE डिवाइस स्कैन करें।</value>
+  </data>
+  <data name="OnboardStep2" xml:space="preserve">
+    <value>2. ज़रूरत हो तो पेयर करें, फिर SPP टर्मिनल के लिए कनेक्ट दबाएँ।</value>
+  </data>
+  <data name="OnboardStep3" xml:space="preserve">
+    <value>3. PRO टूल में 14 दिन का ट्रायल शामिल है जो पहले उपयोग पर शुरू होता है (एनालाइज़र, इको सर्वर, मैक्रो)।</value>
+  </data>
+  <data name="OnboardGotIt" xml:space="preserve">
+    <value>समझ गया</value>
+  </data>
+  <data name="StatusReconnecting" xml:space="preserve">
+    <value>पुनः कनेक्ट हो रहा है...</value>
+  </data>
+  <data name="ErrorInvalidHex" xml:space="preserve">
+    <value>अमान्य हेक्साडेसिमल इनपुट।</value>
+  </data>
+  <data name="AddPresetTitle" xml:space="preserve">
+    <value>प्रीसेट जोड़ें</value>
+  </data>
+  <data name="PresetNamePlaceholder" xml:space="preserve">
+    <value>प्रीसेट का नाम</value>
+  </data>
+  <data name="MacroProOnly" xml:space="preserve">
+    <value>कमांड मैक्रो के लिए BlueIDE PRO आवश्यक है।</value>
+  </data>
+  <data name="PresetPayloadPlaceholder" xml:space="preserve">
+    <value>कमांड / पेलोड</value>
+  </data>
+  <data name="PresetEmptyMessage" xml:space="preserve">
+    <value>प्रीसेट के रूप में सहेजने के लिए कमांड दर्ज करें।</value>
+  </data>
+  <data name="MacroNoPresets" xml:space="preserve">
+    <value>मैक्रो चलाने से पहले कम से कम एक प्रीसेट जोड़ें।</value>
+  </data>
+  <data name="MacroNotConnected" xml:space="preserve">
+    <value>पहले किसी डिवाइस से कनेक्ट करें या इको सर्वर शुरू करें।</value>
+  </data>
+  <data name="ServiceSppDefault" xml:space="preserve">
+    <value>सीरियल पोर्ट (SPP)</value>
+  </data>
+  <data name="BtnRead.Content" xml:space="preserve">
+    <value>पढ़ें</value>
+  </data>
+  <data name="BtnWrite.Content" xml:space="preserve">
+    <value>लिखें</value>
+  </data>
+  <data name="BtnSubscribe.Content" xml:space="preserve">
+    <value>सदस्यता लें</value>
+  </data>
+  <data name="BtnUnsubscribe" xml:space="preserve">
+    <value>सदस्यता रद्द करें</value>
+  </data>
+  <data name="WriteBox.PlaceholderText" xml:space="preserve">
+    <value>लिखने के लिए मान...</value>
+  </data>
+  <data name="DescriptorsHeader.Text" xml:space="preserve">
+    <value>डिस्क्रिप्टर</value>
+  </data>
+  <data name="TrafficLogHeader.Text" xml:space="preserve">
+    <value>ट्रैफ़िक लॉग</value>
+  </data>
+  <data name="BtnExportTxt.Content" xml:space="preserve">
+    <value>TXT निर्यात करें</value>
+  </data>
+  <data name="BtnExportCsv.Content" xml:space="preserve">
+    <value>CSV निर्यात करें</value>
+  </data>
+  <data name="BtnRunScript.Content" xml:space="preserve">
+    <value>स्क्रिप्ट चलाएँ</value>
+  </data>
+  <data name="BleFilterBox.PlaceholderText" xml:space="preserve">
+    <value>नाम/MAC/UUID फ़िल्टर करें...</value>
+  </data>
+  <data name="SvcBattery" xml:space="preserve">
+    <value>बैटरी सेवा</value>
+  </data>
+  <data name="SvcDeviceInfo" xml:space="preserve">
+    <value>डिवाइस जानकारी</value>
+  </data>
+  <data name="SvcHeartRate" xml:space="preserve">
+    <value>हृदय गति</value>
+  </data>
+  <data name="SvcHid" xml:space="preserve">
+    <value>ह्यूमन इंटरफ़ेस डिवाइस</value>
+  </data>
+  <data name="SvcGenericAccess" xml:space="preserve">
+    <value>सामान्य एक्सेस</value>
+  </data>
+  <data name="SvcGenericAttribute" xml:space="preserve">
+    <value>सामान्य एट्रिब्यूट</value>
+  </data>
+  <data name="SvcCustom" xml:space="preserve">
+    <value>कस्टम सेवा</value>
+  </data>
+  <data name="CharBatteryLevel" xml:space="preserve">
+    <value>बैटरी स्तर</value>
+  </data>
+  <data name="CharManufacturer" xml:space="preserve">
+    <value>निर्माता का नाम</value>
+  </data>
+  <data name="CharModelNumber" xml:space="preserve">
+    <value>मॉडल नंबर</value>
+  </data>
+  <data name="CharHeartRateMeas" xml:space="preserve">
+    <value>हृदय गति माप</value>
+  </data>
+  <data name="CharDeviceName" xml:space="preserve">
+    <value>डिवाइस का नाम</value>
+  </data>
+  <data name="CharCustom" xml:space="preserve">
+    <value>कस्टम विशेषता</value>
+  </data>
+  <data name="DescCccd" xml:space="preserve">
+    <value>क्लाइंट विशेषता कॉन्फ़िगरेशन</value>
+  </data>
+  <data name="DescUserDescription" xml:space="preserve">
+    <value>विशेषता का उपयोगकर्ता विवरण</value>
+  </data>
+  <data name="DescCustom" xml:space="preserve">
+    <value>डिस्क्रिप्टर</value>
+  </data>
+  <data name="EmptyTerminalTitle.Text" xml:space="preserve">
+    <value>टर्मिनल तैयार है</value>
+  </data>
+  <data name="EmptyTerminalSubtitle.Text" xml:space="preserve">
+    <value>डेटा भेजने और पाने के लिए कोई Classic डिवाइस चुनें और कनेक्ट दबाएँ।</value>
+  </data>
+  <data name="EmptyGattTitle.Text" xml:space="preserve">
+    <value>कोई GATT सेवा नहीं</value>
+  </data>
+  <data name="EmptyGattSubtitle.Text" xml:space="preserve">
+    <value>सेवाएँ देखने के लिए सूची से कोई BLE डिवाइस चुनें।</value>
+  </data>
+  <data name="EmptyBleDevicesTitle.Text" xml:space="preserve">
+    <value>कोई BLE डिवाइस नहीं</value>
+  </data>
+  <data name="EmptyBleDevicesSubtitle.Text" xml:space="preserve">
+    <value>पास के विज्ञापनकर्ता डिवाइस खोजने के लिए BLE स्कैन पर टैप करें।</value>
+  </data>
+  <data name="EmptyCharTitle.Text" xml:space="preserve">
+    <value>कोई विशेषता चुनी नहीं गई</value>
+  </data>
+  <data name="EmptyCharSubtitle.Text" xml:space="preserve">
+    <value>पढ़ने, लिखने या सदस्यता लेने के लिए GATT ट्री में कोई विशेषता चुनें।</value>
+  </data>
+  <data name="SectionSelectedChar.Text" xml:space="preserve">
+    <value>चुनी गई विशेषता</value>
+  </data>
+  <data name="SectionReadNotify.Text" xml:space="preserve">
+    <value>पढ़ना / सूचना</value>
+  </data>
+  <data name="SectionWrite.Text" xml:space="preserve">
+    <value>लिखना</value>
+  </data>
+  <data name="SectionScript.Text" xml:space="preserve">
+    <value>स्क्रिप्ट</value>
+  </data>
+  <data name="WriteFormatHex.Content" xml:space="preserve">
+    <value>Hex</value>
+  </data>
+  <data name="WriteFormatText.Content" xml:space="preserve">
+    <value>टेक्स्ट</value>
+  </data>
+  <data name="WriteFormatUint8.Content" xml:space="preserve">
+    <value>Uint8</value>
+  </data>
+  <data name="BtnWriteCccd.Content" xml:space="preserve">
+    <value>CCCD सूचना लिखें</value>
+  </data>
+  <data name="ScriptBox.PlaceholderText" xml:space="preserve">
+    <value># WAIT 200
+# READ 2a19
+# WRITE 2a39 hex:01</value>
+  </data>
+  <data name="ServiceCombo.PlaceholderText" xml:space="preserve">
+    <value>RFCOMM सेवा</value>
+  </data>
+  <data name="FavoriteButton.AutomationProperties.Name" xml:space="preserve">
+    <value>पसंदीदा</value>
+  </data>
+  <data name="ShowUnknownMenuItem.Text" xml:space="preserve">
+    <value>अज्ञात डिवाइस दिखाएँ</value>
+  </data>
+  
+  
+  <data name="ShellStatusConnected" xml:space="preserve">
+    <value>कनेक्टेड</value>
+  </data>
+  <data name="ShellStatusConnectedTo" xml:space="preserve">
+    <value>कनेक्टेड:</value>
+  </data>
+  <data name="ShellStatusDisconnected" xml:space="preserve">
+    <value>डिस्कनेक्ट हो गया</value>
+  </data>
+  <data name="SettingsThemeTitle.Text" xml:space="preserve">
+    <value>थीम</value>
+  </data>
+  <data name="SettingsThemeDesc.Text" xml:space="preserve">
+    <value>सिस्टम, हल्का या गहरा स्वरूप।</value>
+  </data>
+  <data name="SettingsCompactTitle.Text" xml:space="preserve">
+    <value>संक्षिप्त घनत्व</value>
+  </data>
+  <data name="SettingsCompactDesc.Text" xml:space="preserve">
+    <value>डिवाइस सूची और टूलबार में कम अंतराल।</value>
+  </data>
+  <data name="SettingsSortTitle.Text" xml:space="preserve">
+    <value>डिफ़ॉल्ट क्रम</value>
+  </data>
+  <data name="SettingsSortDesc.Text" xml:space="preserve">
+    <value>स्कैन के बाद डिवाइस किस क्रम में दिखें।</value>
+  </data>
+  <data name="SettingsLineEndingTitle.Text" xml:space="preserve">
+    <value>पंक्ति समाप्ति</value>
+  </data>
+  <data name="SettingsLineEndingDesc.Text" xml:space="preserve">
+    <value>टर्मिनल से भेजते समय टेक्स्ट के अंत में जोड़ा जाता है।</value>
+  </data>
+  <data name="SettingsSendAsHexTitle.Text" xml:space="preserve">
+    <value>Hex के रूप में भेजें</value>
+  </data>
+  <data name="SettingsSendAsHexDesc.Text" xml:space="preserve">
+    <value>इनपुट को डिफ़ॉल्ट रूप से हेक्साडेसिमल बाइट मानें।</value>
+  </data>
+  <data name="SettingsAutoReconnectTitle.Text" xml:space="preserve">
+    <value>स्वतः पुनः कनेक्ट</value>
+  </data>
+  <data name="SettingsAutoReconnectDesc.Text" xml:space="preserve">
+    <value>RFCOMM लिंक टूटने पर पुनः कनेक्ट करने का प्रयास करें।</value>
+  </data>
+  <data name="SettingsPresetsTitle.Text" xml:space="preserve">
+    <value>आयात / निर्यात</value>
+  </data>
+  <data name="SettingsPresetsDesc.Text" xml:space="preserve">
+    <value>कमांड प्रीसेट को फ़ाइल के रूप में बैकअप या पुनर्स्थापित करें।</value>
+  </data>
+  <data name="LineEndingLf.Content" xml:space="preserve">
+    <value>LF (\n)</value>
+  </data>
+  <data name="LineEndingCrLf.Content" xml:space="preserve">
+    <value>CRLF (\r\n)</value>
+  </data>
+  <data name="LineEndingCr.Content" xml:space="preserve">
+    <value>CR (\r)</value>
+  </data>
+  <data name="LineEndingNone.Content" xml:space="preserve">
+    <value>कोई नहीं</value>
+  </data>
+  <data name="TipNext" xml:space="preserve">
+    <value>आगे</value>
+  </data>
+  <data name="TipSkip" xml:space="preserve">
+    <value>छोड़ें</value>
+  </data>
+  <data name="TipDone" xml:space="preserve">
+    <value>समझ गया</value>
+  </data>
+  <data name="TipScanTitle" xml:space="preserve">
+    <value>डिवाइस स्कैन करें</value>
+  </data>
+  <data name="TipScanSubtitle" xml:space="preserve">
+    <value>पास के Classic और BLE डिवाइस खोजने के लिए स्कैन शुरू करें।</value>
+  </data>
+  <data name="TipDevicesTitle" xml:space="preserve">
+    <value>पेयर और कनेक्ट करें</value>
+  </data>
+  <data name="TipDevicesSubtitle" xml:space="preserve">
+    <value>ज़रूरत हो तो पेयर करें, फिर SPP टर्मिनल के लिए कनेक्ट दबाएँ।</value>
+  </data>
+  <data name="TipTerminalTitle" xml:space="preserve">
+    <value>कमांड भेजें</value>
+  </data>
+  <data name="TipTerminalSubtitle" xml:space="preserve">
+    <value>यहाँ टाइप करें और भेजें दबाएँ। TX और RX ट्रैफ़िक लॉग में रंगों से अलग दिखता है।</value>
+  </data>
+  <data name="TipSessionTitle" xml:space="preserve">
+    <value>सत्र चालू रहता है</value>
+  </data>
+  <data name="TipSessionSubtitle" xml:space="preserve">
+    <value>टैब बदलने पर भी आपका RFCOMM कनेक्शन बना रहता है। स्थिति यहाँ और नेविगेशन पैनल में दिखती है।</value>
+  </data>
+  <data name="TipAnalyzerTitle" xml:space="preserve">
+    <value>BLE एनालाइज़र</value>
+  </data>
+  <data name="TipAnalyzerSubtitle" xml:space="preserve">
+    <value>BLE विज्ञापनकर्ताओं को स्कैन करें, कोई डिवाइस चुनें, फिर GATT सेवाएँ और विशेषताएँ देखें।</value>
+  </data>
+  <data name="DisconnectWarningBar.Title" xml:space="preserve">
+    <value>सत्र सुरक्षित</value>
+  </data>
+  <data name="DisconnectWarningBar.Message" xml:space="preserve">
+    <value>टैब बदलते समय आपका RFCOMM कनेक्शन सक्रिय रहता है।</value>
+  </data>
+  <data name="AppDescription" xml:space="preserve">
+    <value>पेशेवर ब्लूटूथ टर्मिनल (RFCOMM/SPP), इको सर्वर और निम्न-स्तरीय BLE GATT विश्लेषण टूल।</value>
+  </data>
+  <data name="BtnBuyProWithPrice" xml:space="preserve">
+    <value>PRO खरीदें — {0}</value>
+  </data>
+  <data name="ProFeaturesHeader" xml:space="preserve">
+    <value>BlueIDE PRO में शामिल है:</value>
+  </data>
+  <data name="ProFeatureAnalyzer" xml:space="preserve">
+    <value>BLE GATT एनालाइज़र: पढ़ना, लिखना, सूचना</value>
+  </data>
+  <data name="ProFeatureServer" xml:space="preserve">
+    <value>लूपबैक परीक्षण के लिए ब्लूटूथ इको सर्वर</value>
+  </data>
+  <data name="ProFeatureMacros" xml:space="preserve">
+    <value>दोहराए जाने वाले कार्यों के लिए कमांड मैक्रो</value>
+  </data>
+  <data name="ProFeatureExport" xml:space="preserve">
+    <value>ट्रैफ़िक को TXT / CSV में निर्यात करें</value>
+  </data>
+  <data name="ProOneTimeText.Text" xml:space="preserve">
+    <value>एक बार की खरीद — कोई सदस्यता नहीं, हमेशा के लिए आपका।</value>
+  </data>
+  <data name="ProPriceSale" xml:space="preserve">
+    <value>छूट — पहले {0}</value>
+  </data>
+  <data name="ServerProOnly" xml:space="preserve">
+    <value>इको सर्वर लूपबैक परीक्षण के लिए आपके PC में एक ब्लूटूथ बोर्ड सिमुलेट करता है।</value>
+  </data>
+  <data name="TrialEndingTitle" xml:space="preserve">
+    <value>PRO ट्रायल जल्द समाप्त होगा</value>
+  </data>
+  <data name="TrialEndingMessage" xml:space="preserve">
+    <value>{0} दिन शेष। आपके प्रीसेट और मैक्रो सहेजे रहेंगे — एनालाइज़र, इको सर्वर और मैक्रो अनलॉक रखने के लिए PRO खरीदें।</value>
+  </data>
+  <data name="TrialEndedBarMessage" xml:space="preserve">
+    <value>आपके प्रीसेट और मैक्रो अभी भी सहेजे हुए हैं। एनालाइज़र, इको सर्वर और मैक्रो फिर से उपयोग करने के लिए PRO अनलॉक करें।</value>
+  </data>
+  <data name="LicenseStatusFreeTrialAvailable" xml:space="preserve">
+    <value>लाइसेंस: निःशुल्क (PRO टूल खोलने पर 14 दिन का PRO ट्रायल शुरू होता है)</value>
+  </data>
+</root>

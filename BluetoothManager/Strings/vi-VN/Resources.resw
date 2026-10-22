@@ -1,0 +1,850 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ScanButton.Content" xml:space="preserve">
+    <value>Quét</value>
+  </data>
+  <data name="StatusTextBlock.Text" xml:space="preserve">
+    <value>Trạng thái: Đã ngắt kết nối</value>
+  </data>
+  <data name="InputTextBox.PlaceholderText" xml:space="preserve">
+    <value>Nhập văn bản để gửi...</value>
+  </data>
+  <data name="TerminalLogTextBox.PlaceholderText" xml:space="preserve">
+    <value>Nhật ký trao đổi dữ liệu sẽ hiển thị ở đây...</value>
+  </data>
+  <data name="SendButton.Content" xml:space="preserve">
+    <value>Gửi</value>
+  </data>
+  <data name="NavDevices.Content" xml:space="preserve">
+    <value>Thiết bị</value>
+  </data>
+  <data name="NavAnalyzer.Content" xml:space="preserve">
+    <value>Trình phân tích LE</value>
+  </data>
+  <data name="MsgBtErrorTitle" xml:space="preserve">
+    <value>Lỗi Bluetooth</value>
+  </data>
+  <data name="MsgBtErrorContent" xml:space="preserve">
+    <value>Không tìm thấy bộ điều hợp Bluetooth trên thiết bị này.</value>
+  </data>
+  <data name="StatusPaired" xml:space="preserve">
+    <value>Đã ghép nối</value>
+  </data>
+  <data name="StatusAvailable" xml:space="preserve">
+    <value>Khả dụng</value>
+  </data>
+  <data name="ScanErrorTitle" xml:space="preserve">
+    <value>Lỗi quét</value>
+  </data>
+  <data name="MsgCompatErrorTitle" xml:space="preserve">
+    <value>Lỗi tương thích</value>
+  </data>
+  <data name="MsgCompatErrorContent" xml:space="preserve">
+    <value>Bộ điều hợp Bluetooth của bạn không hỗ trợ các tiêu chuẩn hoạt động cần thiết.</value>
+  </data>
+  <data name="MsgBtOffTitle" xml:space="preserve">
+    <value>Bluetooth đang tắt</value>
+  </data>
+  <data name="MsgBtOffContent" xml:space="preserve">
+    <value>Vui lòng bật Bluetooth trong cài đặt hệ thống Windows.</value>
+  </data>
+  <data name="MsgInitErrorTitle" xml:space="preserve">
+    <value>Lỗi khởi tạo</value>
+  </data>
+  <data name="MsgInitErrorContent" xml:space="preserve">
+    <value>Không thể kiểm tra trạng thái Bluetooth:</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>Trạng thái: Đang kết nối...</value>
+  </data>
+  <data name="StatusConnectedTo" xml:space="preserve">
+    <value>Trạng thái: Đã kết nối với</value>
+  </data>
+  <data name="StatusConnError" xml:space="preserve">
+    <value>Trạng thái: Lỗi kết nối</value>
+  </data>
+  <data name="StatusDisconnected" xml:space="preserve">
+    <value>Trạng thái: Đã ngắt kết nối</value>
+  </data>
+  <data name="MsgConnErrorTitle" xml:space="preserve">
+    <value>Lỗi kết nối</value>
+  </data>
+  <data name="LogOutput" xml:space="preserve">
+    <value>[RA]</value>
+  </data>
+  <data name="LogInput" xml:space="preserve">
+    <value>[VÀO]</value>
+  </data>
+  <data name="LogSendError" xml:space="preserve">
+    <value>[LỖI GỬI]</value>
+  </data>
+  <data name="LogConnLost" xml:space="preserve">
+    <value>[MẤT KẾT NỐI]</value>
+  </data>
+  <data name="ErrorNoSppProfile" xml:space="preserve">
+    <value>Thiết bị không hỗ trợ cấu hình cổng nối tiếp tiêu chuẩn (RFCOMM/SPP).</value>
+  </data>
+  <data name="ErrorDeviceAccess" xml:space="preserve">
+    <value>Không thể truy cập thiết bị.</value>
+  </data>
+  <data name="ScanButtonStop" xml:space="preserve">
+    <value>Dừng</value>
+  </data>
+  <data name="StartServerButton.Content" xml:space="preserve">
+    <value>Khởi động máy chủ</value>
+  </data>
+  <data name="StopServerButton.Content" xml:space="preserve">
+    <value>Dừng máy chủ</value>
+  </data>
+  <data name="StatusServerListening" xml:space="preserve">
+    <value>Máy chủ: Đang chờ kết nối...</value>
+  </data>
+  <data name="StatusServerConnected" xml:space="preserve">
+    <value>Máy chủ: Máy khách đã kết nối!</value>
+  </data>
+  <data name="StatusServerStopped" xml:space="preserve">
+    <value>Máy chủ: Đã dừng</value>
+  </data>
+  <data name="ScanButtonStart" xml:space="preserve">
+    <value>Quét</value>
+  </data>
+  <data name="ShowUnknownSwitch.Header" xml:space="preserve">
+    <value>Hiện thiết bị không xác định</value>
+  </data>
+  <data name="UnknownDeviceLabel" xml:space="preserve">
+    <value>[Thiết bị không xác định]</value>
+  </data>
+  <data name="BtnConnect" xml:space="preserve">
+    <value>Kết nối</value>
+  </data>
+  <data name="DisconnectButton.Content" xml:space="preserve">
+    <value>Ngắt kết nối</value>
+  </data>
+  <data name="RadarVeryClose" xml:space="preserve">
+    <value>Rất gần</value>
+  </data>
+  <data name="RadarInRadius" xml:space="preserve">
+    <value>Trong phạm vi</value>
+  </data>
+  <data name="RadarFarAway" xml:space="preserve">
+    <value>Xa (tín hiệu yếu)</value>
+  </data>
+  <data name="AnalyzerTitle.Text" xml:space="preserve">
+    <value>Trình phân tích Bluetooth LE (PRO)</value>
+  </data>
+  <data name="AnalyzerSubtitle.Text" xml:space="preserve">
+    <value>Kiểm tra các đặc tính và bộ mô tả GATT của thiết bị</value>
+  </data>
+  <data name="UnlockProButton.Content" xml:space="preserve">
+    <value>Mở khóa phiên bản PRO</value>
+  </data>
+  <data name="ProPurchaseSuccessTitle" xml:space="preserve">
+    <value>Thành công!</value>
+  </data>
+  <data name="ProPurchaseSuccessContent" xml:space="preserve">
+    <value>Đã kích hoạt phiên bản PRO. Tất cả tính năng đã được mở khóa!</value>
+  </data>
+  <data name="ProPurchaseFailTitle" xml:space="preserve">
+    <value>Lỗi mua hàng</value>
+  </data>
+  <data name="ProPurchaseFailContent" xml:space="preserve">
+    <value>Không thể hoàn tất giao dịch mua. Vui lòng thử lại.</value>
+  </data>
+  <data name="AnalyzerPromoText.Text" xml:space="preserve">
+    <value>Mô-đun này được thiết kế để chẩn đoán nâng cao các thiết bị Bluetooth Low Energy (BLE). Sau thời gian dùng thử PRO miễn phí, hãy mở khóa PRO để giữ quyền truy cập đầy đủ vào Trình phân tích.</value>
+  </data>
+  <data name="AnalyzerFeature1.Text" xml:space="preserve">
+    <value>• Khám phá và đọc các dịch vụ và đặc tính GATT ẩn</value>
+  </data>
+  <data name="AnalyzerFeature2.Text" xml:space="preserve">
+    <value>• Sửa đổi và gửi bộ mô tả gói BLE</value>
+  </data>
+  <data name="AnalyzerFeature3.Text" xml:space="preserve">
+    <value>• Ghi nhật ký và liên tục thu thập lưu lượng cấp thấp</value>
+  </data>
+  <data name="BtnScanBle.Content" xml:space="preserve">
+    <value>Tìm thiết bị BLE</value>
+  </data>
+  <data name="ValueLabel.Text" xml:space="preserve">
+    <value>Giá trị:</value>
+  </data>
+  <data name="BleComboPlaceholder" xml:space="preserve">
+    <value>Chọn thiết bị BLE...</value>
+  </data>
+  <data name="BleDevicesHeader" xml:space="preserve">
+    <value>Thiết bị BLE</value>
+  </data>
+  <data name="ErrorBleScanTitle" xml:space="preserve">
+    <value>Lỗi quét</value>
+  </data>
+  <data name="ErrorGattTitle" xml:space="preserve">
+    <value>Lỗi GATT</value>
+  </data>
+  <data name="ErrorConnBleTitle" xml:space="preserve">
+    <value>Lỗi kết nối BLE</value>
+  </data>
+  <data name="ErrorNoBleDevice" xml:space="preserve">
+    <value>Không thể thiết lập kết nối với thiết bị BLE.</value>
+  </data>
+  <data name="CharClickToRead" xml:space="preserve">
+    <value>Nhấp để đọc</value>
+  </data>
+  <data name="CharWriteOnlyError" xml:space="preserve">
+    <value>Lỗi: Chỉ ghi / Thông báo</value>
+  </data>
+  <data name="CharEmptyBuffer" xml:space="preserve">
+    <value>Bộ đệm dữ liệu trống</value>
+  </data>
+  <data name="CharReadError" xml:space="preserve">
+    <value>Lỗi đọc. Trạng thái:</value>
+  </data>
+  <data name="AppTitle" xml:space="preserve">
+    <value>BlueIDE: Terminal Bluetooth và trình quét BLE</value>
+  </data>
+  <data name="ServerLockTitle" xml:space="preserve">
+    <value>Có trong BlueIDE PRO</value>
+  </data>
+  <data name="ServerLockContent" xml:space="preserve">
+    <value>Máy chủ phản hồi Bluetooth tích hợp cho phép bạn mô phỏng bo mạch không dây ngay trên PC để kiểm tra vòng lặp. Bạn có muốn mở khóa phiên bản PRO và mọi công cụ nâng cao không?</value>
+  </data>
+  <data name="BtnBuyPro" xml:space="preserve">
+    <value>Mua PRO</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Hủy</value>
+  </data>
+  <data name="AnalyzerHeader" xml:space="preserve">
+    <value>Các dịch vụ GATT khả dụng</value>
+  </data>
+  <data name="CharacteristicsHeader" xml:space="preserve">
+    <value>Đặc tính và dữ liệu</value>
+  </data>
+  <data name="DialogOk" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="ServerErrorTitle" xml:space="preserve">
+    <value>Lỗi máy chủ</value>
+  </data>
+  <data name="BtnPair" xml:space="preserve">
+    <value>Ghép nối</value>
+  </data>
+  <data name="BtnUnpair" xml:space="preserve">
+    <value>Hủy ghép nối</value>
+  </data>
+  <data name="PairErrorTitle" xml:space="preserve">
+    <value>Lỗi ghép nối</value>
+  </data>
+  <data name="PairErrorContent" xml:space="preserve">
+    <value>Ghép nối thất bại:</value>
+  </data>
+  <data name="SearchBox.PlaceholderText" xml:space="preserve">
+    <value>Lọc theo tên hoặc MAC...</value>
+  </data>
+  <data name="EmptyDevicesTitle.Text" xml:space="preserve">
+    <value>Chưa có thiết bị</value>
+  </data>
+  <data name="EmptyDevicesSubtitle.Text" xml:space="preserve">
+    <value>Nhấn Quét để tìm các thiết bị Classic và BLE gần bạn.</value>
+  </data>
+  <data name="BtnClearLog.Content" xml:space="preserve">
+    <value>Xóa</value>
+  </data>
+  <data name="BtnCopyLog.Content" xml:space="preserve">
+    <value>Sao chép</value>
+  </data>
+  <data name="BtnAddPreset.Content" xml:space="preserve">
+    <value>+ Cài sẵn</value>
+  </data>
+  <data name="BtnRunMacro.Content" xml:space="preserve">
+    <value>Chạy macro</value>
+  </data>
+  <data name="HistoryCombo.PlaceholderText" xml:space="preserve">
+    <value>Lịch sử lệnh</value>
+  </data>
+  <data name="SettingsSendAsHex.Header" xml:space="preserve">
+    <value>Gửi dạng Hex</value>
+  </data>
+  <data name="SettingsTitle.Text" xml:space="preserve">
+    <value>Cài đặt</value>
+  </data>
+  <data name="SettingsAppearanceHeader.Text" xml:space="preserve">
+    <value>Giao diện</value>
+  </data>
+  <data name="SettingsTheme.Header" xml:space="preserve">
+    <value>Chủ đề</value>
+  </data>
+  <data name="ThemeSystem.Content" xml:space="preserve">
+    <value>Hệ thống</value>
+  </data>
+  <data name="ThemeLight.Content" xml:space="preserve">
+    <value>Sáng</value>
+  </data>
+  <data name="ThemeDark.Content" xml:space="preserve">
+    <value>Tối</value>
+  </data>
+  <data name="SettingsCompact.Header" xml:space="preserve">
+    <value>Danh sách thiết bị thu gọn</value>
+  </data>
+  <data name="SettingsScannerHeader.Text" xml:space="preserve">
+    <value>Trình quét</value>
+  </data>
+  <data name="SettingsSort.Header" xml:space="preserve">
+    <value>Sắp xếp mặc định</value>
+  </data>
+  <data name="SortRssi.Content" xml:space="preserve">
+    <value>Theo RSSI</value>
+  </data>
+  <data name="SortName.Content" xml:space="preserve">
+    <value>Theo tên</value>
+  </data>
+  <data name="SortRecent.Content" xml:space="preserve">
+    <value>Thấy gần đây</value>
+  </data>
+  <data name="SettingsTerminalHeader.Text" xml:space="preserve">
+    <value>Terminal</value>
+  </data>
+  <data name="SettingsLineEnding.Header" xml:space="preserve">
+    <value>Kết thúc dòng</value>
+  </data>
+  <data name="SettingsAutoReconnect.Header" xml:space="preserve">
+    <value>Tự động kết nối lại khi mất kết nối</value>
+  </data>
+  <data name="SettingsPresetsHeader.Text" xml:space="preserve">
+    <value>Lệnh cài sẵn</value>
+  </data>
+  <data name="BtnExportPresets.Content" xml:space="preserve">
+    <value>Xuất lệnh cài sẵn</value>
+  </data>
+  <data name="BtnImportPresets.Content" xml:space="preserve">
+    <value>Nhập lệnh cài sẵn</value>
+  </data>
+  <data name="SettingsAboutHeader.Text" xml:space="preserve">
+    <value>Giới thiệu</value>
+  </data>
+  <data name="SettingsLicenseHeader.Text" xml:space="preserve">
+    <value>Giấy phép</value>
+  </data>
+  <data name="SettingsLicenseTitle.Text" xml:space="preserve">
+    <value>BlueIDE PRO</value>
+  </data>
+  <data name="TrialBannerTitle" xml:space="preserve">
+    <value>Đang dùng thử PRO</value>
+  </data>
+  <data name="TrialBannerMessage" xml:space="preserve">
+    <value>Còn {0} ngày. Mua PRO để giữ Trình phân tích, máy chủ phản hồi và macro sau thời gian dùng thử.</value>
+  </data>
+  <data name="TrialEndedTitle" xml:space="preserve">
+    <value>Đã hết thời gian dùng thử PRO</value>
+  </data>
+  <data name="TrialEndedContent" xml:space="preserve">
+    <value>Thời gian dùng thử PRO 14 ngày của bạn đã kết thúc. Hãy mở khóa PRO để tiếp tục dùng Trình phân tích BLE, máy chủ phản hồi và macro.</value>
+  </data>
+  <data name="LicenseStatusTrial" xml:space="preserve">
+    <value>Giấy phép: dùng thử PRO (còn {0} ngày)</value>
+  </data>
+  <data name="LicenseStatusPro" xml:space="preserve">
+    <value>Giấy phép: BlueIDE PRO</value>
+  </data>
+  <data name="LicenseStatusFree" xml:space="preserve">
+    <value>Giấy phép: Miễn phí (đã hết dùng thử)</value>
+  </data>
+  <data name="BtnRefreshLicense" xml:space="preserve">
+    <value>Khôi phục giao dịch mua</value>
+  </data>
+  <data name="LicenseRestoreTitle" xml:space="preserve">
+    <value>Khôi phục giao dịch mua</value>
+  </data>
+  <data name="LicenseRestoreFound" xml:space="preserve">
+    <value>Giao dịch mua BlueIDE PRO của bạn đang hoạt động trên thiết bị này.</value>
+  </data>
+  <data name="LicenseRestoreNotFound" xml:space="preserve">
+    <value>Không tìm thấy giao dịch mua BlueIDE PRO nào đang hoạt động cho tài khoản Microsoft này trên thiết bị này.</value>
+  </data>
+  <data name="SettingsAboutText.Text" xml:space="preserve">
+    <value>BlueIDE — terminal Bluetooth và trình phân tích BLE GATT dành cho người làm dự án và kỹ sư.</value>
+  </data>
+  <data name="BtnRateApp.Content" xml:space="preserve">
+    <value>Đánh giá trên Microsoft Store</value>
+  </data>
+  <data name="BtnPrivacyPolicy" xml:space="preserve">
+    <value>Chính sách quyền riêng tư</value>
+  </data>
+  <data name="PrivacyPolicyTitle" xml:space="preserve">
+    <value>Chính sách quyền riêng tư</value>
+  </data>
+  <data name="PrivacyPolicyStoreFallback" xml:space="preserve">
+    <value>Không thể mở trình duyệt. Chính sách quyền riêng tư có trên trang BlueIDE trong Microsoft Store.</value>
+  </data>
+  <data name="BtnShowOnboarding.Content" xml:space="preserve">
+    <value>Hiện mẹo chào mừng</value>
+  </data>
+  <data name="ExportSuccessTitle" xml:space="preserve">
+    <value>Đã xuất</value>
+  </data>
+  <data name="ExportSuccessContent" xml:space="preserve">
+    <value>Đã xuất lệnh cài sẵn thành công.</value>
+  </data>
+  <data name="ImportSuccessTitle" xml:space="preserve">
+    <value>Đã nhập</value>
+  </data>
+  <data name="ImportSuccessContent" xml:space="preserve">
+    <value>Đã nhập lệnh cài sẵn thành công.</value>
+  </data>
+  <data name="OnboardTitle" xml:space="preserve">
+    <value>Chào mừng đến với BlueIDE</value>
+  </data>
+  <data name="OnboardStep1" xml:space="preserve">
+    <value>1. Quét các thiết bị Classic và BLE gần bạn.</value>
+  </data>
+  <data name="OnboardStep2" xml:space="preserve">
+    <value>2. Ghép nối nếu cần, rồi nhấn Kết nối để dùng terminal SPP.</value>
+  </data>
+  <data name="OnboardStep3" xml:space="preserve">
+    <value>3. Các công cụ PRO có thời gian dùng thử 14 ngày bắt đầu từ lần dùng đầu tiên (Trình phân tích, máy chủ phản hồi, macro).</value>
+  </data>
+  <data name="OnboardGotIt" xml:space="preserve">
+    <value>Đã hiểu</value>
+  </data>
+  <data name="StatusReconnecting" xml:space="preserve">
+    <value>Đang kết nối lại...</value>
+  </data>
+  <data name="ErrorInvalidHex" xml:space="preserve">
+    <value>Dữ liệu thập lục phân không hợp lệ.</value>
+  </data>
+  <data name="AddPresetTitle" xml:space="preserve">
+    <value>Thêm lệnh cài sẵn</value>
+  </data>
+  <data name="PresetNamePlaceholder" xml:space="preserve">
+    <value>Tên lệnh cài sẵn</value>
+  </data>
+  <data name="MacroProOnly" xml:space="preserve">
+    <value>Macro lệnh yêu cầu BlueIDE PRO.</value>
+  </data>
+  <data name="PresetPayloadPlaceholder" xml:space="preserve">
+    <value>Lệnh / dữ liệu</value>
+  </data>
+  <data name="PresetEmptyMessage" xml:space="preserve">
+    <value>Nhập một lệnh để lưu làm lệnh cài sẵn.</value>
+  </data>
+  <data name="MacroNoPresets" xml:space="preserve">
+    <value>Hãy thêm ít nhất một lệnh cài sẵn trước khi chạy macro.</value>
+  </data>
+  <data name="MacroNotConnected" xml:space="preserve">
+    <value>Hãy kết nối với thiết bị hoặc khởi động máy chủ phản hồi trước.</value>
+  </data>
+  <data name="ServiceSppDefault" xml:space="preserve">
+    <value>Cổng nối tiếp (SPP)</value>
+  </data>
+  <data name="BtnRead.Content" xml:space="preserve">
+    <value>Đọc</value>
+  </data>
+  <data name="BtnWrite.Content" xml:space="preserve">
+    <value>Ghi</value>
+  </data>
+  <data name="BtnSubscribe.Content" xml:space="preserve">
+    <value>Đăng ký</value>
+  </data>
+  <data name="BtnUnsubscribe" xml:space="preserve">
+    <value>Hủy đăng ký</value>
+  </data>
+  <data name="WriteBox.PlaceholderText" xml:space="preserve">
+    <value>Giá trị cần ghi...</value>
+  </data>
+  <data name="DescriptorsHeader.Text" xml:space="preserve">
+    <value>Bộ mô tả</value>
+  </data>
+  <data name="TrafficLogHeader.Text" xml:space="preserve">
+    <value>Nhật ký lưu lượng</value>
+  </data>
+  <data name="BtnExportTxt.Content" xml:space="preserve">
+    <value>Xuất TXT</value>
+  </data>
+  <data name="BtnExportCsv.Content" xml:space="preserve">
+    <value>Xuất CSV</value>
+  </data>
+  <data name="BtnRunScript.Content" xml:space="preserve">
+    <value>Chạy tập lệnh</value>
+  </data>
+  <data name="BleFilterBox.PlaceholderText" xml:space="preserve">
+    <value>Lọc tên/MAC/UUID...</value>
+  </data>
+  <data name="SvcBattery" xml:space="preserve">
+    <value>Dịch vụ pin</value>
+  </data>
+  <data name="SvcDeviceInfo" xml:space="preserve">
+    <value>Thông tin thiết bị</value>
+  </data>
+  <data name="SvcHeartRate" xml:space="preserve">
+    <value>Nhịp tim</value>
+  </data>
+  <data name="SvcHid" xml:space="preserve">
+    <value>Thiết bị giao diện người dùng</value>
+  </data>
+  <data name="SvcGenericAccess" xml:space="preserve">
+    <value>Truy cập chung</value>
+  </data>
+  <data name="SvcGenericAttribute" xml:space="preserve">
+    <value>Thuộc tính chung</value>
+  </data>
+  <data name="SvcCustom" xml:space="preserve">
+    <value>Dịch vụ tùy chỉnh</value>
+  </data>
+  <data name="CharBatteryLevel" xml:space="preserve">
+    <value>Mức pin</value>
+  </data>
+  <data name="CharManufacturer" xml:space="preserve">
+    <value>Tên nhà sản xuất</value>
+  </data>
+  <data name="CharModelNumber" xml:space="preserve">
+    <value>Số kiểu máy</value>
+  </data>
+  <data name="CharHeartRateMeas" xml:space="preserve">
+    <value>Đo nhịp tim</value>
+  </data>
+  <data name="CharDeviceName" xml:space="preserve">
+    <value>Tên thiết bị</value>
+  </data>
+  <data name="CharCustom" xml:space="preserve">
+    <value>Đặc tính tùy chỉnh</value>
+  </data>
+  <data name="DescCccd" xml:space="preserve">
+    <value>Cấu hình đặc tính máy khách</value>
+  </data>
+  <data name="DescUserDescription" xml:space="preserve">
+    <value>Mô tả người dùng của đặc tính</value>
+  </data>
+  <data name="DescCustom" xml:space="preserve">
+    <value>Bộ mô tả</value>
+  </data>
+  <data name="EmptyTerminalTitle.Text" xml:space="preserve">
+    <value>Terminal đã sẵn sàng</value>
+  </data>
+  <data name="EmptyTerminalSubtitle.Text" xml:space="preserve">
+    <value>Chọn một thiết bị Classic và nhấn Kết nối để gửi và nhận dữ liệu.</value>
+  </data>
+  <data name="EmptyGattTitle.Text" xml:space="preserve">
+    <value>Không có dịch vụ GATT</value>
+  </data>
+  <data name="EmptyGattSubtitle.Text" xml:space="preserve">
+    <value>Chọn một thiết bị BLE trong danh sách để khám phá các dịch vụ của nó.</value>
+  </data>
+  <data name="EmptyBleDevicesTitle.Text" xml:space="preserve">
+    <value>Không có thiết bị BLE</value>
+  </data>
+  <data name="EmptyBleDevicesSubtitle.Text" xml:space="preserve">
+    <value>Nhấn Quét BLE để tìm các thiết bị đang phát quảng bá gần bạn.</value>
+  </data>
+  <data name="EmptyCharTitle.Text" xml:space="preserve">
+    <value>Chưa chọn đặc tính</value>
+  </data>
+  <data name="EmptyCharSubtitle.Text" xml:space="preserve">
+    <value>Chọn một đặc tính trong cây GATT để đọc, ghi hoặc đăng ký.</value>
+  </data>
+  <data name="SectionSelectedChar.Text" xml:space="preserve">
+    <value>Đặc tính đã chọn</value>
+  </data>
+  <data name="SectionReadNotify.Text" xml:space="preserve">
+    <value>Đọc / Thông báo</value>
+  </data>
+  <data name="SectionWrite.Text" xml:space="preserve">
+    <value>Ghi</value>
+  </data>
+  <data name="SectionScript.Text" xml:space="preserve">
+    <value>Tập lệnh</value>
+  </data>
+  <data name="WriteFormatHex.Content" xml:space="preserve">
+    <value>Hex</value>
+  </data>
+  <data name="WriteFormatText.Content" xml:space="preserve">
+    <value>Văn bản</value>
+  </data>
+  <data name="WriteFormatUint8.Content" xml:space="preserve">
+    <value>Uint8</value>
+  </data>
+  <data name="BtnWriteCccd.Content" xml:space="preserve">
+    <value>Ghi thông báo CCCD</value>
+  </data>
+  <data name="ScriptBox.PlaceholderText" xml:space="preserve">
+    <value># WAIT 200
+# READ 2a19
+# WRITE 2a39 hex:01</value>
+  </data>
+  <data name="ServiceCombo.PlaceholderText" xml:space="preserve">
+    <value>Dịch vụ RFCOMM</value>
+  </data>
+  <data name="FavoriteButton.AutomationProperties.Name" xml:space="preserve">
+    <value>Yêu thích</value>
+  </data>
+  <data name="ShowUnknownMenuItem.Text" xml:space="preserve">
+    <value>Hiện thiết bị không xác định</value>
+  </data>
+  
+  
+  <data name="ShellStatusConnected" xml:space="preserve">
+    <value>Đã kết nối</value>
+  </data>
+  <data name="ShellStatusConnectedTo" xml:space="preserve">
+    <value>Đã kết nối:</value>
+  </data>
+  <data name="ShellStatusDisconnected" xml:space="preserve">
+    <value>Đã ngắt kết nối</value>
+  </data>
+  <data name="SettingsThemeTitle.Text" xml:space="preserve">
+    <value>Chủ đề</value>
+  </data>
+  <data name="SettingsThemeDesc.Text" xml:space="preserve">
+    <value>Giao diện theo hệ thống, sáng hoặc tối.</value>
+  </data>
+  <data name="SettingsCompactTitle.Text" xml:space="preserve">
+    <value>Mật độ thu gọn</value>
+  </data>
+  <data name="SettingsCompactDesc.Text" xml:space="preserve">
+    <value>Khoảng cách chặt hơn trong danh sách thiết bị và thanh công cụ.</value>
+  </data>
+  <data name="SettingsSortTitle.Text" xml:space="preserve">
+    <value>Sắp xếp mặc định</value>
+  </data>
+  <data name="SettingsSortDesc.Text" xml:space="preserve">
+    <value>Cách sắp xếp thiết bị sau khi quét.</value>
+  </data>
+  <data name="SettingsLineEndingTitle.Text" xml:space="preserve">
+    <value>Kết thúc dòng</value>
+  </data>
+  <data name="SettingsLineEndingDesc.Text" xml:space="preserve">
+    <value>Được thêm vào văn bản khi gửi từ terminal.</value>
+  </data>
+  <data name="SettingsSendAsHexTitle.Text" xml:space="preserve">
+    <value>Gửi dạng Hex</value>
+  </data>
+  <data name="SettingsSendAsHexDesc.Text" xml:space="preserve">
+    <value>Mặc định coi dữ liệu nhập là byte thập lục phân.</value>
+  </data>
+  <data name="SettingsAutoReconnectTitle.Text" xml:space="preserve">
+    <value>Tự động kết nối lại</value>
+  </data>
+  <data name="SettingsAutoReconnectDesc.Text" xml:space="preserve">
+    <value>Thử kết nối lại khi liên kết RFCOMM bị ngắt.</value>
+  </data>
+  <data name="SettingsPresetsTitle.Text" xml:space="preserve">
+    <value>Nhập / Xuất</value>
+  </data>
+  <data name="SettingsPresetsDesc.Text" xml:space="preserve">
+    <value>Sao lưu hoặc khôi phục lệnh cài sẵn dưới dạng tệp.</value>
+  </data>
+  <data name="LineEndingLf.Content" xml:space="preserve">
+    <value>LF (\n)</value>
+  </data>
+  <data name="LineEndingCrLf.Content" xml:space="preserve">
+    <value>CRLF (\r\n)</value>
+  </data>
+  <data name="LineEndingCr.Content" xml:space="preserve">
+    <value>CR (\r)</value>
+  </data>
+  <data name="LineEndingNone.Content" xml:space="preserve">
+    <value>Không</value>
+  </data>
+  <data name="TipNext" xml:space="preserve">
+    <value>Tiếp</value>
+  </data>
+  <data name="TipSkip" xml:space="preserve">
+    <value>Bỏ qua</value>
+  </data>
+  <data name="TipDone" xml:space="preserve">
+    <value>Đã hiểu</value>
+  </data>
+  <data name="TipScanTitle" xml:space="preserve">
+    <value>Quét thiết bị</value>
+  </data>
+  <data name="TipScanSubtitle" xml:space="preserve">
+    <value>Bắt đầu quét để tìm các thiết bị Classic và BLE gần bạn.</value>
+  </data>
+  <data name="TipDevicesTitle" xml:space="preserve">
+    <value>Ghép nối và kết nối</value>
+  </data>
+  <data name="TipDevicesSubtitle" xml:space="preserve">
+    <value>Dùng Ghép nối nếu cần, rồi Kết nối để dùng terminal SPP.</value>
+  </data>
+  <data name="TipTerminalTitle" xml:space="preserve">
+    <value>Gửi lệnh</value>
+  </data>
+  <data name="TipTerminalSubtitle" xml:space="preserve">
+    <value>Nhập vào đây và nhấn Gửi. Lưu lượng TX và RX hiển thị theo màu trong nhật ký.</value>
+  </data>
+  <data name="TipSessionTitle" xml:space="preserve">
+    <value>Phiên luôn được giữ</value>
+  </data>
+  <data name="TipSessionSubtitle" xml:space="preserve">
+    <value>Chuyển tab vẫn giữ kết nối RFCOMM. Trạng thái hiển thị tại đây và trong ngăn điều hướng.</value>
+  </data>
+  <data name="TipAnalyzerTitle" xml:space="preserve">
+    <value>Trình phân tích BLE</value>
+  </data>
+  <data name="TipAnalyzerSubtitle" xml:space="preserve">
+    <value>Quét các thiết bị BLE đang quảng bá, chọn một thiết bị, rồi khám phá dịch vụ và đặc tính GATT.</value>
+  </data>
+  <data name="DisconnectWarningBar.Title" xml:space="preserve">
+    <value>Đã giữ phiên</value>
+  </data>
+  <data name="DisconnectWarningBar.Message" xml:space="preserve">
+    <value>Kết nối RFCOMM của bạn vẫn hoạt động khi bạn chuyển tab.</value>
+  </data>
+  <data name="AppDescription" xml:space="preserve">
+    <value>Terminal Bluetooth chuyên nghiệp (RFCOMM/SPP), máy chủ phản hồi và công cụ phân tích BLE GATT cấp thấp.</value>
+  </data>
+  <data name="BtnBuyProWithPrice" xml:space="preserve">
+    <value>Mua PRO — {0}</value>
+  </data>
+  <data name="ProFeaturesHeader" xml:space="preserve">
+    <value>BlueIDE PRO bao gồm:</value>
+  </data>
+  <data name="ProFeatureAnalyzer" xml:space="preserve">
+    <value>Trình phân tích BLE GATT: đọc, ghi, thông báo</value>
+  </data>
+  <data name="ProFeatureServer" xml:space="preserve">
+    <value>Máy chủ phản hồi Bluetooth để kiểm tra vòng lặp</value>
+  </data>
+  <data name="ProFeatureMacros" xml:space="preserve">
+    <value>Macro lệnh cho quy trình lặp lại</value>
+  </data>
+  <data name="ProFeatureExport" xml:space="preserve">
+    <value>Xuất lưu lượng sang TXT / CSV</value>
+  </data>
+  <data name="ProOneTimeText.Text" xml:space="preserve">
+    <value>Mua một lần — không đăng ký, thuộc về bạn mãi mãi.</value>
+  </data>
+  <data name="ProPriceSale" xml:space="preserve">
+    <value>Giảm giá — giá cũ {0}</value>
+  </data>
+  <data name="ServerProOnly" xml:space="preserve">
+    <value>Máy chủ phản hồi mô phỏng một bo mạch Bluetooth ngay trên PC của bạn để kiểm tra vòng lặp.</value>
+  </data>
+  <data name="TrialEndingTitle" xml:space="preserve">
+    <value>Thời gian dùng thử PRO sắp kết thúc</value>
+  </data>
+  <data name="TrialEndingMessage" xml:space="preserve">
+    <value>Còn {0} ngày. Lệnh cài sẵn và macro của bạn vẫn được lưu — hãy mua PRO để giữ Trình phân tích, máy chủ phản hồi và macro luôn được mở khóa.</value>
+  </data>
+  <data name="TrialEndedBarMessage" xml:space="preserve">
+    <value>Lệnh cài sẵn và macro của bạn vẫn được lưu. Hãy mở khóa PRO để dùng lại Trình phân tích, máy chủ phản hồi và macro.</value>
+  </data>
+  <data name="LicenseStatusFreeTrialAvailable" xml:space="preserve">
+    <value>Giấy phép: Miễn phí (thời gian dùng thử PRO 14 ngày bắt đầu khi bạn mở một công cụ PRO)</value>
+  </data>
+</root>

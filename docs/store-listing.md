@@ -86,3 +86,11 @@ Bluetooth data stays on the device unless you explicitly export logs.
 - Mention the 14-day PRO trial in the description
 - Add support email / website
 - Add submission note explaining `runFullTrust` for WinUI 3 desktop Bluetooth workflows
+
+## Localization (2026-10-21)
+
+- 18 languages: en-US, ru, de, es, fr, ja, pt-BR, zh-CN, zh-TW, it, ko, tr, pl, nl, id, vi, uk, hi.
+- Listing texts (description, 7 features, short description, 7 keywords) live in `tools/store/*.json`.
+- App strings: `tools/loc/*.txt` -> `py tools/build_packs.py` -> `tools/generate-locales.ps1`.
+- Reserved names to use per language: `tools/names_to_reserve.txt` (plus the older en/ru/zh/de/ja/fr names).
+- Keywords are generic (no third-party brands); Arduino/ESP32/HC-05 appear only once in the description.

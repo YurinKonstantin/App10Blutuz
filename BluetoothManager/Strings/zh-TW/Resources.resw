@@ -1,0 +1,850 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ScanButton.Content" xml:space="preserve">
+    <value>掃描</value>
+  </data>
+  <data name="StatusTextBlock.Text" xml:space="preserve">
+    <value>狀態：已中斷連線</value>
+  </data>
+  <data name="InputTextBox.PlaceholderText" xml:space="preserve">
+    <value>輸入要傳送的文字...</value>
+  </data>
+  <data name="TerminalLogTextBox.PlaceholderText" xml:space="preserve">
+    <value>資料交換記錄將顯示在此處...</value>
+  </data>
+  <data name="SendButton.Content" xml:space="preserve">
+    <value>傳送</value>
+  </data>
+  <data name="NavDevices.Content" xml:space="preserve">
+    <value>裝置</value>
+  </data>
+  <data name="NavAnalyzer.Content" xml:space="preserve">
+    <value>LE 分析器</value>
+  </data>
+  <data name="MsgBtErrorTitle" xml:space="preserve">
+    <value>藍牙錯誤</value>
+  </data>
+  <data name="MsgBtErrorContent" xml:space="preserve">
+    <value>此裝置上找不到藍牙介面卡。</value>
+  </data>
+  <data name="StatusPaired" xml:space="preserve">
+    <value>已配對</value>
+  </data>
+  <data name="StatusAvailable" xml:space="preserve">
+    <value>可用</value>
+  </data>
+  <data name="ScanErrorTitle" xml:space="preserve">
+    <value>掃描錯誤</value>
+  </data>
+  <data name="MsgCompatErrorTitle" xml:space="preserve">
+    <value>相容性錯誤</value>
+  </data>
+  <data name="MsgCompatErrorContent" xml:space="preserve">
+    <value>您的藍牙介面卡不支援所需的作業標準。</value>
+  </data>
+  <data name="MsgBtOffTitle" xml:space="preserve">
+    <value>藍牙已關閉</value>
+  </data>
+  <data name="MsgBtOffContent" xml:space="preserve">
+    <value>請在 Windows 系統設定中開啟藍牙。</value>
+  </data>
+  <data name="MsgInitErrorTitle" xml:space="preserve">
+    <value>初始化錯誤</value>
+  </data>
+  <data name="MsgInitErrorContent" xml:space="preserve">
+    <value>無法檢查藍牙狀態：</value>
+  </data>
+  <data name="StatusConnecting" xml:space="preserve">
+    <value>狀態：連線中...</value>
+  </data>
+  <data name="StatusConnectedTo" xml:space="preserve">
+    <value>狀態：已連線至</value>
+  </data>
+  <data name="StatusConnError" xml:space="preserve">
+    <value>狀態：連線錯誤</value>
+  </data>
+  <data name="StatusDisconnected" xml:space="preserve">
+    <value>狀態：已中斷連線</value>
+  </data>
+  <data name="MsgConnErrorTitle" xml:space="preserve">
+    <value>連線錯誤</value>
+  </data>
+  <data name="LogOutput" xml:space="preserve">
+    <value>[輸出]</value>
+  </data>
+  <data name="LogInput" xml:space="preserve">
+    <value>[輸入]</value>
+  </data>
+  <data name="LogSendError" xml:space="preserve">
+    <value>[傳送錯誤]</value>
+  </data>
+  <data name="LogConnLost" xml:space="preserve">
+    <value>[連線中斷]</value>
+  </data>
+  <data name="ErrorNoSppProfile" xml:space="preserve">
+    <value>此裝置不支援標準序列埠設定檔 (RFCOMM/SPP)。</value>
+  </data>
+  <data name="ErrorDeviceAccess" xml:space="preserve">
+    <value>無法存取裝置。</value>
+  </data>
+  <data name="ScanButtonStop" xml:space="preserve">
+    <value>停止</value>
+  </data>
+  <data name="StartServerButton.Content" xml:space="preserve">
+    <value>啟動伺服器</value>
+  </data>
+  <data name="StopServerButton.Content" xml:space="preserve">
+    <value>停止伺服器</value>
+  </data>
+  <data name="StatusServerListening" xml:space="preserve">
+    <value>伺服器：正在等待連線...</value>
+  </data>
+  <data name="StatusServerConnected" xml:space="preserve">
+    <value>伺服器：用戶端已連線！</value>
+  </data>
+  <data name="StatusServerStopped" xml:space="preserve">
+    <value>伺服器：已停止</value>
+  </data>
+  <data name="ScanButtonStart" xml:space="preserve">
+    <value>掃描</value>
+  </data>
+  <data name="ShowUnknownSwitch.Header" xml:space="preserve">
+    <value>顯示未知裝置</value>
+  </data>
+  <data name="UnknownDeviceLabel" xml:space="preserve">
+    <value>[未知裝置]</value>
+  </data>
+  <data name="BtnConnect" xml:space="preserve">
+    <value>連線</value>
+  </data>
+  <data name="DisconnectButton.Content" xml:space="preserve">
+    <value>中斷連線</value>
+  </data>
+  <data name="RadarVeryClose" xml:space="preserve">
+    <value>非常近</value>
+  </data>
+  <data name="RadarInRadius" xml:space="preserve">
+    <value>在範圍內</value>
+  </data>
+  <data name="RadarFarAway" xml:space="preserve">
+    <value>很遠（訊號弱）</value>
+  </data>
+  <data name="AnalyzerTitle.Text" xml:space="preserve">
+    <value>藍牙 LE 分析器 (PRO)</value>
+  </data>
+  <data name="AnalyzerSubtitle.Text" xml:space="preserve">
+    <value>檢視裝置的 GATT 特性與描述元</value>
+  </data>
+  <data name="UnlockProButton.Content" xml:space="preserve">
+    <value>解鎖 PRO 版本</value>
+  </data>
+  <data name="ProPurchaseSuccessTitle" xml:space="preserve">
+    <value>成功！</value>
+  </data>
+  <data name="ProPurchaseSuccessContent" xml:space="preserve">
+    <value>PRO 版本已成功啟用。所有功能皆已解鎖！</value>
+  </data>
+  <data name="ProPurchaseFailTitle" xml:space="preserve">
+    <value>購買錯誤</value>
+  </data>
+  <data name="ProPurchaseFailContent" xml:space="preserve">
+    <value>無法完成購買。請再試一次。</value>
+  </data>
+  <data name="AnalyzerPromoText.Text" xml:space="preserve">
+    <value>此模組專為藍牙低功耗 (BLE) 裝置的進階診斷而設計。免費 PRO 試用期結束後，請解鎖 PRO 以繼續完整使用分析器。</value>
+  </data>
+  <data name="AnalyzerFeature1.Text" xml:space="preserve">
+    <value>• 探索並讀取隱藏的 GATT 服務與特性</value>
+  </data>
+  <data name="AnalyzerFeature2.Text" xml:space="preserve">
+    <value>• 修改並傳送 BLE 封包描述元</value>
+  </data>
+  <data name="AnalyzerFeature3.Text" xml:space="preserve">
+    <value>• 記錄並持續擷取底層流量</value>
+  </data>
+  <data name="BtnScanBle.Content" xml:space="preserve">
+    <value>尋找 BLE 裝置</value>
+  </data>
+  <data name="ValueLabel.Text" xml:space="preserve">
+    <value>值：</value>
+  </data>
+  <data name="BleComboPlaceholder" xml:space="preserve">
+    <value>選取 BLE 裝置...</value>
+  </data>
+  <data name="BleDevicesHeader" xml:space="preserve">
+    <value>BLE 裝置</value>
+  </data>
+  <data name="ErrorBleScanTitle" xml:space="preserve">
+    <value>掃描錯誤</value>
+  </data>
+  <data name="ErrorGattTitle" xml:space="preserve">
+    <value>GATT 錯誤</value>
+  </data>
+  <data name="ErrorConnBleTitle" xml:space="preserve">
+    <value>BLE 連線錯誤</value>
+  </data>
+  <data name="ErrorNoBleDevice" xml:space="preserve">
+    <value>無法與 BLE 裝置建立連線。</value>
+  </data>
+  <data name="CharClickToRead" xml:space="preserve">
+    <value>按一下以讀取</value>
+  </data>
+  <data name="CharWriteOnlyError" xml:space="preserve">
+    <value>錯誤：僅限寫入 / 通知</value>
+  </data>
+  <data name="CharEmptyBuffer" xml:space="preserve">
+    <value>資料緩衝區為空</value>
+  </data>
+  <data name="CharReadError" xml:space="preserve">
+    <value>讀取錯誤。狀態：</value>
+  </data>
+  <data name="AppTitle" xml:space="preserve">
+    <value>BlueIDE：藍牙終端機與 BLE 掃描器</value>
+  </data>
+  <data name="ServerLockTitle" xml:space="preserve">
+    <value>BlueIDE PRO 專屬功能</value>
+  </data>
+  <data name="ServerLockContent" xml:space="preserve">
+    <value>內建的藍牙回音伺服器可讓您直接在電腦上模擬無線開發板，進行迴路測試。要解鎖 PRO 版本與所有進階工具嗎？</value>
+  </data>
+  <data name="BtnBuyPro" xml:space="preserve">
+    <value>購買 PRO</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="AnalyzerHeader" xml:space="preserve">
+    <value>可用的 GATT 服務</value>
+  </data>
+  <data name="CharacteristicsHeader" xml:space="preserve">
+    <value>特性與資料</value>
+  </data>
+  <data name="DialogOk" xml:space="preserve">
+    <value>確定</value>
+  </data>
+  <data name="ServerErrorTitle" xml:space="preserve">
+    <value>伺服器錯誤</value>
+  </data>
+  <data name="BtnPair" xml:space="preserve">
+    <value>配對</value>
+  </data>
+  <data name="BtnUnpair" xml:space="preserve">
+    <value>取消配對</value>
+  </data>
+  <data name="PairErrorTitle" xml:space="preserve">
+    <value>配對錯誤</value>
+  </data>
+  <data name="PairErrorContent" xml:space="preserve">
+    <value>配對失敗：</value>
+  </data>
+  <data name="SearchBox.PlaceholderText" xml:space="preserve">
+    <value>依名稱或 MAC 篩選...</value>
+  </data>
+  <data name="EmptyDevicesTitle.Text" xml:space="preserve">
+    <value>尚無裝置</value>
+  </data>
+  <data name="EmptyDevicesSubtitle.Text" xml:space="preserve">
+    <value>點選「掃描」以探索附近的 Classic 與 BLE 裝置。</value>
+  </data>
+  <data name="BtnClearLog.Content" xml:space="preserve">
+    <value>清除</value>
+  </data>
+  <data name="BtnCopyLog.Content" xml:space="preserve">
+    <value>複製</value>
+  </data>
+  <data name="BtnAddPreset.Content" xml:space="preserve">
+    <value>+ 預設</value>
+  </data>
+  <data name="BtnRunMacro.Content" xml:space="preserve">
+    <value>執行巨集</value>
+  </data>
+  <data name="HistoryCombo.PlaceholderText" xml:space="preserve">
+    <value>命令歷程記錄</value>
+  </data>
+  <data name="SettingsSendAsHex.Header" xml:space="preserve">
+    <value>以十六進位傳送</value>
+  </data>
+  <data name="SettingsTitle.Text" xml:space="preserve">
+    <value>設定</value>
+  </data>
+  <data name="SettingsAppearanceHeader.Text" xml:space="preserve">
+    <value>外觀</value>
+  </data>
+  <data name="SettingsTheme.Header" xml:space="preserve">
+    <value>主題</value>
+  </data>
+  <data name="ThemeSystem.Content" xml:space="preserve">
+    <value>系統</value>
+  </data>
+  <data name="ThemeLight.Content" xml:space="preserve">
+    <value>淺色</value>
+  </data>
+  <data name="ThemeDark.Content" xml:space="preserve">
+    <value>深色</value>
+  </data>
+  <data name="SettingsCompact.Header" xml:space="preserve">
+    <value>精簡裝置清單</value>
+  </data>
+  <data name="SettingsScannerHeader.Text" xml:space="preserve">
+    <value>掃描器</value>
+  </data>
+  <data name="SettingsSort.Header" xml:space="preserve">
+    <value>預設排序</value>
+  </data>
+  <data name="SortRssi.Content" xml:space="preserve">
+    <value>依 RSSI</value>
+  </data>
+  <data name="SortName.Content" xml:space="preserve">
+    <value>依名稱</value>
+  </data>
+  <data name="SortRecent.Content" xml:space="preserve">
+    <value>最近偵測到</value>
+  </data>
+  <data name="SettingsTerminalHeader.Text" xml:space="preserve">
+    <value>終端機</value>
+  </data>
+  <data name="SettingsLineEnding.Header" xml:space="preserve">
+    <value>行尾字元</value>
+  </data>
+  <data name="SettingsAutoReconnect.Header" xml:space="preserve">
+    <value>中斷時自動重新連線</value>
+  </data>
+  <data name="SettingsPresetsHeader.Text" xml:space="preserve">
+    <value>命令預設</value>
+  </data>
+  <data name="BtnExportPresets.Content" xml:space="preserve">
+    <value>匯出預設</value>
+  </data>
+  <data name="BtnImportPresets.Content" xml:space="preserve">
+    <value>匯入預設</value>
+  </data>
+  <data name="SettingsAboutHeader.Text" xml:space="preserve">
+    <value>關於</value>
+  </data>
+  <data name="SettingsLicenseHeader.Text" xml:space="preserve">
+    <value>授權</value>
+  </data>
+  <data name="SettingsLicenseTitle.Text" xml:space="preserve">
+    <value>BlueIDE PRO</value>
+  </data>
+  <data name="TrialBannerTitle" xml:space="preserve">
+    <value>PRO 試用中</value>
+  </data>
+  <data name="TrialBannerMessage" xml:space="preserve">
+    <value>剩餘 {0} 天。購買 PRO 即可在試用期後繼續使用分析器、回音伺服器與巨集。</value>
+  </data>
+  <data name="TrialEndedTitle" xml:space="preserve">
+    <value>PRO 試用已結束</value>
+  </data>
+  <data name="TrialEndedContent" xml:space="preserve">
+    <value>您的 14 天 PRO 試用已結束。請解鎖 PRO 以繼續使用 BLE 分析器、回音伺服器與巨集。</value>
+  </data>
+  <data name="LicenseStatusTrial" xml:space="preserve">
+    <value>授權：PRO 試用（剩餘 {0} 天）</value>
+  </data>
+  <data name="LicenseStatusPro" xml:space="preserve">
+    <value>授權：BlueIDE PRO</value>
+  </data>
+  <data name="LicenseStatusFree" xml:space="preserve">
+    <value>授權：免費（試用已結束）</value>
+  </data>
+  <data name="BtnRefreshLicense" xml:space="preserve">
+    <value>還原購買</value>
+  </data>
+  <data name="LicenseRestoreTitle" xml:space="preserve">
+    <value>還原購買</value>
+  </data>
+  <data name="LicenseRestoreFound" xml:space="preserve">
+    <value>您的 BlueIDE PRO 購買項目已在此裝置上啟用。</value>
+  </data>
+  <data name="LicenseRestoreNotFound" xml:space="preserve">
+    <value>在此裝置上找不到此 Microsoft 帳戶的有效 BlueIDE PRO 購買項目。</value>
+  </data>
+  <data name="SettingsAboutText.Text" xml:space="preserve">
+    <value>BlueIDE — 專為自造者與工程師打造的藍牙終端機與 BLE GATT 分析器。</value>
+  </data>
+  <data name="BtnRateApp.Content" xml:space="preserve">
+    <value>在 Microsoft Store 中評分</value>
+  </data>
+  <data name="BtnPrivacyPolicy" xml:space="preserve">
+    <value>隱私權政策</value>
+  </data>
+  <data name="PrivacyPolicyTitle" xml:space="preserve">
+    <value>隱私權政策</value>
+  </data>
+  <data name="PrivacyPolicyStoreFallback" xml:space="preserve">
+    <value>無法開啟瀏覽器。您可以在 Microsoft Store 的 BlueIDE 頁面查看隱私權政策。</value>
+  </data>
+  <data name="BtnShowOnboarding.Content" xml:space="preserve">
+    <value>顯示歡迎提示</value>
+  </data>
+  <data name="ExportSuccessTitle" xml:space="preserve">
+    <value>已匯出</value>
+  </data>
+  <data name="ExportSuccessContent" xml:space="preserve">
+    <value>預設已成功匯出。</value>
+  </data>
+  <data name="ImportSuccessTitle" xml:space="preserve">
+    <value>已匯入</value>
+  </data>
+  <data name="ImportSuccessContent" xml:space="preserve">
+    <value>預設已成功匯入。</value>
+  </data>
+  <data name="OnboardTitle" xml:space="preserve">
+    <value>歡迎使用 BlueIDE</value>
+  </data>
+  <data name="OnboardStep1" xml:space="preserve">
+    <value>1. 掃描附近的 Classic 與 BLE 裝置。</value>
+  </data>
+  <data name="OnboardStep2" xml:space="preserve">
+    <value>2. 必要時先配對，再按「連線」使用 SPP 終端機。</value>
+  </data>
+  <data name="OnboardStep3" xml:space="preserve">
+    <value>3. PRO 工具包含 14 天試用，首次使用時開始計算（分析器、回音伺服器、巨集）。</value>
+  </data>
+  <data name="OnboardGotIt" xml:space="preserve">
+    <value>知道了</value>
+  </data>
+  <data name="StatusReconnecting" xml:space="preserve">
+    <value>重新連線中...</value>
+  </data>
+  <data name="ErrorInvalidHex" xml:space="preserve">
+    <value>十六進位輸入無效。</value>
+  </data>
+  <data name="AddPresetTitle" xml:space="preserve">
+    <value>新增預設</value>
+  </data>
+  <data name="PresetNamePlaceholder" xml:space="preserve">
+    <value>預設名稱</value>
+  </data>
+  <data name="MacroProOnly" xml:space="preserve">
+    <value>命令巨集需要 BlueIDE PRO。</value>
+  </data>
+  <data name="PresetPayloadPlaceholder" xml:space="preserve">
+    <value>命令 / 酬載</value>
+  </data>
+  <data name="PresetEmptyMessage" xml:space="preserve">
+    <value>請輸入要儲存為預設的命令。</value>
+  </data>
+  <data name="MacroNoPresets" xml:space="preserve">
+    <value>執行巨集前，請至少新增一個預設。</value>
+  </data>
+  <data name="MacroNotConnected" xml:space="preserve">
+    <value>請先連線到裝置或啟動回音伺服器。</value>
+  </data>
+  <data name="ServiceSppDefault" xml:space="preserve">
+    <value>序列埠 (SPP)</value>
+  </data>
+  <data name="BtnRead.Content" xml:space="preserve">
+    <value>讀取</value>
+  </data>
+  <data name="BtnWrite.Content" xml:space="preserve">
+    <value>寫入</value>
+  </data>
+  <data name="BtnSubscribe.Content" xml:space="preserve">
+    <value>訂閱</value>
+  </data>
+  <data name="BtnUnsubscribe" xml:space="preserve">
+    <value>取消訂閱</value>
+  </data>
+  <data name="WriteBox.PlaceholderText" xml:space="preserve">
+    <value>要寫入的值...</value>
+  </data>
+  <data name="DescriptorsHeader.Text" xml:space="preserve">
+    <value>描述元</value>
+  </data>
+  <data name="TrafficLogHeader.Text" xml:space="preserve">
+    <value>流量記錄</value>
+  </data>
+  <data name="BtnExportTxt.Content" xml:space="preserve">
+    <value>匯出 TXT</value>
+  </data>
+  <data name="BtnExportCsv.Content" xml:space="preserve">
+    <value>匯出 CSV</value>
+  </data>
+  <data name="BtnRunScript.Content" xml:space="preserve">
+    <value>執行指令碼</value>
+  </data>
+  <data name="BleFilterBox.PlaceholderText" xml:space="preserve">
+    <value>篩選名稱/MAC/UUID...</value>
+  </data>
+  <data name="SvcBattery" xml:space="preserve">
+    <value>電池服務</value>
+  </data>
+  <data name="SvcDeviceInfo" xml:space="preserve">
+    <value>裝置資訊</value>
+  </data>
+  <data name="SvcHeartRate" xml:space="preserve">
+    <value>心率</value>
+  </data>
+  <data name="SvcHid" xml:space="preserve">
+    <value>人機介面裝置</value>
+  </data>
+  <data name="SvcGenericAccess" xml:space="preserve">
+    <value>一般存取</value>
+  </data>
+  <data name="SvcGenericAttribute" xml:space="preserve">
+    <value>一般屬性</value>
+  </data>
+  <data name="SvcCustom" xml:space="preserve">
+    <value>自訂服務</value>
+  </data>
+  <data name="CharBatteryLevel" xml:space="preserve">
+    <value>電池電量</value>
+  </data>
+  <data name="CharManufacturer" xml:space="preserve">
+    <value>製造商名稱</value>
+  </data>
+  <data name="CharModelNumber" xml:space="preserve">
+    <value>型號</value>
+  </data>
+  <data name="CharHeartRateMeas" xml:space="preserve">
+    <value>心率量測</value>
+  </data>
+  <data name="CharDeviceName" xml:space="preserve">
+    <value>裝置名稱</value>
+  </data>
+  <data name="CharCustom" xml:space="preserve">
+    <value>自訂特性</value>
+  </data>
+  <data name="DescCccd" xml:space="preserve">
+    <value>用戶端特性組態</value>
+  </data>
+  <data name="DescUserDescription" xml:space="preserve">
+    <value>特性使用者描述</value>
+  </data>
+  <data name="DescCustom" xml:space="preserve">
+    <value>描述元</value>
+  </data>
+  <data name="EmptyTerminalTitle.Text" xml:space="preserve">
+    <value>終端機已就緒</value>
+  </data>
+  <data name="EmptyTerminalSubtitle.Text" xml:space="preserve">
+    <value>選取 Classic 裝置並按「連線」即可傳送與接收資料。</value>
+  </data>
+  <data name="EmptyGattTitle.Text" xml:space="preserve">
+    <value>沒有 GATT 服務</value>
+  </data>
+  <data name="EmptyGattSubtitle.Text" xml:space="preserve">
+    <value>從清單中選取 BLE 裝置以探索其服務。</value>
+  </data>
+  <data name="EmptyBleDevicesTitle.Text" xml:space="preserve">
+    <value>沒有 BLE 裝置</value>
+  </data>
+  <data name="EmptyBleDevicesSubtitle.Text" xml:space="preserve">
+    <value>點選「掃描 BLE」以探索附近的廣播裝置。</value>
+  </data>
+  <data name="EmptyCharTitle.Text" xml:space="preserve">
+    <value>未選取特性</value>
+  </data>
+  <data name="EmptyCharSubtitle.Text" xml:space="preserve">
+    <value>在 GATT 樹狀結構中選取特性，即可讀取、寫入或訂閱。</value>
+  </data>
+  <data name="SectionSelectedChar.Text" xml:space="preserve">
+    <value>已選取的特性</value>
+  </data>
+  <data name="SectionReadNotify.Text" xml:space="preserve">
+    <value>讀取 / 通知</value>
+  </data>
+  <data name="SectionWrite.Text" xml:space="preserve">
+    <value>寫入</value>
+  </data>
+  <data name="SectionScript.Text" xml:space="preserve">
+    <value>指令碼</value>
+  </data>
+  <data name="WriteFormatHex.Content" xml:space="preserve">
+    <value>十六進位</value>
+  </data>
+  <data name="WriteFormatText.Content" xml:space="preserve">
+    <value>文字</value>
+  </data>
+  <data name="WriteFormatUint8.Content" xml:space="preserve">
+    <value>Uint8</value>
+  </data>
+  <data name="BtnWriteCccd.Content" xml:space="preserve">
+    <value>寫入 CCCD 通知</value>
+  </data>
+  <data name="ScriptBox.PlaceholderText" xml:space="preserve">
+    <value># WAIT 200
+# READ 2a19
+# WRITE 2a39 hex:01</value>
+  </data>
+  <data name="ServiceCombo.PlaceholderText" xml:space="preserve">
+    <value>RFCOMM 服務</value>
+  </data>
+  <data name="FavoriteButton.AutomationProperties.Name" xml:space="preserve">
+    <value>我的最愛</value>
+  </data>
+  <data name="ShowUnknownMenuItem.Text" xml:space="preserve">
+    <value>顯示未知裝置</value>
+  </data>
+  
+  
+  <data name="ShellStatusConnected" xml:space="preserve">
+    <value>已連線</value>
+  </data>
+  <data name="ShellStatusConnectedTo" xml:space="preserve">
+    <value>已連線：</value>
+  </data>
+  <data name="ShellStatusDisconnected" xml:space="preserve">
+    <value>已中斷連線</value>
+  </data>
+  <data name="SettingsThemeTitle.Text" xml:space="preserve">
+    <value>主題</value>
+  </data>
+  <data name="SettingsThemeDesc.Text" xml:space="preserve">
+    <value>系統、淺色或深色外觀。</value>
+  </data>
+  <data name="SettingsCompactTitle.Text" xml:space="preserve">
+    <value>精簡密度</value>
+  </data>
+  <data name="SettingsCompactDesc.Text" xml:space="preserve">
+    <value>裝置清單與工具列使用更緊湊的間距。</value>
+  </data>
+  <data name="SettingsSortTitle.Text" xml:space="preserve">
+    <value>預設排序</value>
+  </data>
+  <data name="SettingsSortDesc.Text" xml:space="preserve">
+    <value>掃描後裝置的排列方式。</value>
+  </data>
+  <data name="SettingsLineEndingTitle.Text" xml:space="preserve">
+    <value>行尾字元</value>
+  </data>
+  <data name="SettingsLineEndingDesc.Text" xml:space="preserve">
+    <value>從終端機傳送時附加在文字後面。</value>
+  </data>
+  <data name="SettingsSendAsHexTitle.Text" xml:space="preserve">
+    <value>以十六進位傳送</value>
+  </data>
+  <data name="SettingsSendAsHexDesc.Text" xml:space="preserve">
+    <value>預設將輸入視為十六進位位元組。</value>
+  </data>
+  <data name="SettingsAutoReconnectTitle.Text" xml:space="preserve">
+    <value>自動重新連線</value>
+  </data>
+  <data name="SettingsAutoReconnectDesc.Text" xml:space="preserve">
+    <value>RFCOMM 連結中斷時嘗試重新連線。</value>
+  </data>
+  <data name="SettingsPresetsTitle.Text" xml:space="preserve">
+    <value>匯入 / 匯出</value>
+  </data>
+  <data name="SettingsPresetsDesc.Text" xml:space="preserve">
+    <value>以檔案備份或還原命令預設。</value>
+  </data>
+  <data name="LineEndingLf.Content" xml:space="preserve">
+    <value>LF (\n)</value>
+  </data>
+  <data name="LineEndingCrLf.Content" xml:space="preserve">
+    <value>CRLF (\r\n)</value>
+  </data>
+  <data name="LineEndingCr.Content" xml:space="preserve">
+    <value>CR (\r)</value>
+  </data>
+  <data name="LineEndingNone.Content" xml:space="preserve">
+    <value>無</value>
+  </data>
+  <data name="TipNext" xml:space="preserve">
+    <value>下一步</value>
+  </data>
+  <data name="TipSkip" xml:space="preserve">
+    <value>略過</value>
+  </data>
+  <data name="TipDone" xml:space="preserve">
+    <value>知道了</value>
+  </data>
+  <data name="TipScanTitle" xml:space="preserve">
+    <value>掃描裝置</value>
+  </data>
+  <data name="TipScanSubtitle" xml:space="preserve">
+    <value>開始掃描以尋找附近的 Classic 與 BLE 裝置。</value>
+  </data>
+  <data name="TipDevicesTitle" xml:space="preserve">
+    <value>配對並連線</value>
+  </data>
+  <data name="TipDevicesSubtitle" xml:space="preserve">
+    <value>必要時使用「配對」，再按「連線」使用 SPP 終端機。</value>
+  </data>
+  <data name="TipTerminalTitle" xml:space="preserve">
+    <value>傳送命令</value>
+  </data>
+  <data name="TipTerminalSubtitle" xml:space="preserve">
+    <value>在此輸入並按「傳送」。TX 與 RX 流量會在記錄中以顏色區分。</value>
+  </data>
+  <data name="TipSessionTitle" xml:space="preserve">
+    <value>工作階段持續保留</value>
+  </data>
+  <data name="TipSessionSubtitle" xml:space="preserve">
+    <value>切換索引標籤時仍會保持 RFCOMM 連線。狀態會顯示在此處與導覽窗格中。</value>
+  </data>
+  <data name="TipAnalyzerTitle" xml:space="preserve">
+    <value>BLE 分析器</value>
+  </data>
+  <data name="TipAnalyzerSubtitle" xml:space="preserve">
+    <value>掃描 BLE 廣播裝置，選取裝置，然後探索 GATT 服務與特性。</value>
+  </data>
+  <data name="DisconnectWarningBar.Title" xml:space="preserve">
+    <value>工作階段已保留</value>
+  </data>
+  <data name="DisconnectWarningBar.Message" xml:space="preserve">
+    <value>切換索引標籤時，RFCOMM 連線仍保持作用中。</value>
+  </data>
+  <data name="AppDescription" xml:space="preserve">
+    <value>專業的藍牙終端機 (RFCOMM/SPP)、回音伺服器與底層 BLE GATT 分析工具。</value>
+  </data>
+  <data name="BtnBuyProWithPrice" xml:space="preserve">
+    <value>購買 PRO — {0}</value>
+  </data>
+  <data name="ProFeaturesHeader" xml:space="preserve">
+    <value>BlueIDE PRO 包含：</value>
+  </data>
+  <data name="ProFeatureAnalyzer" xml:space="preserve">
+    <value>BLE GATT 分析器：讀取、寫入、通知</value>
+  </data>
+  <data name="ProFeatureServer" xml:space="preserve">
+    <value>用於迴路測試的藍牙回音伺服器</value>
+  </data>
+  <data name="ProFeatureMacros" xml:space="preserve">
+    <value>適用於重複工作流程的命令巨集</value>
+  </data>
+  <data name="ProFeatureExport" xml:space="preserve">
+    <value>將流量匯出為 TXT / CSV</value>
+  </data>
+  <data name="ProOneTimeText.Text" xml:space="preserve">
+    <value>一次性購買 — 無需訂閱，永久擁有。</value>
+  </data>
+  <data name="ProPriceSale" xml:space="preserve">
+    <value>特價 — 原價 {0}</value>
+  </data>
+  <data name="ServerProOnly" xml:space="preserve">
+    <value>回音伺服器可在您的電腦上模擬藍牙開發板，進行迴路測試。</value>
+  </data>
+  <data name="TrialEndingTitle" xml:space="preserve">
+    <value>PRO 試用即將結束</value>
+  </data>
+  <data name="TrialEndingMessage" xml:space="preserve">
+    <value>剩餘 {0} 天。您的預設與巨集會保留 — 購買 PRO 即可持續使用分析器、回音伺服器與巨集。</value>
+  </data>
+  <data name="TrialEndedBarMessage" xml:space="preserve">
+    <value>您的預設與巨集仍已儲存。解鎖 PRO 即可再次使用分析器、回音伺服器與巨集。</value>
+  </data>
+  <data name="LicenseStatusFreeTrialAvailable" xml:space="preserve">
+    <value>授權：免費（開啟 PRO 工具時開始 14 天 PRO 試用）</value>
+  </data>
+</root>
