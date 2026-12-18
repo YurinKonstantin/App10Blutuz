@@ -208,6 +208,7 @@ namespace BluetoothManager
             }
             catch (Exception ex)
             {
+                AppLog.Error("BLE", "ScanBleButton_Click", ex);
                 await DialogHelper.ShowAsync(ResHelper.Get(_res, "ErrorBleScanTitle"), ex.Message);
             }
             finally
@@ -240,6 +241,8 @@ namespace BluetoothManager
                         {
                             existing.Rssi = args.RawSignalStrengthInDBm;
                             existing.LastSeen = DateTimeOffset.Now;
+                            if (!string.IsNullOrWhiteSpace(localName))
+                                existing.Name = localName;
                         }
                     });
                     return;
@@ -512,28 +515,32 @@ namespace BluetoothManager
 
         private async void ReadBtn_Click(object sender, RoutedEventArgs e)
         {
-            if (_selectedChar?.Characteristic == null) return;
+            var selected = _selectedChar;
+            var characteristic = selected?.Characteristic;
+            if (selected == null || characteristic == null) return;
             AnalyzerProgress.IsActive = true;
             try
             {
-                var result = await _selectedChar.Characteristic.ReadValueAsync(BluetoothCacheMode.Uncached);
+                var result = await characteristic.ReadValueAsync(BluetoothCacheMode.Uncached);
                 if (result.Status == GattCommunicationStatus.Success)
                 {
                     byte[] data = BufferToBytes(result.Value);
-                    string formatted = FormatBytes(data, _selectedChar.Characteristic.Uuid);
-                    _selectedChar.Value = formatted;
-                    ValueText.Text = formatted;
-                    _traffic.Append(TrafficDirection.Rx, $"{_selectedChar.Uuid}: {formatted}", data.Length);
+                    string formatted = FormatBytes(data, characteristic.Uuid);
+                    selected.Value = formatted;
+                    if (ReferenceEquals(_selectedChar, selected)) ValueText.Text = formatted;
+                    _traffic.Append(TrafficDirection.Rx, $"{selected.Uuid}: {formatted}", data.Length);
                     RefreshTrafficBox();
                 }
                 else
                 {
-                    ValueText.Text = $"{ResHelper.Get(_res, "CharReadError")} {result.Status}";
+                    if (ReferenceEquals(_selectedChar, selected))
+                        ValueText.Text = $"{ResHelper.Get(_res, "CharReadError")} {result.Status}";
                 }
             }
             catch (Exception ex)
             {
-                ValueText.Text = $"Error: {ex.Message}";
+                AppLog.Error("GATT", "ReadValueAsync", ex);
+                if (ReferenceEquals(_selectedChar, selected)) ValueText.Text = $"Error: {ex.Message}";
             }
             finally
             {
@@ -543,7 +550,9 @@ namespace BluetoothManager
 
         private async void WriteBtn_Click(object sender, RoutedEventArgs e)
         {
-            if (_selectedChar?.Characteristic == null) return;
+            var selected = _selectedChar;
+            var characteristic = selected?.Characteristic;
+            if (selected == null || characteristic == null) return;
             string input = WriteBox.Text?.Trim() ?? "";
             if (string.IsNullOrEmpty(input)) return;
 
@@ -575,14 +584,20 @@ namespace BluetoothManager
 
                 var writer = new DataWriter();
                 writer.WriteBytes(bytes);
-                var status = await _selectedChar.Characteristic.WriteValueAsync(writer.DetachBuffer());
+                var props = characteristic.CharacteristicProperties;
+                var writeOption = props.HasFlag(GattCharacteristicProperties.Write)
+                    ? GattWriteOption.WriteWithResponse
+                    : GattWriteOption.WriteWithoutResponse;
+                var result = await characteristic.WriteValueWithResultAsync(writer.DetachBuffer(), writeOption);
+                var status = result.Status;
                 string hex = BitConverter.ToString(bytes).Replace("-", " ");
-                _traffic.Append(TrafficDirection.Tx, $"{_selectedChar.Uuid}: {hex} ({status})", bytes.Length);
+                _traffic.Append(TrafficDirection.Tx, $"{selected.Uuid}: {hex} ({status})", bytes.Length);
                 RefreshTrafficBox();
-                ValueText.Text = $"Wrote: {hex} [{status}]";
+                if (ReferenceEquals(_selectedChar, selected)) ValueText.Text = $"Wrote: {hex} [{status}]";
             }
             catch (Exception ex)
             {
+                AppLog.Error("GATT", "WriteValueAsync", ex);
                 await DialogHelper.ShowAsync(ResHelper.Get(_res, "ErrorGattTitle"), ex.Message);
             }
         }
@@ -646,6 +661,7 @@ namespace BluetoothManager
             }
             catch (Exception ex)
             {
+                AppLog.Error("GATT", "SubscribeBtn_Click", ex);
                 await DialogHelper.ShowAsync(ResHelper.Get(_res, "ErrorGattTitle"), ex.Message);
             }
         }
@@ -664,6 +680,7 @@ namespace BluetoothManager
             }
             catch (Exception ex)
             {
+                AppLog.Error("GATT", "WriteDescriptorAsync", ex);
                 await DialogHelper.ShowAsync(ResHelper.Get(_res, "ErrorGattTitle"), ex.Message);
             }
         }

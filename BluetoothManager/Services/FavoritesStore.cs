@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text.Json;
-using Windows.Storage;
+using BluetoothManager.Services;
 
 namespace BluetoothManager.Services
 {
@@ -12,7 +12,7 @@ namespace BluetoothManager.Services
 
         public static HashSet<string> Load()
         {
-            var values = ApplicationData.Current.LocalSettings.Values;
+            var values = LocalSettingsStore.Current;
             if (!values.TryGetValue(Key, out var raw) || raw is not string json)
                 return new HashSet<string>(StringComparer.OrdinalIgnoreCase);
 
@@ -29,7 +29,7 @@ namespace BluetoothManager.Services
 
         public static void Save(IEnumerable<string> ids)
         {
-            ApplicationData.Current.LocalSettings.Values[Key] =
+            LocalSettingsStore.Current[Key] =
                 JsonSerializer.Serialize(ids.Distinct(StringComparer.OrdinalIgnoreCase).ToList());
         }
 

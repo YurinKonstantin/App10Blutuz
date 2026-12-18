@@ -1,5 +1,8 @@
-﻿using Microsoft.UI.Xaml;
+using Microsoft.UI.Xaml;
 using System;
+using System.Reflection;
+using System.Threading.Tasks;
+using BluetoothManager.Services;
 
 namespace BluetoothManager
 {
@@ -23,9 +26,34 @@ namespace BluetoothManager
 
         public App()
         {
+            // Install diagnostics first so failures during XAML/language startup are not silent.
+            AppLog.Initialize(GetAppVersion());
+            UnhandledException += (_, args) =>
+                AppLog.Error("App", "Application.UnhandledException", args.Exception);
+            AppDomain.CurrentDomain.UnhandledException += (_, args) =>
+                AppLog.Error("App", "AppDomain.UnhandledException", args.ExceptionObject as Exception);
+            TaskScheduler.UnobservedTaskException += (_, args) =>
+            {
+                AppLog.Error("App", "TaskScheduler.UnobservedTaskException", args.Exception);
+                args.SetObserved();
+            };
+
             LocalizationHelper.ApplyWindowsLanguage();
             InitializeComponent();
             ResLoader = new Microsoft.Windows.ApplicationModel.Resources.ResourceLoader();
+        }
+
+        private static string GetAppVersion()
+        {
+            try
+            {
+                var v = Windows.ApplicationModel.Package.Current.Id.Version;
+                return $"{v.Major}.{v.Minor}.{v.Build}.{v.Revision}";
+            }
+            catch
+            {
+                return Assembly.GetExecutingAssembly().GetName().Version?.ToString() ?? "unknown";
+            }
         }
 
         protected override void OnLaunched(Microsoft.UI.Xaml.LaunchActivatedEventArgs args)

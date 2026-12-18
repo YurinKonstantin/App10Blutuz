@@ -138,6 +138,7 @@
                                Foreground="{ThemeResource TextFillColorSecondaryBrush}"/>
                     <Button x:Uid="BtnRateApp" Click="RateApp_Click" HorizontalAlignment="Left"/>
                     <Button x:Name="PrivacyPolicyButton" Click="PrivacyPolicy_Click" HorizontalAlignment="Left"/>
+                    <Button x:Name="CreateDiagnosticsButton" Click="CreateDiagnostics_Click" HorizontalAlignment="Left"/>
                     <Button x:Uid="BtnShowOnboarding" Click="ShowOnboarding_Click" HorizontalAlignment="Left"/>
                 </StackPanel>
             </Border>

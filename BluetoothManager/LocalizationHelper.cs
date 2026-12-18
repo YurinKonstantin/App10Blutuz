@@ -2,7 +2,7 @@ using System;
 using System.Globalization;
 using System.Linq;
 using Microsoft.Windows.ApplicationModel.Resources;
-using Windows.Globalization;
+using Microsoft.Windows.Globalization;
 using Windows.System.UserProfile;
 
 namespace BluetoothManager
@@ -13,6 +13,8 @@ namespace BluetoothManager
     /// </summary>
     public static class LocalizationHelper
     {
+        public static string CurrentLanguage { get; private set; } = "en-US";
+
         public static readonly string[] SupportedLanguages =
         {
             "en-US", "ru-RU", "de-DE", "es-ES", "fr-FR", "ja-JP", "pt-BR", "zh-CN",
@@ -62,8 +64,17 @@ namespace BluetoothManager
         {
             if (string.IsNullOrWhiteSpace(bcp47))
                 bcp47 = "en-US";
+            CurrentLanguage = bcp47;
 
-            ApplicationLanguages.PrimaryLanguageOverride = bcp47;
+            try
+            {
+                ApplicationLanguages.PrimaryLanguageOverride = bcp47;
+            }
+            catch (Exception)
+            {
+                // WinUI desktop hosts can reject PrimaryLanguageOverride
+                // (0x80073DE1); keep the culture fallback below instead of crashing.
+            }
 
             try
             {
@@ -75,7 +86,7 @@ namespace BluetoothManager
             }
             catch
             {
-                // tag still applied via PrimaryLanguageOverride
+                // Keep startup running even if the OS rejects the culture tag.
             }
 
             App.ResLoader = new ResourceLoader();

@@ -1,23 +1,25 @@
-﻿using System;
+using System;
 using System.Globalization;
 using System.Threading.Tasks;
 using Windows.Services.Store;
 using WinRT.Interop;
+using BluetoothManager.Services;
 
 namespace BluetoothManager
 {
-    public enum ProAccessKind
-    {
-        Free = 0,
-        Trial = 1,
-        Purchased = 2
-    }
-
     public enum PurchaseOutcome
     {
         Succeeded = 0,
         Cancelled = 1,
         Failed = 2
+    }
+
+    public enum LicenseCheckOutcome
+    {
+        NotChecked = 0,
+        Purchased = 1,
+        NotPurchased = 2,
+        Failed = 3
     }
 
     public static class LicenseManager
@@ -29,6 +31,8 @@ namespace BluetoothManager
         public static bool IsProUser { get; private set; }
         public static ProAccessKind AccessKind { get; private set; } = ProAccessKind.Free;
         public static int TrialDaysRemaining { get; private set; }
+        public static LicenseCheckOutcome LastCheckOutcome { get; private set; } = LicenseCheckOutcome.NotChecked;
+        public static string? LastCheckError { get; private set; }
         public static bool IsTrialActive => AccessKind == ProAccessKind.Trial;
         public static bool IsTrialExpired =>
             AccessKind == ProAccessKind.Free && !string.IsNullOrEmpty(AppSettings.TrialStartedUtc);
@@ -47,27 +51,59 @@ namespace BluetoothManager
             }
         }
 
+        /// <summary>
+        /// Checks the separately sold PRO add-on. A base-app purchase or its trial never grants
+        /// PRO. Any failure to obtain/interpret the Store license is fail-open for PRO access:
+        /// a paying or potentially paying user must not be locked out by Store/network defects.
+        /// </summary>
         public static async Task CheckLicenseAsync(bool startTrialIfNeeded = false)
         {
             try
             {
                 InitializeContext();
-                StoreAppLicense appLicense = await _storeContext!.GetAppLicenseAsync();
+                StoreAppLicense? appLicense = await _storeContext!.GetAppLicenseAsync();
+                if (appLicense == null)
+                    throw new InvalidOperationException("Store returned no application license.");
 
-                if (appLicense != null &&
-                    appLicense.AddOnLicenses.TryGetValue(ProStoreId, out var license) &&
-                    license.IsActive)
+                var addonLicenses = appLicense.AddOnLicenses;
+                if (addonLicenses == null)
+                    throw new InvalidOperationException("Store returned no add-on licenses collection.");
+
+                if (addonLicenses.TryGetValue(ProStoreId, out var license) &&
+                    license != null && license.IsActive)
                 {
-                    ApplyPurchased();
+                    AppSettings.ProPurchaseConfirmed = true;
+                    LastCheckOutcome = LicenseCheckOutcome.Purchased;
+                    LastCheckError = null;
+                    SetAccess(ProAccessPolicy.Decide(
+                        StoreLicenseSignal.Purchased, true, false), 0);
                     return;
                 }
-            }
-            catch
-            {
-                // Offline / Store errors must not wipe an active trial.
-            }
 
-            ApplyTrialOrFree(startTrialIfNeeded);
+                LastCheckOutcome = LicenseCheckOutcome.NotPurchased;
+                LastCheckError = null;
+
+                // Last-known-good: a device that previously had a confirmed paid PRO license is
+                // never downgraded merely because a later Store read is incomplete/stale.
+                if (AppSettings.ProPurchaseConfirmed)
+                {
+                    SetAccess(ProAccessPolicy.Decide(
+                        StoreLicenseSignal.NotPurchased, true, false), 0);
+                    return;
+                }
+
+                ApplyTrialOrFree(startTrialIfNeeded);
+            }
+            catch (Exception ex)
+            {
+                LastCheckOutcome = LicenseCheckOutcome.Failed;
+                LastCheckError = $"{ex.GetType().Name}: {ex.Message}";
+                AppLog.Error("License", "CheckLicenseAsync", ex);
+                SetAccess(ProAccessPolicy.Decide(
+                    StoreLicenseSignal.Unavailable,
+                    AppSettings.ProPurchaseConfirmed,
+                    false), 0);
+            }
         }
 
         public static async Task<PurchaseOutcome> RequestPurchaseAsync()
@@ -81,17 +117,23 @@ namespace BluetoothManager
                 {
                     case StorePurchaseStatus.Succeeded:
                     case StorePurchaseStatus.AlreadyPurchased:
-                        ApplyPurchased();
+                        AppSettings.ProPurchaseConfirmed = true;
+                        LastCheckOutcome = LicenseCheckOutcome.Purchased;
+                        LastCheckError = null;
+                        SetAccess(ProAccessPolicy.Decide(
+                            StoreLicenseSignal.Purchased, true, false), 0);
                         return PurchaseOutcome.Succeeded;
                     case StorePurchaseStatus.NotPurchased:
                         // User closed the Store dialog — not an error.
                         return PurchaseOutcome.Cancelled;
                     default:
+                        AppLog.Error("Purchase", $"RequestPurchaseAsync status={result.Status}", null);
                         return PurchaseOutcome.Failed;
                 }
             }
-            catch
+            catch (Exception ex)
             {
+                AppLog.Error("Purchase", "RequestPurchaseAsync", ex);
                 return PurchaseOutcome.Failed;
             }
         }
@@ -123,9 +165,10 @@ namespace BluetoothManager
                         : null;
                 }
             }
-            catch
+            catch (Exception ex)
             {
-                // Store unavailable — callers fall back to copy without a price.
+                // Price lookup failing must not revoke access or block the rest of the app.
+                AppLog.Error("Purchase", "GetProPriceAsync", ex);
             }
 
             return (_cachedPrice, _cachedBasePrice);
@@ -138,11 +181,11 @@ namespace BluetoothManager
             return _storeContext!;
         }
 
-        private static void ApplyPurchased()
+        private static void SetAccess(ProAccessKind kind, int trialDaysRemaining)
         {
-            AccessKind = ProAccessKind.Purchased;
-            IsProUser = true;
-            TrialDaysRemaining = 0;
+            AccessKind = kind;
+            IsProUser = kind is ProAccessKind.Purchased or ProAccessKind.Trial or ProAccessKind.ErrorFallback;
+            TrialDaysRemaining = kind == ProAccessKind.Trial ? trialDaysRemaining : 0;
             StatusChanged?.Invoke();
         }
 
@@ -153,10 +196,8 @@ namespace BluetoothManager
 
             if (!TryGetTrialStart(out DateTimeOffset start))
             {
-                AccessKind = ProAccessKind.Free;
-                IsProUser = false;
-                TrialDaysRemaining = 0;
-                StatusChanged?.Invoke();
+                SetAccess(ProAccessPolicy.Decide(
+                    StoreLicenseSignal.NotPurchased, false, false), 0);
                 return;
             }
 
@@ -165,18 +206,15 @@ namespace BluetoothManager
 
             if (remaining > 0)
             {
-                AccessKind = ProAccessKind.Trial;
-                IsProUser = true;
-                TrialDaysRemaining = Math.Max(1, (int)Math.Ceiling(remaining));
+                int days = Math.Max(1, (int)Math.Ceiling(remaining));
+                SetAccess(ProAccessPolicy.Decide(
+                    StoreLicenseSignal.NotPurchased, false, true), days);
             }
             else
             {
-                AccessKind = ProAccessKind.Free;
-                IsProUser = false;
-                TrialDaysRemaining = 0;
+                SetAccess(ProAccessPolicy.Decide(
+                    StoreLicenseSignal.NotPurchased, false, false), 0);
             }
-
-            StatusChanged?.Invoke();
         }
 
         private static void EnsureTrialStarted()

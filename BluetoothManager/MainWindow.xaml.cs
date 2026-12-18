@@ -7,6 +7,7 @@ using Microsoft.UI.Xaml.Navigation;
 using Microsoft.Windows.ApplicationModel.Resources;
 using System;
 using WinRT.Interop;
+using BluetoothManager.Services;
 
 namespace BluetoothManager
 {
@@ -26,6 +27,7 @@ namespace BluetoothManager
             UpdateShellConnectionStatus();
             ApplyNavBadges();
             SetWindowIconAndTitle();
+            Closed += (_, _) => AppLog.MarkCleanExit();
 
             // Defer first navigation until Activated so XamlRoot / resources are ready
             // (avoids COMException on devices without Bluetooth during early dialog/resource access).

@@ -1,6 +1,5 @@
 using System;
-using Windows.Foundation.Collections;
-using Windows.Storage;
+using BluetoothManager.Services;
 
 namespace BluetoothManager
 {
@@ -29,7 +28,7 @@ namespace BluetoothManager
     /// <summary>Persisted user preferences (LocalSettings).</summary>
     public static class AppSettings
     {
-        private static IPropertySet Values => ApplicationData.Current.LocalSettings.Values;
+        private static LocalSettingsStore Values => LocalSettingsStore.Current;
 
         public static AppThemeMode Theme
         {
@@ -97,6 +96,16 @@ namespace BluetoothManager
         {
             get => GetInt("TrialReminderStage", 0);
             set => Values["TrialReminderStage"] = value;
+        }
+
+        /// <summary>
+        /// True only after Store positively confirmed an active PRO add-on on this device.
+        /// This is a last-known-good cache: transient Store failures must never revoke PRO.
+        /// </summary>
+        public static bool ProPurchaseConfirmed
+        {
+            get => GetBool("ProPurchaseConfirmed_v1", false);
+            set => Values["ProPurchaseConfirmed_v1"] = value;
         }
 
         public static string LastConnectedDeviceId

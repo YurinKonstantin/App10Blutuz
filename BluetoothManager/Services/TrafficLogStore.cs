@@ -106,27 +106,35 @@ namespace BluetoothManager.Services
 
         public async Task<bool> ExportAsync(bool csv)
         {
-            var picker = new FileSavePicker();
-            var hwnd = WindowNative.GetWindowHandle(App.MainWindow);
-            InitializeWithWindow.Initialize(picker, hwnd);
-
-            picker.SuggestedStartLocation = PickerLocationId.DocumentsLibrary;
-            if (csv)
+            try
             {
-                picker.FileTypeChoices.Add("CSV", new[] { ".csv" });
-                picker.SuggestedFileName = $"blueide-log-{DateTime.Now:yyyyMMdd-HHmmss}";
+                var picker = new FileSavePicker();
+                var hwnd = WindowNative.GetWindowHandle(App.MainWindow);
+                InitializeWithWindow.Initialize(picker, hwnd);
+
+                picker.SuggestedStartLocation = PickerLocationId.DocumentsLibrary;
+                if (csv)
+                {
+                    picker.FileTypeChoices.Add("CSV", new[] { ".csv" });
+                    picker.SuggestedFileName = $"blueide-log-{DateTime.Now:yyyyMMdd-HHmmss}";
+                }
+                else
+                {
+                    picker.FileTypeChoices.Add("Text", new[] { ".txt" });
+                    picker.SuggestedFileName = $"blueide-log-{DateTime.Now:yyyyMMdd-HHmmss}";
+                }
+
+                StorageFile? file = await picker.PickSaveFileAsync();
+                if (file == null) return false;
+
+                await FileIO.WriteTextAsync(file, csv ? ToCsv() : ToPlainText());
+                return true;
             }
-            else
+            catch (Exception ex)
             {
-                picker.FileTypeChoices.Add("Text", new[] { ".txt" });
-                picker.SuggestedFileName = $"blueide-log-{DateTime.Now:yyyyMMdd-HHmmss}";
+                AppLog.Error("Files", "TrafficLogStore.ExportAsync", ex);
+                return false;
             }
-
-            StorageFile? file = await picker.PickSaveFileAsync();
-            if (file == null) return false;
-
-            await FileIO.WriteTextAsync(file, csv ? ToCsv() : ToPlainText());
-            return true;
         }
     }
 }

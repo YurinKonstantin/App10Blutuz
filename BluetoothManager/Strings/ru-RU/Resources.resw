@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
   <!-- 
     Microsoft ResX Schema 
@@ -850,5 +850,27 @@
   </data>
   <data name="LicenseStatusFreeTrialAvailable" xml:space="preserve">
     <value>Лицензия: бесплатная (14-дневный пробный период PRO начнётся при первом открытии PRO-инструмента)</value>
+  </data>
+  <data name="LicenseStatusVerificationFallback" xml:space="preserve">
+    <value>Лицензия: не удалось проверить PRO. PRO остаётся доступным.</value>
+  </data>
+  <data name="LicenseRestoreUnavailable" xml:space="preserve">
+    <value>Не удалось проверить Microsoft Store. PRO остаётся доступным; попробуйте восстановить покупку позже.</value>
+  </data>
+  <data name="LicenseRestoreTrialOnly" xml:space="preserve">
+    <value>Сейчас активен пробный период PRO. Отдельная покупка PRO пока не подтверждена.</value>
+  </data>
+  <data name="BtnCreateDiagnostics.Content" xml:space="preserve">
+    <value>Создать диагностический отчёт</value>
+  </data>
+  <data name="DiagnosticReportCreatedTitle" xml:space="preserve">
+    <value>Диагностический отчёт создан</value>
+  </data>
+  <data name="DiagnosticReportCreatedMessage" xml:space="preserve">
+    <value>Проверьте содержимое перед отправкой. Отчёт сохранён:
+{0}</value>
+  </data>
+  <data name="DiagnosticReportFailed" xml:space="preserve">
+    <value>Не удалось создать диагностический отчёт.</value>
   </data>
 </root>

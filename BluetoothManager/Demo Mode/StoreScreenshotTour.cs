@@ -1,7 +1,6 @@
 using System;
 using System.Collections.Generic;
 using System.Threading.Tasks;
-using Windows.Globalization;
 
 namespace BluetoothManager.Demo_Mode
 {
@@ -31,7 +30,7 @@ namespace BluetoothManager.Demo_Mode
             IsRunning = true;
             TeachingTourHelper.SuppressTips = true;
             int saved = 0;
-            string previousLang = ApplicationLanguages.PrimaryLanguageOverride ?? "";
+            string previousLang = LocalizationHelper.CurrentLanguage;
 
             try
             {

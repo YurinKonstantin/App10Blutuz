@@ -8,6 +8,7 @@ using Windows.Devices.Bluetooth;
 using Windows.Devices.Bluetooth.Rfcomm;
 using Windows.Networking.Sockets;
 using Windows.Storage.Streams;
+using BluetoothManager.Services;
 
 namespace BluetoothManager.Services
 {
@@ -19,6 +20,8 @@ namespace BluetoothManager.Services
 
     public sealed class RfcommTerminalSession : IDisposable
     {
+        private readonly SemaphoreSlim _lifecycleGate = new(1, 1);
+        private readonly SemaphoreSlim _sendGate = new(1, 1);
         private BluetoothDevice? _device;
         private RfcommDeviceService? _service;
         private StreamSocket? _socket;
@@ -28,6 +31,7 @@ namespace BluetoothManager.Services
         private bool _disposed;
         private string? _deviceId;
         private int _serviceIndex;
+        private int _generation;
 
         public bool IsConnected => _socket != null && _writer != null;
         public string? ConnectedDeviceName => _device?.Name;
@@ -43,66 +47,133 @@ namespace BluetoothManager.Services
             var device = await BluetoothDevice.FromIdAsync(deviceId);
             if (device == null) return Array.Empty<RfcommServiceOption>();
 
-            var result = await device.GetRfcommServicesAsync(BluetoothCacheMode.Uncached);
-            var list = new List<RfcommServiceOption>();
-            int i = 0;
-            foreach (var svc in result.Services)
+            try
             {
-                string name = svc.ServiceId.AsString();
-                try
+                var result = await device.GetRfcommServicesAsync(BluetoothCacheMode.Uncached);
+                var list = new List<RfcommServiceOption>();
+                int i = 0;
+                foreach (var svc in result.Services)
                 {
-                    if (svc.ServiceId == RfcommServiceId.SerialPort)
-                        name = "Serial Port (SPP)";
+                    string name = svc.ServiceId.AsString();
+                    try
+                    {
+                        if (svc.ServiceId == RfcommServiceId.SerialPort)
+                            name = "Serial Port (SPP)";
+                    }
+                    catch { }
+
+                    list.Add(new RfcommServiceOption
+                    {
+                        DisplayName = $"[{i}] {name}",
+                        Service = svc
+                    });
+                    i++;
                 }
-                catch { }
 
-                list.Add(new RfcommServiceOption
-                {
-                    DisplayName = $"[{i}] {name}",
-                    Service = svc
-                });
-                i++;
+                return list;
             }
-
-            // Caller owns disposing BluetoothDevice if we keep services; dispose device after copying services refs
-            // Services are tied to device lifetime — keep device alive via connecting through ConnectAsync instead.
-            device.Dispose();
-            return list;
+            catch (Exception ex)
+            {
+                AppLog.Error("RFCOMM", "DiscoverServicesAsync", ex);
+                throw;
+            }
+            finally
+            {
+                device.Dispose();
+            }
         }
 
         public async Task ConnectAsync(string deviceId, int serviceIndex = 0)
         {
-            Disconnect(silent: true);
+            await _lifecycleGate.WaitAsync();
+            int generation = -1;
+            try
+            {
+                if (_disposed) throw new ObjectDisposedException(nameof(RfcommTerminalSession));
 
-            _device = await BluetoothDevice.FromIdAsync(deviceId)
-                ?? throw new InvalidOperationException("device_access");
+                // Invalidate and dispose any previous socket/listener before touching new state.
+                Disconnect(silent: true);
+                generation = Volatile.Read(ref _generation);
 
-            var rfcommServices = await _device.GetRfcommServicesAsync(BluetoothCacheMode.Uncached);
-            if (rfcommServices.Services.Count == 0)
-                throw new InvalidOperationException("no_spp");
+                var device = await BluetoothDevice.FromIdAsync(deviceId)
+                    ?? throw new InvalidOperationException("device_access");
+                if (generation != Volatile.Read(ref _generation))
+                {
+                    device.Dispose();
+                    throw new OperationCanceledException("Connection was superseded.");
+                }
+                _device = device;
 
-            if (serviceIndex < 0 || serviceIndex >= rfcommServices.Services.Count)
-                serviceIndex = 0;
+                var rfcommServices = await _device.GetRfcommServicesAsync(BluetoothCacheMode.Uncached);
+                if (generation != Volatile.Read(ref _generation))
+                    throw new OperationCanceledException("Connection was superseded.");
+                if (rfcommServices.Services.Count == 0)
+                    throw new InvalidOperationException("no_spp");
 
-            _serviceIndex = serviceIndex;
-            _service = rfcommServices.Services[serviceIndex];
-            _deviceId = deviceId;
+                if (serviceIndex < 0 || serviceIndex >= rfcommServices.Services.Count)
+                    serviceIndex = 0;
 
-            _socket = new StreamSocket();
-            await _socket.ConnectAsync(_service.ConnectionHostName, _service.ConnectionServiceName);
+                _serviceIndex = serviceIndex;
+                _service = rfcommServices.Services[serviceIndex];
+                _deviceId = deviceId;
 
-            _writer = new DataWriter(_socket.OutputStream);
-            _reader = new DataReader(_socket.InputStream) { InputStreamOptions = InputStreamOptions.Partial };
+                var socket = new StreamSocket();
+                await socket.ConnectAsync(_service.ConnectionHostName, _service.ConnectionServiceName);
+                if (generation != Volatile.Read(ref _generation))
+                {
+                    socket.Dispose();
+                    throw new OperationCanceledException("Connection was superseded.");
+                }
+                _socket = socket;
 
-            _listenCts = new CancellationTokenSource();
-            _ = ListenAsync(_listenCts.Token);
+                var writer = new DataWriter(socket.OutputStream);
+                var reader = new DataReader(socket.InputStream) { InputStreamOptions = InputStreamOptions.Partial };
+                if (generation != Volatile.Read(ref _generation))
+                {
+                    writer.Dispose();
+                    reader.Dispose();
+                    throw new OperationCanceledException("Connection was superseded.");
+                }
+                _writer = writer;
+                _reader = reader;
+
+                var cts = new CancellationTokenSource();
+                _listenCts = cts;
+                _ = ListenAsync(generation, reader, cts.Token);
+            }
+            catch (Exception ex)
+            {
+                if (generation == Volatile.Read(ref _generation))
+                    Disconnect(silent: true);
+                if (ex is not OperationCanceledException)
+                    AppLog.Error("RFCOMM", "ConnectAsync", ex);
+                throw;
+            }
+            finally
+            {
+                _lifecycleGate.Release();
+            }
         }
 
         public async Task SendAsync(byte[] data)
         {
-            if (_writer == null) throw new InvalidOperationException("not_connected");
-            _writer.WriteBytes(data);
-            await _writer.StoreAsync();
+            await _sendGate.WaitAsync();
+            try
+            {
+                var writer = _writer;
+                if (writer == null) throw new InvalidOperationException("not_connected");
+                writer.WriteBytes(data);
+                await writer.StoreAsync();
+            }
+            catch (Exception ex)
+            {
+                AppLog.Error("RFCOMM", "SendAsync", ex);
+                throw;
+            }
+            finally
+            {
+                _sendGate.Release();
+            }
         }
 
         public async Task SendTextAsync(string text, string lineEnding)
@@ -111,23 +182,28 @@ namespace BluetoothManager.Services
             await SendAsync(payload);
         }
 
-        private async Task ListenAsync(CancellationToken token)
+        private async Task ListenAsync(int generation, DataReader reader, CancellationToken token)
         {
             try
             {
-                while (!token.IsCancellationRequested && _reader != null)
+                while (!token.IsCancellationRequested && generation == Volatile.Read(ref _generation))
                 {
-                    uint bytesRead = await _reader.LoadAsync(1024).AsTask(token);
+                    uint bytesRead = await reader.LoadAsync(1024).AsTask(token);
                     if (bytesRead == 0) continue;
 
                     byte[] buffer = new byte[bytesRead];
-                    _reader.ReadBytes(buffer);
-                    DataReceived?.Invoke(buffer);
+                    reader.ReadBytes(buffer);
+                    if (generation == Volatile.Read(ref _generation) && !token.IsCancellationRequested)
+                        DataReceived?.Invoke(buffer);
                 }
             }
             catch (OperationCanceledException) { }
             catch (Exception ex)
             {
+                // A disposed reader from the previous session must never tear down the new one.
+                if (generation != Volatile.Read(ref _generation) || token.IsCancellationRequested)
+                    return;
+                AppLog.Error("RFCOMM", "ListenAsync", ex);
                 ConnectionLost?.Invoke(ex.Message);
                 Disconnect(silent: false);
             }
@@ -135,25 +211,34 @@ namespace BluetoothManager.Services
 
         public void Disconnect(bool silent = false)
         {
-            try { _listenCts?.Cancel(); } catch { }
-            _listenCts?.Dispose();
+            Interlocked.Increment(ref _generation);
+
+            var cts = _listenCts;
             _listenCts = null;
+            try { cts?.Cancel(); } catch { }
+            cts?.Dispose();
 
-            try { _writer?.DetachStream(); } catch { }
-            try { _reader?.DetachStream(); } catch { }
-            _writer?.Dispose();
+            var writer = _writer;
             _writer = null;
-            _reader?.Dispose();
+            try { writer?.DetachStream(); } catch { }
+            writer?.Dispose();
+
+            var reader = _reader;
             _reader = null;
+            try { reader?.DetachStream(); } catch { }
+            reader?.Dispose();
 
-            try { _socket?.Dispose(); } catch { }
+            var socket = _socket;
             _socket = null;
+            try { socket?.Dispose(); } catch { }
 
-            try { _service?.Dispose(); } catch { }
+            var service = _service;
             _service = null;
+            try { service?.Dispose(); } catch { }
 
-            try { _device?.Dispose(); } catch { }
+            var device = _device;
             _device = null;
+            try { device?.Dispose(); } catch { }
 
             if (!silent) Disconnected?.Invoke();
         }

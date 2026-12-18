@@ -943,17 +943,27 @@ namespace BluetoothManager
             if (tryReconnect && AppSettings.AutoReconnect && !string.IsNullOrEmpty(_pendingReconnectId))
             {
                 AppendTerminal(TrafficDirection.Info, _res.GetString("StatusReconnecting") ?? "Reconnecting...");
-                await Task.Delay(1500);
-                try
+                string? reconnectId = _pendingReconnectId;
+                int[] delaysMs = { 1500, 3000, 6000 };
+                for (int attempt = 0; attempt < delaysMs.Length; attempt++)
                 {
-                    await _session.ConnectAsync(_pendingReconnectId!, _session.SelectedServiceIndex);
-                    StatusTextBlock.Text = $"{_res.GetString("StatusConnectedTo")} {_session.ConnectedDeviceName}";
-                    UpdateConnectionUi(true);
-                    AppendTerminal(TrafficDirection.Info, StatusTextBlock.Text);
-                }
-                catch (Exception ex)
-                {
-                    AppendTerminal(TrafficDirection.Info, $"Reconnect failed: {ex.Message}");
+                    await Task.Delay(delaysMs[attempt]);
+                    if (!AppSettings.AutoReconnect || _pendingReconnectId != reconnectId)
+                        break;
+                    try
+                    {
+                        await _session.ConnectAsync(reconnectId!, _session.SelectedServiceIndex);
+                        StatusTextBlock.Text = $"{_res.GetString("StatusConnectedTo")} {_session.ConnectedDeviceName}";
+                        UpdateConnectionUi(true);
+                        AppendTerminal(TrafficDirection.Info, StatusTextBlock.Text);
+                        return;
+                    }
+                    catch (Exception ex)
+                    {
+                        AppLog.Error("RFCOMM", $"Reconnect attempt {attempt + 1}", ex);
+                        if (attempt == delaysMs.Length - 1)
+                            AppendTerminal(TrafficDirection.Info, $"Reconnect failed: {ex.Message}");
+                    }
                 }
             }
         }
@@ -970,9 +980,12 @@ namespace BluetoothManager
         }
 
         private async void SendButton_Click(object sender, RoutedEventArgs e)
+            => await SendCurrentInputAsync();
+
+        private async Task<bool> SendCurrentInputAsync()
         {
             string message = InputTextBox.Text;
-            if (string.IsNullOrWhiteSpace(message)) return;
+            if (string.IsNullOrWhiteSpace(message)) return false;
 
             try
             {
@@ -983,7 +996,7 @@ namespace BluetoothManager
                     if (!RfcommTerminalSession.TryParseHex(message, out payload))
                     {
                         AppendTerminal(TrafficDirection.Info, _res.GetString("ErrorInvalidHex") ?? "Invalid hex");
-                        return;
+                        return false;
                     }
                 }
                 else
@@ -996,16 +1009,19 @@ namespace BluetoothManager
                 else if (_server.IsRunning)
                     await _server.BroadcastAsync(asHex ? payload : System.Text.Encoding.UTF8.GetBytes(message + AppSettings.GetLineEndingString()));
                 else
-                    return;
+                    return false;
 
                 CommandPresetStore.PushHistory(message);
                 ReloadHistory();
                 AppendTerminal(TrafficDirection.Tx, message, payload.Length);
                 InputTextBox.Text = string.Empty;
+                return true;
             }
             catch (Exception ex)
             {
+                AppLog.Error("RFCOMM", "SendCurrentInputAsync", ex);
                 AppendTerminal(TrafficDirection.Info, $"{_res.GetString("LogSendError")}: {ex.Message}");
+                return false;
             }
         }
 
@@ -1213,13 +1229,31 @@ namespace BluetoothManager
                 return;
             }
 
-            foreach (var p in presets)
+            var macroButton = sender as Button;
+            if (macroButton != null) macroButton.IsEnabled = false;
+            try
             {
-                InputTextBox.Text = p.Payload;
-                HexToggle.IsOn = p.AsHex;
-                SendButton_Click(this, new RoutedEventArgs());
-                if (p.DelayMs > 0) await Task.Delay(p.DelayMs);
-                else await Task.Delay(200);
+                foreach (var p in presets)
+                {
+                    InputTextBox.Text = p.Payload;
+                    HexToggle.IsOn = p.AsHex;
+                    bool sent = await SendCurrentInputAsync();
+                    if (!sent)
+                    {
+                        AppLog.Error("Macros", "RunMacro step_failed", null, "A preset could not be sent; macro stopped.");
+                        break;
+                    }
+                    int delayMs = Math.Clamp(p.DelayMs > 0 ? p.DelayMs : 200, 0, 600_000);
+                    if (delayMs > 0) await Task.Delay(delayMs);
+                }
+            }
+            catch (Exception ex)
+            {
+                AppLog.Error("Macros", "RunMacro", ex);
+            }
+            finally
+            {
+                if (macroButton != null) macroButton.IsEnabled = true;
             }
         }
 
@@ -1391,8 +1425,6 @@ namespace BluetoothManager
             => ApplyDemoScene(step <= 1 ? "01-devices-terminal.png" : "02-ble-scan.png");
     }
 }
-
-
 
 
 

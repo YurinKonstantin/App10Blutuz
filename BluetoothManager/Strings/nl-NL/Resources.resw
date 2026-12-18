@@ -847,4 +847,26 @@
   <data name="LicenseStatusFreeTrialAvailable" xml:space="preserve">
     <value>Licentie: Gratis (14 dagen PRO-proefperiode start wanneer u een PRO-tool opent)</value>
   </data>
+  <data name="LicenseStatusVerificationFallback" xml:space="preserve">
+    <value>License: could not verify PRO. PRO remains available.</value>
+  </data>
+  <data name="LicenseRestoreUnavailable" xml:space="preserve">
+    <value>Microsoft Store could not be checked right now. PRO remains available; please try restoring again later.</value>
+  </data>
+  <data name="LicenseRestoreTrialOnly" xml:space="preserve">
+    <value>The PRO trial is active. A separate PRO purchase has not been confirmed yet.</value>
+  </data>
+  <data name="BtnCreateDiagnostics.Content" xml:space="preserve">
+    <value>Create diagnostic report</value>
+  </data>
+  <data name="DiagnosticReportCreatedTitle" xml:space="preserve">
+    <value>Diagnostic report created</value>
+  </data>
+  <data name="DiagnosticReportCreatedMessage" xml:space="preserve">
+    <value>Review the report before sharing it. It was saved to:
+{0}</value>
+  </data>
+  <data name="DiagnosticReportFailed" xml:space="preserve">
+    <value>Could not create the diagnostic report.</value>
+  </data>
 </root>

@@ -4,6 +4,7 @@ using System.Threading.Tasks;
 using Windows.Devices.Bluetooth.Rfcomm;
 using Windows.Networking.Sockets;
 using Windows.Storage.Streams;
+using System.Threading;
 
 namespace BluetoothManager.Services
 {
@@ -13,6 +14,7 @@ namespace BluetoothManager.Services
         public required StreamSocket Socket { get; init; }
         public DataWriter? Writer { get; set; }
         public DataReader? Reader { get; set; }
+        public SemaphoreSlim SendGate { get; } = new(1, 1);
     }
 
     /// <summary>RFCOMM SPP echo server with multi-client support.</summary>
@@ -39,18 +41,31 @@ namespace BluetoothManager.Services
         public async Task StartAsync()
         {
             if (_running) return;
+            try
+            {
+                _provider = await RfcommServiceProvider.CreateAsync(RfcommServiceId.SerialPort);
+                _listener = new StreamSocketListener();
+                _listener.ConnectionReceived += OnConnectionReceived;
 
-            _provider = await RfcommServiceProvider.CreateAsync(RfcommServiceId.SerialPort);
-            _listener = new StreamSocketListener();
-            _listener.ConnectionReceived += OnConnectionReceived;
+                await _listener.BindServiceNameAsync(
+                    _provider.ServiceId.AsString(),
+                    SocketProtectionLevel.BluetoothEncryptionAllowNullAuthentication);
 
-            await _listener.BindServiceNameAsync(
-                _provider.ServiceId.AsString(),
-                SocketProtectionLevel.BluetoothEncryptionAllowNullAuthentication);
-
-            _provider.StartAdvertising(_listener);
-            _running = true;
-            StatusChanged?.Invoke("listening");
+                _provider.StartAdvertising(_listener);
+                _running = true;
+                StatusChanged?.Invoke("listening");
+            }
+            catch (Exception ex)
+            {
+                AppLog.Error("RFCOMM", "Server.StartAsync", ex);
+                _running = false;
+                try { if (_listener != null) _listener.ConnectionReceived -= OnConnectionReceived; } catch { }
+                try { _provider?.StopAdvertising(); } catch { }
+                try { _listener?.Dispose(); } catch { }
+                _listener = null;
+                _provider = null;
+                throw;
+            }
         }
 
         private async void OnConnectionReceived(StreamSocketListener sender, StreamSocketListenerConnectionReceivedEventArgs args)
@@ -79,20 +94,21 @@ namespace BluetoothManager.Services
                     client.Reader.ReadBytes(buffer);
                     DataReceived?.Invoke(clientId, buffer);
 
-                    // Echo
+                    // Byte-transparent echo: binary protocols must receive exactly what they sent.
                     try
                     {
-                        string text = RfcommTerminalSession.FormatIncomingBytes(buffer);
-                        client.Writer?.WriteString($"ECHO: {text}");
-                        if (client.Writer != null)
-                            await client.Writer.StoreAsync();
+                        await SendToClientAsync(client, buffer);
                     }
-                    catch { }
+                    catch (Exception ex)
+                    {
+                        if (_running) AppLog.Error("RFCOMM", "Server.Echo", ex);
+                    }
                 }
             }
-            catch
+            catch (Exception ex)
             {
                 // connection closed
+                if (_running) AppLog.Error("RFCOMM", "Server.ClientLoop", ex);
             }
             finally
             {
@@ -112,13 +128,28 @@ namespace BluetoothManager.Services
 
             foreach (var client in snapshot)
             {
-                try
-                {
-                    if (client.Writer == null) continue;
-                    client.Writer.WriteBytes(payload);
-                    await client.Writer.StoreAsync();
-                }
-                catch { }
+                await SendToClientAsync(client, payload);
+            }
+        }
+
+        private static async Task SendToClientAsync(RfcommServerClient client, byte[] payload)
+        {
+            await client.SendGate.WaitAsync();
+            try
+            {
+                var writer = client.Writer;
+                if (writer == null) return;
+                writer.WriteBytes(payload);
+                await writer.StoreAsync();
+            }
+            catch (Exception ex)
+            {
+                AppLog.Error("RFCOMM", "Server.Send", ex);
+                throw;
+            }
+            finally
+            {
+                client.SendGate.Release();
             }
         }
 

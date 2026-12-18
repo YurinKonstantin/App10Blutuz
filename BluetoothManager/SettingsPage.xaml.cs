@@ -35,6 +35,7 @@ namespace BluetoothManager
             UpdateLicenseUi();
             RefreshLicenseButton.Content = ResHelper.Get(_res, "BtnRefreshLicense", "Restore purchases");
             PrivacyPolicyButton.Content = ResHelper.Get(_res, "BtnPrivacyPolicy", "Privacy policy");
+            CreateDiagnosticsButton.Content = ResHelper.Get(_res, "BtnCreateDiagnostics", "Create diagnostic report");
             InitStoreScreenshotPanel();
         }
 
@@ -146,12 +147,16 @@ namespace BluetoothManager
                 ProAccessKind.Trial => string.Format(
                     ResHelper.Get(_res, "LicenseStatusTrial", "License: PRO trial ({0} day(s) left)"),
                     LicenseManager.TrialDaysRemaining),
+                ProAccessKind.ErrorFallback =>
+                    ResHelper.Get(_res, "LicenseStatusVerificationFallback",
+                        "License: could not verify PRO. PRO remains available."),
                 _ when LicenseManager.IsTrialExpired =>
                     ResHelper.Get(_res, "LicenseStatusFree", "License: Free (trial ended)"),
                 _ => ResHelper.Get(_res, "LicenseStatusFreeTrialAvailable",
                     "License: Free (14-day PRO trial starts when you open a PRO tool)")
             };
-            BuyProSettingsButton.Visibility = LicenseManager.AccessKind == ProAccessKind.Purchased
+            BuyProSettingsButton.Visibility =
+                LicenseManager.AccessKind is ProAccessKind.Purchased or ProAccessKind.ErrorFallback
                 ? Visibility.Collapsed
                 : Visibility.Visible;
             if (BuyProSettingsButton.Content == null)
@@ -176,9 +181,20 @@ namespace BluetoothManager
             await LicenseManager.CheckLicenseAsync();
             UpdateLicenseUi();
 
-            string content = LicenseManager.IsProUser
-                ? ResHelper.Get(_res, "LicenseRestoreFound", "Your BlueIDE PRO purchase is active on this device.")
-                : ResHelper.Get(_res, "LicenseRestoreNotFound", "No active BlueIDE PRO purchase was found for this Microsoft account on this device.");
+            string content = LicenseManager.AccessKind switch
+            {
+                ProAccessKind.Purchased =>
+                    ResHelper.Get(_res, "LicenseRestoreFound", "Your BlueIDE PRO purchase is active on this device."),
+                ProAccessKind.ErrorFallback =>
+                    ResHelper.Get(_res, "LicenseRestoreUnavailable",
+                        "Microsoft Store could not be checked right now. PRO remains available; please try restoring again later."),
+                ProAccessKind.Trial =>
+                    ResHelper.Get(_res, "LicenseRestoreTrialOnly",
+                        "The PRO trial is active. A separate PRO purchase has not been confirmed yet."),
+                _ =>
+                    ResHelper.Get(_res, "LicenseRestoreNotFound",
+                        "No active BlueIDE PRO purchase was found for this Microsoft account on this device.")
+            };
 
             await DialogHelper.ShowAsync(
                 ResHelper.Get(_res, "LicenseRestoreTitle", "Restore purchases"),
@@ -258,14 +274,35 @@ namespace BluetoothManager
 
         private async void PrivacyPolicy_Click(object sender, RoutedEventArgs e)
         {
-            var uri = new Uri("https://apps.microsoft.com/detail/9N5H75QWBHLL");
+            var uri = new Uri("https://bludevice.blogspot.com/p/blog-page.html");
             bool launched = await Launcher.LaunchUriAsync(uri);
             if (!launched)
             {
                 await DialogHelper.ShowAsync(
                     ResHelper.Get(_res, "PrivacyPolicyTitle", "Privacy policy"),
-                    ResHelper.Get(_res, "PrivacyPolicyStoreFallback",
-                        "Open the BlueIDE Microsoft Store page and add your public privacy policy URL in Partner Center before the next submission."));
+                    ResHelper.Get(_res, "PrivacyPolicyOpenError",
+                        "Could not open the privacy policy. Visit https://bludevice.blogspot.com/p/blog-page.html"));
+            }
+        }
+
+        private async void CreateDiagnostics_Click(object sender, RoutedEventArgs e)
+        {
+            try
+            {
+                string path = AppLog.CreateSupportPackage();
+                await DialogHelper.ShowAsync(
+                    ResHelper.Get(_res, "DiagnosticReportCreatedTitle", "Diagnostic report created"),
+                    string.Format(
+                        ResHelper.Get(_res, "DiagnosticReportCreatedMessage",
+                            "Review the report before sharing it. It was saved to:\n{0}"),
+                        path));
+            }
+            catch (Exception ex)
+            {
+                AppLog.Error("Diagnostics", "CreateSupportPackage", ex);
+                await DialogHelper.ShowAsync(
+                    ResHelper.Get(_res, "DiagnosticReportCreatedTitle", "Diagnostic report"),
+                    ResHelper.Get(_res, "DiagnosticReportFailed", "Could not create the diagnostic report."));
             }
         }
 
