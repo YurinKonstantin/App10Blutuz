@@ -530,6 +530,7 @@ namespace BluetoothManager
                         BluetoothType = "BLE",
                         MacAddress = mac,
                         RawBluetoothAddress = hit.BluetoothAddress,
+                        BleAddressType = hit.AddressType,
                         Type = ResHelper.Get(_res, "StatusAvailable", "Available"),
                         IsPaired = false,
                         Rssi = hit.Rssi,
@@ -1425,7 +1426,6 @@ namespace BluetoothManager
             => ApplyDemoScene(step <= 1 ? "01-devices-terminal.png" : "02-ble-scan.png");
     }
 }
-
 
 
 

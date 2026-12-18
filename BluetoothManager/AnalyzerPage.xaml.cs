@@ -1,8 +1,10 @@
 using System;
 using System.Collections.Generic;
 using System.Collections.ObjectModel;
+using System.Globalization;
 using System.Linq;
 using System.Text;
+using System.Text.RegularExpressions;
 using System.Threading;
 using System.Threading.Tasks;
 using BluetoothManager.Services;
@@ -11,8 +13,8 @@ using Microsoft.UI.Xaml.Controls;
 using Microsoft.UI.Xaml.Navigation;
 using Microsoft.Windows.ApplicationModel.Resources;
 using Windows.Devices.Bluetooth;
-using Windows.Devices.Bluetooth.Advertisement;
 using Windows.Devices.Bluetooth.GenericAttributeProfile;
+using Windows.Devices.Enumeration;
 using Windows.Foundation;
 using Windows.Storage.Streams;
 
@@ -31,17 +33,18 @@ namespace BluetoothManager
         private CancellationTokenSource? _gattCts;
         private CancellationTokenSource? _scriptCts;
         private int _gattOpId;
-        private BluetoothLEAdvertisementWatcher? _bleAdvWatcher;
-        private readonly HashSet<string> _detectedMacs = new();
-        private readonly object _macLock = new();
+        private readonly DeviceWatcherService _watcher = new();
         private BleCharacteristicModel? _selectedChar;
         private readonly List<BleCharacteristicModel> _allCharacteristics = new();
         private bool _initialLoadDone;
+        private bool _isLoadingGatt;
 
         public AnalyzerPage()
         {
             InitializeComponent();
             BleDeviceListView.ItemsSource = BleDevices;
+            _watcher.DeviceAdded += OnWatcherDeviceAdded;
+            _watcher.BleAdvertisementReceived += OnWatcherAdvertisement;
             BleDevicesHeader.Text = ResHelper.Get(_res, "BleDevicesHeader", "BLE Devices");
             AnalyzerHeader.Text = ResHelper.Get(_res, "AnalyzerHeader", "GATT Services");
             CharacteristicsHeader.Text = ResHelper.Get(_res, "CharacteristicsHeader", "Characteristics");
@@ -185,88 +188,220 @@ namespace BluetoothManager
             return true;
         }
 
-        private async void ScanBleButton_Click(object sender, RoutedEventArgs e)
+        private void ScanBleButton_Click(object sender, RoutedEventArgs e)
         {
+            if (_watcher.IsRunning)
+            {
+                StopBleScan();
+                return;
+            }
+
+            // A new scan starts clean: release GATT objects from the previous selection.
+            _gattCts?.Cancel();
+            UnsubscribeAll();
+            DisposeGattServices();
+            _currentBleDevice?.Dispose();
+            _currentBleDevice = null;
+
             BleDevices.Clear();
             _allBle.Clear();
             BleServices.Clear();
             GattTree.RootNodes.Clear();
-            _detectedMacs.Clear();
             _allCharacteristics.Clear();
-
-            ScanBleButton.IsEnabled = false;
-            AnalyzerProgress.IsActive = true;
+            ClearSelectionUi();
 
             try
             {
-                _bleAdvWatcher = new BluetoothLEAdvertisementWatcher { ScanningMode = BluetoothLEScanningMode.Active };
-                _bleAdvWatcher.Received += BleAdvWatcher_Received;
-                _bleAdvWatcher.Start();
-                await Task.Delay(4000);
-                _bleAdvWatcher.Stop();
-                _bleAdvWatcher.Received -= BleAdvWatcher_Received;
+                _watcher.Start();
+                ScanBleButton.Content = ResHelper.Get(_res, "ScanButtonStop", "Stop");
+                AnalyzerProgress.IsActive = true;
             }
             catch (Exception ex)
             {
                 AppLog.Error("BLE", "ScanBleButton_Click", ex);
-                await DialogHelper.ShowAsync(ResHelper.Get(_res, "ErrorBleScanTitle"), ex.Message);
+                StopBleScan();
+                _ = DialogHelper.ShowAsync(ResHelper.Get(_res, "ErrorBleScanTitle"), ex.Message);
             }
-            finally
-            {
-                ScanBleButton.IsEnabled = true;
-                AnalyzerProgress.IsActive = false;
-                ApplyBleFilter();
-                UpdateAnalyzerEmptyStates();
-            }
+
+            UpdateAnalyzerEmptyStates();
         }
 
-        private void BleAdvWatcher_Received(BluetoothLEAdvertisementWatcher sender, BluetoothLEAdvertisementReceivedEventArgs args)
+        private void StopBleScan()
         {
-            byte[] macBytes = BitConverter.GetBytes(args.BluetoothAddress);
-            string macAddress = string.Join(":", macBytes.Take(6).Reverse().Select(b => b.ToString("X2")));
-            string localName = args.Advertisement.LocalName;
-            string deviceDisplayName = !string.IsNullOrEmpty(localName)
-                ? localName
-                : $"{ResHelper.Get(_res, "UnknownDeviceLabel", "[Unknown]")} ({macAddress})";
+            try { _watcher.Stop(unsubscribe: false); } catch { }
+            ScanBleButton.Content = ResHelper.Get(_res, "BtnScanBle.Content", "Find BLE Devices");
+            if (!_isLoadingGatt)
+                AnalyzerProgress.IsActive = false;
+        }
 
-            lock (_macLock)
-            {
-                if (!_detectedMacs.Add(macAddress))
-                {
-                    // update RSSI on existing
-                    DispatcherQueue.TryEnqueue(() =>
-                    {
-                        var existing = _allBle.FirstOrDefault(d => d.MacAddress == macAddress);
-                        if (existing != null)
-                        {
-                            existing.Rssi = args.RawSignalStrengthInDBm;
-                            existing.LastSeen = DateTimeOffset.Now;
-                            if (!string.IsNullOrWhiteSpace(localName))
-                                existing.Name = localName;
-                        }
-                    });
-                    return;
-                }
-            }
-
-            ulong rawAddress = args.BluetoothAddress;
-            short rssi = args.RawSignalStrengthInDBm;
+        private void OnWatcherDeviceAdded(DeviceInformation device)
+        {
             DispatcherQueue.TryEnqueue(() =>
             {
-                var model = new BluetoothDeviceModel
-                {
-                    Name = deviceDisplayName,
-                    BluetoothType = "BLE",
-                    MacAddress = macAddress,
-                    RawBluetoothAddress = rawAddress,
-                    CanConnect = false,
-                    Rssi = rssi
-                };
-                _allBle.Add(model);
-                if (PassesBleFilter(model))
-                    BleDevices.Add(model);
-                UpdateAnalyzerEmptyStates();
+                try { AddOrUpdateWatcherDevice(device); }
+                catch (Exception ex) { AppLog.Error("BLE", "Analyzer.AddDevice", ex); }
             });
+        }
+
+        private void OnWatcherAdvertisement(BleAdvertisementHit hit)
+        {
+            DispatcherQueue.TryEnqueue(() =>
+            {
+                try { MergeAdvertisement(hit); }
+                catch (Exception ex) { AppLog.Error("BLE", "Analyzer.Advertisement", ex); }
+            });
+        }
+
+        private void AddOrUpdateWatcherDevice(DeviceInformation device)
+        {
+            if (string.IsNullOrEmpty(device.Id)) return;
+
+            // The analyzer lists BLE endpoints only: Classic devices do not expose GATT.
+            string idLower = device.Id.ToLowerInvariant();
+            if (!idLower.Contains("bluetoothle") && !idLower.Contains("{bb7bb05e")) return;
+
+            string mac = "";
+            if (device.Properties.TryGetValue("System.Devices.Aep.DeviceAddress", out var macObj) && macObj != null)
+                mac = NormalizeMac(macObj.ToString() ?? "");
+            if (string.IsNullOrEmpty(mac))
+                mac = TryExtractMacFromId(device.Id);
+
+            var existing = _allBle.FirstOrDefault(d => d.Id == device.Id);
+            if (existing == null && !string.IsNullOrEmpty(mac))
+                existing = _allBle.FirstOrDefault(d => NormalizeMac(d.MacAddress) == mac);
+
+            bool isPaired = false;
+            try { isPaired = device.Pairing.IsPaired; } catch { }
+
+            int? rssi = null;
+            if (device.Properties.TryGetValue("System.Devices.Aep.SignalStrength", out var rssiObj) && rssiObj != null)
+            {
+                try { rssi = Convert.ToInt32(rssiObj); } catch { }
+            }
+
+            if (existing != null)
+            {
+                bool nameChanged = false;
+                if (existing.Id.StartsWith("ble-adv:", StringComparison.Ordinal))
+                {
+                    existing.Id = device.Id;
+                    if (string.IsNullOrEmpty(existing.MacAddress) && !string.IsNullOrEmpty(mac))
+                        existing.MacAddress = mac;
+                    ulong? rawAddress = TryParseMac(mac);
+                    if (existing.RawBluetoothAddress == 0 && rawAddress.HasValue)
+                        existing.RawBluetoothAddress = rawAddress.Value;
+                }
+
+                if (!string.IsNullOrWhiteSpace(device.Name) &&
+                    existing.Name.StartsWith("[", StringComparison.Ordinal) &&
+                    !string.Equals(existing.Name, device.Name, StringComparison.Ordinal))
+                {
+                    existing.Name = device.Name;
+                    nameChanged = true;
+                }
+
+                if (rssi.HasValue) existing.Rssi = rssi.Value;
+                existing.IsPaired = isPaired;
+                existing.LastSeen = DateTimeOffset.Now;
+                if (nameChanged) UpdateBleDeviceVisibility(existing);
+                return;
+            }
+
+            string unknown = ResHelper.Get(_res, "UnknownDeviceLabel", "[Unknown Device]");
+            var model = new BluetoothDeviceModel
+            {
+                Id = device.Id,
+                Name = string.IsNullOrWhiteSpace(device.Name) ? unknown : device.Name,
+                BluetoothType = "BLE",
+                MacAddress = mac,
+                RawBluetoothAddress = TryParseMac(mac) ?? 0,
+                IsPaired = isPaired,
+                Rssi = rssi,
+                LastSeen = DateTimeOffset.Now
+            };
+            _allBle.Add(model);
+            UpdateBleDeviceVisibility(model);
+        }
+
+        private void MergeAdvertisement(BleAdvertisementHit hit)
+        {
+            string mac = NormalizeMac(hit.MacAddress);
+            if (string.IsNullOrEmpty(mac)) return;
+
+            var existing = _allBle.FirstOrDefault(d => NormalizeMac(d.MacAddress) == mac);
+            if (existing != null)
+            {
+                existing.Rssi = hit.Rssi;
+                existing.LastSeen = DateTimeOffset.Now;
+                existing.RawBluetoothAddress = hit.BluetoothAddress;
+                existing.BleAddressType = hit.AddressType;
+
+                if (!string.IsNullOrWhiteSpace(hit.LocalName) &&
+                    existing.Name.StartsWith("[", StringComparison.Ordinal) &&
+                    !string.Equals(existing.Name, hit.LocalName, StringComparison.Ordinal))
+                {
+                    existing.Name = hit.LocalName;
+                    UpdateBleDeviceVisibility(existing);
+                }
+                return;
+            }
+
+            string unknown = ResHelper.Get(_res, "UnknownDeviceLabel", "[Unknown Device]");
+            var model = new BluetoothDeviceModel
+            {
+                Id = $"ble-adv:{mac}",
+                Name = string.IsNullOrWhiteSpace(hit.LocalName) ? unknown : hit.LocalName,
+                BluetoothType = "BLE",
+                MacAddress = mac,
+                RawBluetoothAddress = hit.BluetoothAddress,
+                BleAddressType = hit.AddressType,
+                Rssi = hit.Rssi,
+                LastSeen = DateTimeOffset.Now
+            };
+            _allBle.Add(model);
+            UpdateBleDeviceVisibility(model);
+        }
+
+        private void UpdateBleDeviceVisibility(BluetoothDeviceModel device)
+        {
+            bool passes = PassesBleFilter(device);
+            bool shown = BleDevices.Contains(device);
+            if (passes && !shown)
+                BleDevices.Add(device);
+            else if (!passes && shown)
+                BleDevices.Remove(device);
+            UpdateAnalyzerEmptyStates();
+        }
+
+        private static string NormalizeMac(string mac)
+        {
+            if (string.IsNullOrWhiteSpace(mac)) return "";
+            string hex = mac.Replace("-", "").Replace(":", "").Replace(".", "").Trim().ToUpperInvariant();
+            if (hex.Length != 12 || hex.Any(c => c is < '0' or > '9' and (< 'A' or > 'F')))
+                return mac.Replace("-", ":").Trim().ToUpperInvariant();
+            return string.Join(":", Enumerable.Range(0, 6).Select(i => hex.Substring(i * 2, 2)));
+        }
+
+        private static string TryExtractMacFromId(string id)
+        {
+            if (string.IsNullOrEmpty(id)) return "";
+            var match = Regex.Match(id, @"([0-9A-Fa-f]{2}[:\-]){5}[0-9A-Fa-f]{2}");
+            return match.Success ? NormalizeMac(match.Value) : "";
+        }
+
+        private static ulong? TryParseMac(string mac)
+        {
+            string[] parts = NormalizeMac(mac).Split(':');
+            if (parts.Length != 6) return null;
+            ulong value = 0;
+            foreach (string part in parts)
+            {
+                if (part.Length != 2 ||
+                    !byte.TryParse(part, NumberStyles.HexNumber, CultureInfo.InvariantCulture, out byte b))
+                    return null;
+                value = (value << 8) | b;
+            }
+            return value;
         }
 
         private void FilterBox_TextChanged(object sender, TextChangedEventArgs e) => ApplyBleFilter();
@@ -281,16 +416,18 @@ namespace BluetoothManager
 
         private void ApplyBleFilter()
         {
-            string? selectedMac = (BleDeviceListView.SelectedItem as BluetoothDeviceModel)?.MacAddress;
-            BleDevices.Clear();
-            foreach (var d in _allBle)
+            for (int i = BleDevices.Count - 1; i >= 0; i--)
             {
-                if (PassesBleFilter(d))
-                    BleDevices.Add(d);
+                var device = BleDevices[i];
+                if (!_allBle.Contains(device) || !PassesBleFilter(device))
+                    BleDevices.RemoveAt(i);
             }
 
-            if (selectedMac != null)
-                BleDeviceListView.SelectedItem = BleDevices.FirstOrDefault(d => d.MacAddress == selectedMac);
+            foreach (var d in _allBle)
+            {
+                if (PassesBleFilter(d) && !BleDevices.Contains(d))
+                    BleDevices.Add(d);
+            }
 
             UpdateAnalyzerEmptyStates();
         }
@@ -318,7 +455,10 @@ namespace BluetoothManager
         private async void BleDeviceListView_SelectionChanged(object sender, SelectionChangedEventArgs e)
         {
             if (BleDeviceListView.SelectedItem is not BluetoothDeviceModel selectedDevice) return;
-            if (selectedDevice.RawBluetoothAddress == 0) return;
+            if (selectedDevice.RawBluetoothAddress == 0 && string.IsNullOrEmpty(selectedDevice.Id)) return;
+
+            if (_watcher.IsRunning)
+                StopBleScan();
 
             _gattCts?.Cancel();
             _gattCts?.Dispose();
@@ -331,6 +471,7 @@ namespace BluetoothManager
 
             BleDeviceListView.IsEnabled = false;
             ScanBleButton.IsEnabled = false;
+            _isLoadingGatt = true;
             AnalyzerProgress.IsActive = true;
 
             _gattCts = new CancellationTokenSource();
@@ -340,16 +481,22 @@ namespace BluetoothManager
             try
             {
                 _currentBleDevice?.Dispose();
-                _currentBleDevice = await BluetoothLEDevice.FromBluetoothAddressAsync(selectedDevice.RawBluetoothAddress);
-                if (opId != _gattOpId || token.IsCancellationRequested) return;
+                _currentBleDevice = null;
+                var bleDevice = await OpenBleDeviceAsync(selectedDevice, token);
+                if (opId != _gattOpId || token.IsCancellationRequested)
+                {
+                    bleDevice?.Dispose();
+                    return;
+                }
 
+                _currentBleDevice = bleDevice;
                 if (_currentBleDevice == null)
                 {
                     await DialogHelper.ShowAsync(ResHelper.Get(_res, "ErrorConnBleTitle"), ResHelper.Get(_res, "ErrorNoBleDevice"));
                     return;
                 }
 
-                var servicesResult = await _currentBleDevice.GetGattServicesAsync(BluetoothCacheMode.Uncached);
+                var servicesResult = await GetGattServicesWithFallbackAsync(_currentBleDevice);
                 if (opId != _gattOpId || token.IsCancellationRequested) return;
 
                 if (servicesResult.Status != GattCommunicationStatus.Success)
@@ -374,7 +521,8 @@ namespace BluetoothManager
 
                     try
                     {
-                        var charsResult = await service.GetCharacteristicsAsync(BluetoothCacheMode.Uncached);
+                        var charsResult = await GetCharacteristicsWithFallbackAsync(service);
+                        if (opId != _gattOpId || token.IsCancellationRequested) return;
                         if (charsResult.Status != GattCommunicationStatus.Success) continue;
 
                         foreach (var ch in charsResult.Characteristics)
@@ -402,7 +550,10 @@ namespace BluetoothManager
                             }
                         }
                     }
-                    catch { }
+                    catch (Exception ex)
+                    {
+                        AppLog.Error("BLE", "Analyzer.GetCharacteristics", ex);
+                    }
                 }
 
                 _traffic.Append(TrafficDirection.Info, $"Connected GATT: {selectedDevice.Name}");
@@ -411,6 +562,7 @@ namespace BluetoothManager
             catch (OperationCanceledException) { }
             catch (Exception ex)
             {
+                AppLog.Error("BLE", "Analyzer.SelectDevice", ex);
                 if (opId == _gattOpId)
                     await DialogHelper.ShowAsync(ResHelper.Get(_res, "ErrorConnBleTitle"), ex.Message);
             }
@@ -418,12 +570,64 @@ namespace BluetoothManager
             {
                 if (opId == _gattOpId)
                 {
+                    _isLoadingGatt = false;
                     BleDeviceListView.IsEnabled = true;
                     ScanBleButton.IsEnabled = true;
-                    AnalyzerProgress.IsActive = false;
+                    AnalyzerProgress.IsActive = _watcher.IsRunning;
                     UpdateAnalyzerEmptyStates();
                 }
             }
+        }
+
+        private static async Task<BluetoothLEDevice?> OpenBleDeviceAsync(BluetoothDeviceModel device, CancellationToken token)
+        {
+            BluetoothLEDevice? opened = null;
+            if (!string.IsNullOrEmpty(device.Id) && !device.Id.StartsWith("ble-adv:", StringComparison.Ordinal))
+            {
+                try { opened = await BluetoothLEDevice.FromIdAsync(device.Id); }
+                catch (Exception ex) { AppLog.Error("BLE", "Analyzer.FromIdAsync", ex); }
+                if (token.IsCancellationRequested)
+                {
+                    opened?.Dispose();
+                    return null;
+                }
+            }
+
+            if (opened == null && device.RawBluetoothAddress != 0)
+            {
+                opened = await BluetoothLEDevice.FromBluetoothAddressAsync(device.RawBluetoothAddress, device.BleAddressType);
+                if (token.IsCancellationRequested)
+                {
+                    opened?.Dispose();
+                    return null;
+                }
+            }
+
+            return opened;
+        }
+
+        private static async Task<GattDeviceServicesResult> GetGattServicesWithFallbackAsync(BluetoothLEDevice device)
+        {
+            var result = await device.GetGattServicesAsync(BluetoothCacheMode.Uncached);
+            if (result.Status == GattCommunicationStatus.Success) return result;
+
+            var cached = await device.GetGattServicesAsync(BluetoothCacheMode.Cached);
+            if (cached.Status == GattCommunicationStatus.Success && cached.Services.Count > 0) return cached;
+
+            AppLog.Info("BLE", "Analyzer.GetGattServices", $"uncached={result.Status}; cached={cached.Status}");
+            return result;
+        }
+
+        private static async Task<GattCharacteristicsResult> GetCharacteristicsWithFallbackAsync(GattDeviceService service)
+        {
+            var result = await service.GetCharacteristicsAsync(BluetoothCacheMode.Uncached);
+            if (result.Status == GattCommunicationStatus.Success) return result;
+
+            var cached = await service.GetCharacteristicsAsync(BluetoothCacheMode.Cached);
+            if (cached.Status == GattCommunicationStatus.Success && cached.Characteristics.Count > 0) return cached;
+
+            AppLog.Info("BLE", "Analyzer.GetCharacteristics", $"uncached={result.Status}; cached={cached.Status}");
+            return result;
         }
 
         private static BleCharacteristicModel CreateCharModel(GattCharacteristic ch)
@@ -785,15 +989,8 @@ namespace BluetoothManager
 
         protected override void OnNavigatedFrom(NavigationEventArgs e)
         {
-            // Pause advertisement scan; keep GATT connection while page is cached.
-            if (_bleAdvWatcher != null)
-            {
-                try { _bleAdvWatcher.Stop(); } catch { }
-                _bleAdvWatcher.Received -= BleAdvWatcher_Received;
-                _bleAdvWatcher = null;
-                ScanBleButton.IsEnabled = true;
-                AnalyzerProgress.IsActive = false;
-            }
+            // Pause discovery; keep GATT connection while the page is cached.
+            StopBleScan();
             _scriptCts?.Cancel();
             base.OnNavigatedFrom(e);
         }

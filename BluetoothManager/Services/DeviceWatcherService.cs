@@ -13,6 +13,7 @@ namespace BluetoothManager.Services
         public required string LocalName { get; init; }
         public short Rssi { get; init; }
         public ulong BluetoothAddress { get; init; }
+        public BluetoothAddressType AddressType { get; init; }
     }
 
     /// <summary>
@@ -241,12 +242,18 @@ namespace BluetoothManager.Services
 
         private void OnLeReceived(BluetoothLEAdvertisementWatcher sender, BluetoothLEAdvertisementReceivedEventArgs args)
         {
+            // The address type property is available from Windows 10 version 2004 (19041).
+            BluetoothAddressType addressType = BluetoothAddressType.Public;
+            if (OperatingSystem.IsWindowsVersionAtLeast(10, 0, 19041))
+                addressType = args.BluetoothAddressType;
+
             BleAdvertisementReceived?.Invoke(new BleAdvertisementHit
             {
                 MacAddress = FormatMac(args.BluetoothAddress),
                 LocalName = args.Advertisement.LocalName ?? "",
                 Rssi = args.RawSignalStrengthInDBm,
-                BluetoothAddress = args.BluetoothAddress
+                BluetoothAddress = args.BluetoothAddress,
+                AddressType = addressType
             });
         }
 

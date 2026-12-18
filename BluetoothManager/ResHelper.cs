@@ -6,6 +6,8 @@ namespace BluetoothManager
     /// <summary>Safe resource lookup — ResourceLoader.GetString throws COMException when a key is missing.</summary>
     public static class ResHelper
     {
+        private static readonly Lazy<ResourceMap?> Map = new(CreateMap);
+
         public static string Get(string key, string fallback = "")
         {
             var loader = App.ResLoader ?? new ResourceLoader();
@@ -33,7 +35,24 @@ namespace BluetoothManager
         {
             try
             {
+                // ResourceLoader.GetString throws for an unknown key, and the debugger surfaces
+                // those first-chance exceptions even though we catch them. Check the map first.
+                ResourceMap? map = Map.Value;
+                if (map != null && map.TryGetValue(key) == null)
+                    return null;
                 return loader.GetString(key);
+            }
+            catch (Exception)
+            {
+                return null;
+            }
+        }
+
+        private static ResourceMap? CreateMap()
+        {
+            try
+            {
+                return new ResourceManager().MainResourceMap.GetSubtree("Resources");
             }
             catch (Exception)
             {

@@ -35,7 +35,7 @@ namespace BluetoothManager
             UpdateLicenseUi();
             RefreshLicenseButton.Content = ResHelper.Get(_res, "BtnRefreshLicense", "Restore purchases");
             PrivacyPolicyButton.Content = ResHelper.Get(_res, "BtnPrivacyPolicy", "Privacy policy");
-            CreateDiagnosticsButton.Content = ResHelper.Get(_res, "BtnCreateDiagnostics", "Create diagnostic report");
+            CreateDiagnosticsButton.Content = ResHelper.Get(_res, "BtnCreateDiagnostics.Content", "Create diagnostic report");
             InitStoreScreenshotPanel();
         }
 
@@ -280,8 +280,8 @@ namespace BluetoothManager
             {
                 await DialogHelper.ShowAsync(
                     ResHelper.Get(_res, "PrivacyPolicyTitle", "Privacy policy"),
-                    ResHelper.Get(_res, "PrivacyPolicyOpenError",
-                        "Could not open the privacy policy. Visit https://bludevice.blogspot.com/p/blog-page.html"));
+                    ResHelper.Get(_res, "PrivacyPolicyStoreFallback",
+                        "Could not open the browser. The privacy policy is available on the BlueIDE page in Microsoft Store."));
             }
         }
 

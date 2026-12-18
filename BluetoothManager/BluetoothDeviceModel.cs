@@ -3,6 +3,7 @@ using System.ComponentModel;
 using System.Runtime.CompilerServices;
 using Microsoft.UI.Xaml;
 using Microsoft.UI.Xaml.Media;
+using Windows.Devices.Bluetooth;
 using Windows.UI;
 
 namespace BluetoothManager
@@ -25,6 +26,7 @@ namespace BluetoothManager
         public string BluetoothType { get; set; } = "";
         public string MacAddress { get; set; } = "";
         public ulong RawBluetoothAddress { get; set; }
+        public BluetoothAddressType BleAddressType { get; set; } = BluetoothAddressType.Public;
 
         public string Name
         {
